@@ -438,7 +438,7 @@ function metaHTML(it,{compact=false}={}){
   if(it.launch) t.push(`<span class="pill">New release</span>`);
   if(it.tab==="reading"&&it.kind) t.push(`<span class="pill kind">${esc(it.kind)}</span>`);
   if(it.tab==="reading"&&it.mins) t.push(`<span class="pill">${esc(it.mins)} min read</span>`);
-  if(it.update) t.push(`<span class="pill upd">Catch up</span>`);
+  if(it.update) t.push(`<span class="pill upd">Update</span>`);
   if(it.conf&&CONF[it.conf]) t.push(`<span class="pill cf-${esc(it.conf)}">${CONF[it.conf]}</span>`);
   if(it.level&&it.tab!=="reading"&&it.level!=="low"&&!(GROUPS[it.tab]&&state.tab===it.tab)&&LV[it.level]) t.push(`<span class="lvl ${esc(it.level)}"><i></i>${LV[it.level]}</span>`);
   if(it.group&&(!compact||(GROUPS[it.tab]&&state.filter==="All"&&state.tab===it.tab))) t.push(`<span class="pill">${esc(it.group)}</span>`);
@@ -473,14 +473,14 @@ function storyHTML(it,idx){
 }
 function progressHTML(list){
   const r=readOf(list); if(!list.length) return "";
-  return `<span class="progress"><span class="pbar"><i style="width:${Math.round(r/list.length*100)}%"></i></span>${r===list.length?"All read ✓":`${r} of ${list.length} read`}</span>`;
+  return `<span class="progress"><span class="pbar"><i style="width:${Math.round(r/list.length*100)}%"></i></span>${r===list.length?"All read":`${r} of ${list.length} read`}</span>`;
 }
 function phead(id,note,right=""){
   return `<div class="phead"><div class="row"><h1>${esc(SEC[id].label)}</h1>${right}</div>${note?`<p>${note}</p>`:""}</div>`;
 }
 function footHTML(){
   const b=CUR||DATA.current;
-  return `<footer class="foot"><div class="wrap"><span class="brand"><i aria-hidden="true"></i>Frontier Watch</span><div style="display:grid;gap:6px"><p>${b.source==="web"?"Curated from leading news outlets, official lab pages and original sources.":"Curated from 250+ hand-picked expert accounts, official lab pages and original sources."}</p><p>Every story checked against its source and explained in plain English. A new brief is published every morning between 7 and 10 AM (Bangladesh time).</p><p>Created by Mashrafi. Researched and written with the help of AI, following editorial rules he sets. <button class="flink" data-tab="about">About Frontier Watch</button></p></div></div></footer>`;
+  return `<footer class="foot"><div class="wrap"><span class="brand"><i aria-hidden="true"></i>Frontier Watch</span><div style="display:grid;gap:6px"><p>${b.source==="web"?"Compiled from leading news outlets, official AI lab pages, company announcements and original sources.":"Compiled from more than 250 selected expert and news accounts, official AI lab pages, company announcements and original sources."}</p><p>Each story is checked against its original source. A new brief is published every morning between 7 and 10 AM (Bangladesh time).</p><p>Created by Mashrafi. Researched and written with the help of AI, following editorial rules he sets. <button class="flink" data-tab="about">About Frontier Watch</button></p></div></div></footer>`;
 }
 
 /* ── Today ── */
@@ -503,17 +503,17 @@ function topStories(lead,max=6){
   }
   return out;
 }
-const tile=i=>`<li><button class="tile${isRead(i)?" read":""}" data-jump="${i.uid}"><span class="tb">${esc(i.t)}</span><span class="ts">${esc(i.s)}</span><span class="tf">${isRead(i)?`<span class="chk">✓ Read</span>`:""}</span></button></li>`;
+const tile=i=>`<li><button class="tile${isRead(i)?" read":""}" data-jump="${i.uid}"><span class="tb">${esc(i.t)}</span><span class="ts">${esc(i.s)}</span><span class="tf">${isRead(i)?`<span class="chk">Read</span>`:""}</span></button></li>`;
 function meHTML(list,r,upd){
   let hr=12; try{hr=new Date().getHours()}catch(e){}
   const hi=hr<5?"Good evening":hr<12?"Good morning":hr<17?"Good afternoon":"Good evening";
   const n=list.length, pc=n?Math.round(r/n*100):0, left=n-r, latest=CUR===DATA.current, C=2*Math.PI*52;
   const msg=!n?"There are no stories in this edition."
-    :r===n?`You've read <b>all ${n} stories</b> in ${latest?"today's":"this"} brief. The next edition is published tomorrow between 7 and 10 AM (GMT+6).`
-    :r===0?`${latest?"Today's":"This"} brief has <b>${n} ${n===1?"story":"stories"}</b> waiting for you.`
-    :`You've read <b>${r} of ${n} stories</b> in ${latest?"today's":"this"} brief. ${left} to go.`;
+    :r===n?`<b>All ${n} stories</b> read. The next edition is published tomorrow between 7 and 10 AM (GMT+6).`
+    :r===0?`${latest?"Today's":"This"} brief: <b>${n} ${n===1?"story":"stories"}</b>.`
+    :`<b>${r} of ${n} stories</b> read.`;
   return `<section class="me" aria-label="Your progress">
-    <div class="mt"><p class="when"><span>${esc(CUR.date_label||"")}</span>${upd?`<span>Updated ${esc(upd)}</span>`:""}${CUR.source==="web"?`<span>From web sources</span>`:""}</p>
+    <div class="mt"><p class="when"><span>Morning Brief</span><span>${esc(CUR.date_label||"")}</span>${upd?`<span>Updated ${esc(upd)}</span>`:""}${CUR.source==="web"?`<span>From web sources</span>`:""}</p>
       <h2>${hi}</h2><p class="msg">${msg}</p><span class="bar"><i style="width:${pc}%"></i></span></div>
     <div class="ring" role="img" aria-label="${pc}% read"><svg viewBox="0 0 120 120"><circle class="tr" cx="60" cy="60" r="52" fill="none" stroke-width="6"/>${pc?`<circle class="fg" cx="60" cy="60" r="52" fill="none" stroke-width="6" stroke-linecap="round" stroke-dasharray="${(C*pc/100).toFixed(1)} ${C.toFixed(1)}"/>`:""}</svg><span><b>${pc}%</b><small>read</small></span></div>
   </section>`;
@@ -531,7 +531,7 @@ function renderToday(){
   const top=tops.length?`<section class="block"><div class="bhead"><h2>Top stories</h2></div><ul class="grid">${tops.map(tile).join("")}</ul></section>`:"";
   const coming=(CUR.coming||[]).length?`<section class="block"><div class="bhead"><h2>Coming up in AI &amp; Tech</h2></div><ul class="coming">${CUR.coming.map(c=>`<li><b>${esc(c[0])}</b><span>${esc(c[1])}</span></li>`).join("")}</ul></section>`:"";
   const browse=`<section class="block"><div class="bhead"><h2>Browse sections</h2></div><ul class="secgrid">${BROWSE.map(id=>{const l=items(id),rr=readOf(l),done=l.length&&rr===l.length;
-    return `<li><button class="sc" data-tab="${id}"><b>${SEC[id].label}</b><span class="sn">${id==="reading"?`${l.length} ${l.length===1?"pick":"picks"} · new every 3 days`:`${l.length} ${l.length===1?"story":"stories"}`}${l.length?` · ${done?"all read ✓":rr+" read"}`:""}</span>${l.length?`<span class="pbar"><i style="width:${Math.round(rr/l.length*100)}%"></i></span>`:""}</button></li>`}).join("")}</ul></section>`;
+    return `<li><button class="sc" data-tab="${id}"><b>${SEC[id].label}</b><span class="sn">${id==="reading"?`${l.length} ${l.length===1?"pick":"picks"} · new every 3 days`:`${l.length} ${l.length===1?"story":"stories"}`}${l.length?` · ${done?"all read":rr+" read"}`:""}</span>${l.length?`<span class="pbar"><i style="width:${Math.round(rr/l.length*100)}%"></i></span>`:""}</button></li>`}).join("")}</ul></section>`;
   return `${old}<div class="wrap">${dash}<section class="hero">${leadHTML}${gist}</section>${top}${coming}</div>${footHTML()}`;
 }
 
@@ -564,10 +564,10 @@ function renderAbout(){
     <p class="lede2">Frontier Watch is a daily morning brief on artificial intelligence, technology and the world news that shapes them, written in plain English.</p>
     <p>A new edition is published every morning between 7 and 10 AM, Bangladesh time.</p>
     <h2>Who runs it</h2>
-    <p>Frontier Watch is created and run by Mashrafi, based in Dhaka, Bangladesh. He decides what the brief covers, how stories are chosen and the standards every edition must meet.</p>
+    <p>Frontier Watch is created and run by Mashrafi, based in Sylhet, Bangladesh. He decides what the brief covers, how stories are chosen and the standards every edition must meet.</p>
     <h2>How each edition is made</h2>
     <ul>
-      <li>Each morning, posts from more than 250 selected experts, researchers, companies and news accounts are reviewed, together with official announcements from AI labs and companies.</li>
+      <li>Each morning, posts from more than 250 selected experts, researchers, companies and news accounts are reviewed, together with official AI lab pages, company announcements and original sources.</li>
       <li>Only significant, verifiable developments are kept. Rumours, opinion pieces, trading tips and minor product updates are left out.</li>
       <li>Important stories are checked against their original source, such as a company announcement, research paper, filing or official statement. Sources are linked under every story so readers can check them.</li>
       <li>Each story is labelled by how solid it is: <b>Confirmed</b> (from an official source), <b>Reported</b> (from a credible outlet, not yet officially confirmed) or <b>Unconfirmed</b> (a single claim or report).</li>
