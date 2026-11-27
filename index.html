@@ -254,7 +254,8 @@ svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .about h2{margin:40px 0 10px;font-size:22px;line-height:1.3;font-weight:600;letter-spacing:-.015em}
 .about p,.about li{font-size:17px;line-height:1.7}
 .about p{margin:0 0 14px}
-.about ul{margin:0 0 14px;padding-left:22px}
+.about ul,.about ol{margin:0 0 14px;padding-left:22px}
+.about ol li{padding-left:4px}
 .about li{margin-bottom:8px}
 .adl{margin:4px 0 18px;border-top:1px solid var(--line)}
 .adl div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:4px 20px;padding:12px 0;border-bottom:1px solid var(--line)}
@@ -587,10 +588,7 @@ function renderList(id){
 /* ── library ── */
 function renderAbout(){
   return `<div class="wrap main"><article class="about">${phead("about","")}
-    <p class="lede2">Frontier Watch is a daily morning brief on AI, technology and the news around them.</p>
-    <p>A new edition comes out every morning between 7 and 10 AM, Bangladesh time.</p>
-    <h2>Who makes it</h2>
-    <p>Frontier Watch is made by Mashrafi in Sylhet, Bangladesh.</p>
+    <p>Frontier Watch is a daily morning brief on AI, technology and the news around them, made by Mashrafi in Sylhet, Bangladesh. A new edition comes out every morning between 7 and 10 AM, Bangladesh time.</p>
     <h2>What it covers</h2>
     <dl class="adl">
       <div><dt>AI</dt><dd>New models, products, research and company news.</dd></div>
@@ -598,13 +596,15 @@ function renderAbout(){
       <div><dt>News</dt><dd>The biggest business, economy and world stories.</dd></div>
       <div><dt>Edge</dt><dd>Longer reads that explain one important idea, every three days.</dd></div>
     </dl>
-    <h2>How stories are chosen</h2>
-    <ul>
-      <li>Each edition starts from more than 250 expert, researcher, company and news accounts, plus official AI lab pages and company announcements.</li>
-      <li>Only real developments make it in. Rumours with no source, opinion, trading talk and small product updates are left out.</li>
-      <li>Important claims are checked against the original source, such as the company's announcement or the research paper. Every story links to its sources.</li>
-      <li>Each story is marked by how solid it is:</li>
-    </ul>
+    <h2>How each edition is made</h2>
+    <ol>
+      <li>Mashrafi selected more than 250 accounts on X: AI researchers, engineers, founders, company accounts and news outlets. They are kept in three lists: Tech, Market News and Top Minds.</li>
+      <li>Every morning, the posts from these lists since the last edition are collected.</li>
+      <li>Official AI lab pages and company announcements are checked for anything new.</li>
+      <li>Only real developments are kept. Rumours with no source, opinion, trading talk and small product updates are left out.</li>
+      <li>Important claims are checked against the original source, such as the company's announcement or the research paper.</li>
+      <li>Each story is written up, linked to its sources and marked by how solid it is. The edition is then published.</li>
+    </ol>
     <dl class="adl">
       <div><dt>Confirmed</dt><dd>An official source has said it, such as the company or the person involved.</dd></div>
       <div><dt>Reported</dt><dd>A trusted news outlet has reported it, but it is not officially confirmed.</dd></div>
