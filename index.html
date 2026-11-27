@@ -254,6 +254,11 @@ svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .about p{margin:0 0 14px}
 .about ul{margin:0 0 14px;padding-left:22px}
 .about li{margin-bottom:8px}
+.adl{margin:4px 0 18px;border-top:1px solid var(--line)}
+.adl div{display:grid;grid-template-columns:9em minmax(0,1fr);gap:4px 20px;padding:12px 0;border-bottom:1px solid var(--line)}
+.adl dt{font-weight:600;font-size:16px}
+.adl dd{margin:0;font-size:16px;line-height:1.6;color:var(--muted)}
+@media (max-width:600px){.adl div{grid-template-columns:minmax(0,1fr)}}
 .about .lede2{font-size:clamp(19px,2vw,22px);line-height:1.5;color:var(--ink);margin-bottom:8px}
 
 /* phone */
@@ -439,7 +444,7 @@ function navHTML(){
     return "";
   };
   $("#nav").innerHTML=["today",...BROWSE].map(id=>`<button data-tab="${id}" aria-current="${state.tab===id}">${SEC[id].label}${cnt(id)}</button>`).join("")+`<span class="sep" aria-hidden="true"></span>`+[...LIB,"about"].map(id=>`<button data-tab="${id}" aria-current="${state.tab===id}">${SEC[id].label}</button>`).join("");
-  $("#libbtn").setAttribute("aria-current",["library",...LIB,"about"].includes(state.tab));
+  $("#libbtn").setAttribute("aria-current",["library",...LIB].includes(state.tab));
   $("#tabbar").innerHTML=BROWSE.map(id=>{const l=items(id),left=l.length-readOf(l);
     return `<button class="tab" data-tab="${id}" aria-current="${state.tab===id}">${ic(id)}<span>${SEC[id].label}</span>${id!=="reading"&&left>0&&state.tab!==id?`<span class="dot">${left}</span>`:""}</button>`}).join("");
 }
@@ -572,27 +577,37 @@ function renderList(id){
 /* ── library ── */
 function renderAbout(){
   return `<div class="wrap main"><article class="about">${phead("about","")}
-    <p class="lede2">Frontier Watch is a daily morning brief on artificial intelligence, technology and the world news that shapes them, written in plain English.</p>
+    <p class="lede2">Frontier Watch is a daily morning brief on artificial intelligence, technology and the global developments that shape them.</p>
     <p>A new edition is published every morning between 7 and 10 AM, Bangladesh time.</p>
     <h2>Who runs it</h2>
-    <p>Frontier Watch is created and run by Mashrafi, based in Sylhet, Bangladesh. He decides what the brief covers, how stories are chosen and the standards every edition must meet.</p>
-    <h2>How each edition is made</h2>
+    <p>Frontier Watch is created and edited by Mashrafi, based in Sylhet, Bangladesh. He sets its scope, its selection criteria and the editorial standards every edition must meet.</p>
+    <h2>What it covers</h2>
+    <dl class="adl">
+      <div><dt>AI</dt><dd>Models, products, research and developments across the AI industry.</dd></div>
+      <div><dt>Tech</dt><dd>Chips and computing, robotics, biotech, space, energy and other frontier technology.</dd></div>
+      <div><dt>News</dt><dd>Major business, economic and world events.</dd></div>
+      <div><dt>Edge</dt><dd>In-depth reads on important ideas, published every three days.</dd></div>
+    </dl>
+    <h2>How stories are selected and verified</h2>
     <ul>
-      <li>Each morning, posts from more than 250 selected experts, researchers, companies and news accounts are reviewed, together with official AI lab pages, company announcements and original sources.</li>
-      <li>Only significant, verifiable developments are kept. Rumours, opinion pieces, trading tips and minor product updates are left out.</li>
-      <li>Important stories are checked against their original source, such as a company announcement, research paper, filing or official statement. Sources are linked under every story so readers can check them.</li>
-      <li>Each story is labelled by how solid it is: <b>Confirmed</b> (from an official source), <b>Reported</b> (from a credible outlet, not yet officially confirmed) or <b>Unconfirmed</b> (a single claim or report).</li>
-      <li>Stories are grouped into AI, Tech and News, and ranked by priority.</li>
-      <li><b>Edge</b> offers one or two in-depth reads every three days on ideas worth understanding.</li>
+      <li>Each edition draws on more than 250 selected expert, researcher, company and news accounts, together with official AI lab pages, company announcements and original sources.</li>
+      <li>Only significant, verifiable developments are included. Unsourced rumours, opinion, trading commentary and minor product updates are excluded.</li>
+      <li>Key claims are checked against the original source, such as an official announcement, research paper, regulatory filing or public statement. Sources are linked under every story.</li>
+      <li>Stories are ranked by priority and labelled by how firmly they are established.</li>
     </ul>
-    <h2>How AI is used</h2>
-    <p>Frontier Watch is researched and written with the help of an AI system, following detailed editorial rules set by Mashrafi. The AI gathers posts and announcements, checks key claims against original sources and drafts each story. AI can make mistakes, so every story links to its sources, and readers are encouraged to check them before relying on any detail.</p>
+    <dl class="adl">
+      <div><dt>Confirmed</dt><dd>Stated by an official source, such as the company, government or person involved.</dd></div>
+      <div><dt>Reported</dt><dd>Reported by a credible outlet but not yet officially confirmed.</dd></div>
+      <div><dt>Unconfirmed</dt><dd>A single claim, leak or report that has not been verified.</dd></div>
+    </dl>
+    <h2>Use of AI</h2>
+    <p>Each edition is researched and drafted by an AI system working to editorial rules set by Mashrafi. The system gathers announcements and posts, verifies key claims against original sources and drafts each story. AI systems can make errors, so readers should consult the linked sources before relying on any detail.</p>
   </article></div>${footHTML()}`;
 }
 function renderLibrary(){
   const n={past:recentBriefs().length,glossary:Object.keys(GLOSS).length};
   const sub={past:`${n.past} ${n.past===1?"brief":"briefs"} from the past week`,glossary:`${n.glossary} terms explained`,about:"Who runs Frontier Watch and how it is made"};
-  return `<div class="wrap main narrow">${phead("library",SEC.library.note)}<ul class="libgrid">${[...LIB,"about"].map(k=>`<li><button class="lt2" data-tab="${k}"><span><b>${SEC[k].label}</b><span>${sub[k]}</span></span>${ic("arrow")}</button></li>`).join("")}</ul></div>${footHTML()}`;
+  return `<div class="wrap main narrow">${phead("library",SEC.library.note)}<ul class="libgrid">${LIB.map(k=>`<li><button class="lt2" data-tab="${k}"><span><b>${SEC[k].label}</b><span>${sub[k]}</span></span>${ic("arrow")}</button></li>`).join("")}</ul></div>${footHTML()}`;
 }
 let PQ="";
 const qhas=(q,t)=>plain(t).toLowerCase().includes(q);
