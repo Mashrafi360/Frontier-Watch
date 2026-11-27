@@ -238,6 +238,14 @@ svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .foot .wrap{display:grid;grid-template-columns:auto minmax(0,1fr);gap:12px 48px;padding-top:28px;padding-bottom:calc(32px + env(safe-area-inset-bottom,0px));font-size:14px;color:var(--muted)}
 .foot .brand{color:var(--ink);font-size:15px}
 .foot p{margin:0;max-width:70ch}
+.flink{color:var(--acc-text);font-weight:500;text-decoration:underline;text-underline-offset:3px}
+.about{max-width:720px}
+.about h2{margin:40px 0 10px;font-size:22px;line-height:1.3;font-weight:600;letter-spacing:-.015em}
+.about p,.about li{font-size:17px;line-height:1.7}
+.about p{margin:0 0 14px}
+.about ul{margin:0 0 14px;padding-left:22px}
+.about li{margin-bottom:8px}
+.about .lede2{font-size:clamp(19px,2vw,22px);line-height:1.5;color:var(--ink);margin-bottom:8px}
 
 /* phone */
 .tabbar{display:none}
@@ -329,10 +337,11 @@ const SEC={
   reading:{label:"Edge",note:"In-depth reads on the ideas shaping AI and technology. New picks every 3 days."},
   library:{label:"Library",note:"Recent editions and key terms."},
   past:{label:"Last 7 days",note:"Editions from the past seven days."},
-  glossary:{label:"Key Terms",note:"Technical terms from every edition, in plain English."}
+  glossary:{label:"Key Terms",note:"Technical terms from every edition, in plain English."},
+  about:{label:"About",note:"What Frontier Watch is, who runs it and how each edition is made."}
 };
 const MAIN=["ai","tech","news"], BROWSE=["ai","tech","news","reading"], LIB=["past","glossary"];
-const VIEWS=["today",...BROWSE,"library",...LIB];
+const VIEWS=["today",...BROWSE,"library",...LIB,"about"];
 const SECLABEL={ai:"AI",tech:"Tech",news:"News",reading:"Edge"};
 const GROUPS={news:["Companies","Deals & funding","Economy & markets","Policy & geopolitics"],tech:["Chips & Compute","Robotics","Biotech","Others"],ai:["Models","Tools & agents","Research","Industry & policy"]};
 const GNOTE={"Models":"New and updated AI models from leading laboratories.","Tools & agents":"AI products, assistants, agents and developer tools.","Research":"Research papers, benchmarks and scientific results in AI.","Industry & policy":"Company strategy, leadership, deals, regulation and safety policy across the AI industry.","Chips & Compute":"Semiconductors, memory, data centers and the computing infrastructure behind AI.","Robotics":"Humanoid robots, autonomous vehicles, drones and industrial robotics.","Biotech":"Major advances in AI-driven biology and medicine, and landmark biotechnology news.","Others":"Energy, space, quantum computing, materials and other frontier technology.","Companies":"Leadership changes, earnings and strategy at major companies.","Deals & funding":"IPOs, mergers, acquisitions and major financing.","Economy & markets":"Inflation, interest rates, employment, growth and market-wide moves.","Policy & geopolitics":"Government decisions, world events, conflicts, major disruptions, trade and regulation."};
@@ -417,8 +426,8 @@ function navHTML(){
     if(id==="reading"){const n=items("reading").length;return n?`<span class="cnt">${n}</span>`:""}
     return "";
   };
-  $("#nav").innerHTML=["today",...BROWSE].map(id=>`<button data-tab="${id}" aria-current="${state.tab===id}">${SEC[id].label}${cnt(id)}</button>`).join("")+`<span class="sep" aria-hidden="true"></span>`+LIB.map(id=>`<button data-tab="${id}" aria-current="${state.tab===id}">${SEC[id].label}</button>`).join("");
-  $("#libbtn").setAttribute("aria-current",["library",...LIB].includes(state.tab));
+  $("#nav").innerHTML=["today",...BROWSE].map(id=>`<button data-tab="${id}" aria-current="${state.tab===id}">${SEC[id].label}${cnt(id)}</button>`).join("")+`<span class="sep" aria-hidden="true"></span>`+[...LIB,"about"].map(id=>`<button data-tab="${id}" aria-current="${state.tab===id}">${SEC[id].label}</button>`).join("");
+  $("#libbtn").setAttribute("aria-current",["library",...LIB,"about"].includes(state.tab));
   $("#tabbar").innerHTML=BROWSE.map(id=>{const l=items(id),left=l.length-readOf(l);
     return `<button class="tab" data-tab="${id}" aria-current="${state.tab===id}">${ic(id)}<span>${SEC[id].label}</span>${id!=="reading"&&left>0&&state.tab!==id?`<span class="dot">${left}</span>`:""}</button>`}).join("");
 }
@@ -471,7 +480,7 @@ function phead(id,note,right=""){
 }
 function footHTML(){
   const b=CUR||DATA.current;
-  return `<footer class="foot"><div class="wrap"><span class="brand"><i aria-hidden="true"></i>Frontier Watch</span><div style="display:grid;gap:6px"><p>${b.source==="web"?"Curated from leading news outlets, official lab pages and original sources.":"Curated from 250+ hand-picked expert accounts, official lab pages and original sources."}</p><p>Every story checked against its source and explained in plain English. A new brief is published every morning between 7 and 10 AM (Bangladesh time).</p></div></div></footer>`;
+  return `<footer class="foot"><div class="wrap"><span class="brand"><i aria-hidden="true"></i>Frontier Watch</span><div style="display:grid;gap:6px"><p>${b.source==="web"?"Curated from leading news outlets, official lab pages and original sources.":"Curated from 250+ hand-picked expert accounts, official lab pages and original sources."}</p><p>Every story checked against its source and explained in plain English. A new brief is published every morning between 7 and 10 AM (Bangladesh time).</p><p>Created by Mashrafi. Researched and written with the help of AI, following editorial rules he sets. <button class="flink" data-tab="about">About Frontier Watch</button></p></div></div></footer>`;
 }
 
 /* ── Today ── */
@@ -550,10 +559,29 @@ function renderList(id){
 }
 
 /* ── library ── */
+function renderAbout(){
+  return `<div class="wrap main"><article class="about">${phead("about","")}
+    <p class="lede2">Frontier Watch is a daily morning brief on artificial intelligence, technology and the world news that shapes them, written in plain English.</p>
+    <p>A new edition is published every morning between 7 and 10 AM, Bangladesh time.</p>
+    <h2>Who runs it</h2>
+    <p>Frontier Watch is created and run by Mashrafi, based in Dhaka, Bangladesh. He decides what the brief covers, how stories are chosen and the standards every edition must meet.</p>
+    <h2>How each edition is made</h2>
+    <ul>
+      <li>Each morning, posts from more than 250 selected experts, researchers, companies and news accounts are reviewed, together with official announcements from AI labs and companies.</li>
+      <li>Only significant, verifiable developments are kept. Rumours, opinion pieces, trading tips and minor product updates are left out.</li>
+      <li>Important stories are checked against their original source, such as a company announcement, research paper, filing or official statement. Sources are linked under every story so readers can check them.</li>
+      <li>Each story is labelled by how solid it is: <b>Confirmed</b> (from an official source), <b>Reported</b> (from a credible outlet, not yet officially confirmed) or <b>Unconfirmed</b> (a single claim or report).</li>
+      <li>Stories are grouped into AI, Tech and News, and ranked by priority.</li>
+      <li><b>Edge</b> offers one or two in-depth reads every three days on ideas worth understanding.</li>
+    </ul>
+    <h2>How AI is used</h2>
+    <p>Frontier Watch is researched and written with the help of an AI system, following detailed editorial rules set by Mashrafi. The AI gathers posts and announcements, checks key claims against original sources and drafts each story. AI can make mistakes, so every story links to its sources, and readers are encouraged to check them before relying on any detail.</p>
+  </article></div>${footHTML()}`;
+}
 function renderLibrary(){
   const n={past:recentBriefs().length,glossary:Object.keys(GLOSS).length};
-  const sub={past:`${n.past} ${n.past===1?"brief":"briefs"} from the past week`,glossary:`${n.glossary} terms explained`};
-  return `<div class="wrap main narrow">${phead("library",SEC.library.note)}<ul class="libgrid">${LIB.map(k=>`<li><button class="lt2" data-tab="${k}"><span><b>${SEC[k].label}</b><span>${sub[k]}</span></span>${ic("arrow")}</button></li>`).join("")}</ul></div>${footHTML()}`;
+  const sub={past:`${n.past} ${n.past===1?"brief":"briefs"} from the past week`,glossary:`${n.glossary} terms explained`,about:"Who runs Frontier Watch and how it is made"};
+  return `<div class="wrap main narrow">${phead("library",SEC.library.note)}<ul class="libgrid">${[...LIB,"about"].map(k=>`<li><button class="lt2" data-tab="${k}"><span><b>${SEC[k].label}</b><span>${sub[k]}</span></span>${ic("arrow")}</button></li>`).join("")}</ul></div>${footHTML()}`;
 }
 let PQ="";
 const qhas=(q,t)=>plain(t).toLowerCase().includes(q);
@@ -590,7 +618,7 @@ function render(){
   if(!DATA||!CUR) return;
   navHTML();
   const v=state.tab;
-  $("#view").innerHTML=v==="today"?renderToday():v==="library"?renderLibrary():v==="past"?renderPast():v==="glossary"?renderGlossary():renderList(v);
+  $("#view").innerHTML=v==="today"?renderToday():v==="library"?renderLibrary():v==="past"?renderPast():v==="glossary"?renderGlossary():v==="about"?renderAbout():renderList(v);
 }
 function setHash(h){if(location.hash!=="#"+h){try{history.replaceState(null,"","#"+h)}catch(e){location.hash=h}}}
 function go(tab){state.tab=tab;state.filter="All";setHash(tab);render();window.scrollTo({top:0})}
