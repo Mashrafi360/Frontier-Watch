@@ -207,6 +207,14 @@ svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-widt
 .tl small{display:block;font-size:13px;color:var(--faint);font-weight:500}
 .tl .et{display:block;font-weight:600;font-size:16px;line-height:1.4}
 .tl span{display:block;color:var(--muted);font-size:15px}
+.slist{list-style:none;margin:6px 0 0;padding:0;counter-reset:sl}
+.slist li{counter-increment:sl;border-top:1px solid var(--line)}
+.slist li:first-child{border-top:0}
+.slist a{display:grid;grid-template-columns:28px minmax(0,1fr);gap:0 8px;padding:10px 0;color:var(--ink);text-decoration:none;font-size:15px;line-height:1.4}
+.slist a::before{content:counter(sl);grid-row:span 2;width:22px;height:22px;margin-top:1px;border-radius:50%;display:grid;place-items:center;background:var(--acc-soft);color:var(--acc-text);font-size:12px;font-weight:600}
+.slist b{font-weight:500}
+.slist span{font-size:13px;color:var(--muted)}
+.slist a:hover b{color:var(--acc-text)}
 .src{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:20px}
 .src .gd{font-weight:600;font-size:15px;margin-right:4px}
 .src a{display:inline-flex;align-items:center;min-height:36px;padding:6px 12px;border-radius:999px;border:1px solid var(--line);color:var(--ink);text-decoration:none;font-size:14px}
@@ -269,12 +277,15 @@ svg.i{width:20px;height:20px;flex:none;fill:none;stroke:currentColor;stroke-widt
   .infob{display:grid}
   .libbtn{display:inline-flex;align-items:center;height:40px;padding:0 16px;border-radius:999px;border:1px solid var(--line);font-weight:500;font-size:15px}
   .libbtn[aria-current=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
-  .tabbar{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));position:fixed;z-index:35;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
+  .tabbar{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));position:fixed;z-index:35;left:0;right:0;bottom:0;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:saturate(1.6) blur(14px);-webkit-backdrop-filter:saturate(1.6) blur(14px);border-top:1px solid var(--line);padding-bottom:env(safe-area-inset-bottom,0px)}
   .tab{position:relative;display:grid;justify-items:center;gap:2px;padding:9px 0 7px;font-size:12px;font-weight:500;color:var(--faint);text-align:center}
   .tab[aria-current=true]{color:var(--ink);font-weight:600}
   .tab[aria-current=true] svg{color:var(--acc)}
   .tab .dot{position:absolute;top:5px;left:calc(50% + 7px);min-width:17px;height:17px;padding:0 5px;border-radius:9px;background:var(--acc);color:var(--acc-ink);font-size:11px;font-weight:700;display:grid;place-items:center}
   body{padding-bottom:calc(64px + env(safe-area-inset-bottom,0px))}
+  .top,.tabbar{transition:transform .25s ease}
+  body.hidebars .top{transform:translateY(-100%)}
+  body.hidebars .tabbar{transform:translateY(100%)}
   .grid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .secgrid{grid-template-columns:repeat(2,minmax(0,1fr))}
   .hero{grid-template-columns:minmax(0,1fr);gap:36px}
@@ -344,7 +355,7 @@ function rich(html){
     o+=`<${tg}${a}>${inner}</${tg}>`});return o};
   return walk(t.content);
 }
-const I={arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',back:'<path d="M19 12H5M11 6l-6 6 6 6"/>',chev:'<path d="M9 5l7 7-7 7"/>',detail:'<path d="M4 6h16M4 12h16M4 18h10"/>',history:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',search:'<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>',
+const I={home:'<path d="M3 11l9-7 9 7"/><path d="M5 10v10h14V10"/><path d="M10 20v-6h4v6"/>',link:'<path d="M10 14a4 4 0 005.7 0l3-3a4 4 0 00-5.7-5.7l-1 1"/><path d="M14 10a4 4 0 00-5.7 0l-3 3a4 4 0 005.7 5.7l1-1"/>',arrow:'<path d="M5 12h14M13 6l6 6-6 6"/>',back:'<path d="M19 12H5M11 6l-6 6 6 6"/>',chev:'<path d="M9 5l7 7-7 7"/>',detail:'<path d="M4 6h16M4 12h16M4 18h10"/>',history:'<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',search:'<circle cx="11" cy="11" r="6.5"/><path d="M16 16l4.5 4.5"/>',
   ai:'<path d="M12 3l1.8 4.6L18.5 9.5l-4.7 1.9L12 16l-1.8-4.6L5.5 9.5l4.7-1.9z"/>',tech:'<rect x="6" y="6" width="12" height="12" rx="2"/><path d="M9 3v3M15 3v3M9 18v3M15 18v3M3 9h3M3 15h3M18 9h3M18 15h3"/>',news:'<path d="M4 5h13v14H6a2 2 0 01-2-2z"/><path d="M17 9h3v8a2 2 0 01-2 2"/><path d="M7.5 9h6M7.5 12.5h6"/>',reading:'<path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 00-3.6 10.8c.7.6 1.1 1.3 1.1 2.2h5c0-.9.4-1.6 1.1-2.2A6 6 0 0012 3z"/>'};
 const ic=(k,c="i")=>`<svg class="${c}" viewBox="0 0 24 24" aria-hidden="true">${I[k]||""}</svg>`;
 function lsGet(k,d){try{const v=localStorage.getItem(k);return v?JSON.parse(v):d}catch(e){return d}}
@@ -451,7 +462,7 @@ function navHTML(){
   $("#nav").innerHTML=["today",...BROWSE].map(id=>`<button data-tab="${id}" aria-current="${state.tab===id}">${SEC[id].label}${cnt(id)}</button>`).join("")+`<span class="sep" aria-hidden="true"></span>`+[...LIB,"about"].map(id=>`<button data-tab="${id}" aria-current="${state.tab===id}">${SEC[id].label}</button>`).join("");
   $("#libbtn").setAttribute("aria-current",["library",...LIB].includes(state.tab));
   $("#infob").setAttribute("aria-current",state.tab==="about");
-  $("#tabbar").innerHTML=BROWSE.map(id=>{const l=items(id),left=l.length-readOf(l);
+  $("#tabbar").innerHTML=`<button class="tab" data-tab="today" aria-current="${state.tab==="today"}">${ic("home")}<span>Home</span></button>`+BROWSE.map(id=>{const l=items(id),left=l.length-readOf(l);
     return `<button class="tab" data-tab="${id}" aria-current="${state.tab===id}">${ic(id)}<span>${SEC[id].label}</span>${id!=="reading"&&left>0&&state.tab!==id?`<span class="dot">${left}</span>`:""}</button>`}).join("");
 }
 
@@ -467,9 +478,12 @@ function metaHTML(it,{compact=false}={}){
   if(it.group&&(!compact||(GROUPS[it.tab]&&state.filter==="All"&&state.tab===it.tab))) t.push(`<span class="pill">${esc(it.group)}</span>`);
   return t.length?`<span class="meta">${t.join("")}</span>`:"";
 }
-const srcLinks=it=>(it.src||[]).filter(x=>Array.isArray(x)&&safeUrl(x[1])).map(([l,u])=>`<a href="${esc(u)}" target="_blank" rel="noopener">${esc(l)}</a>`).join("");
+const srcOf=it=>(it.src||[]).filter(x=>Array.isArray(x)&&safeUrl(x[1]));
+const host=u=>{try{return new URL(u).hostname.replace(/^www\./,"")}catch(e){return ""}};
+const srcBtn=(it,on)=>{const n=srcOf(it).length;return n?`<button data-pane="s" data-id="${it.uid}" aria-expanded="${on}">${ic("link")}Sources · ${n}</button>`:""};
+const srcPane=it=>`<div class="pane"><span class="ph">Sources</span><ol class="slist">${srcOf(it).map(([l,u])=>`<li><a href="${esc(u)}" target="_blank" rel="noopener"><b>${esc(l)}</b><span>${esc(host(u))}</span></a></li>`).join("")}</ol></div>`;
 function storyHTML(it,idx){
-  const open=state.open.has(it.uid), d=state.pane.has(it.uid+"d"), h=state.pane.has(it.uid+"h"), rd=isRead(it), src=srcLinks(it);
+  const open=state.open.has(it.uid), d=state.pane.has(it.uid+"d"), h=state.pane.has(it.uid+"h"), sp=state.pane.has(it.uid+"s"), rd=isRead(it), src=srcOf(it).length;
   let body="";
   if(open&&it.lesson){
     body=`<div class="body">
@@ -478,7 +492,7 @@ function storyHTML(it,idx){
       ${(it.takeaways||[]).length?`<div class="box"><b>Key takeaways</b><ul>${it.takeaways.map(x=>`<li>${rich(x)}</li>`).join("")}</ul></div>`:""}
       ${(it.uncertain||[]).length?`<div class="box"><b>What's uncertain</b><ul>${it.uncertain.map(x=>`<li>${rich(x)}</li>`).join("")}</ul></div>`:""}
       ${it.who?`<div class="box"><b>Who's behind it</b>${rich(it.who)}</div>`:""}
-      ${src?`<div class="src"><span class="gd">Go deeper</span>${src}</div>`:""}</div>`;
+      ${src?`<div class="tools">${srcBtn(it,sp)}</div>${sp?srcPane(it):""}`:""}</div>`;
   }else if(open){
     const ear=earlier(it);
     const boxes=[it.mk?`<div class="box"><b>Business impact</b>${rich(it.mk)}</div>`:"",Array.isArray(it.term)&&it.term[0]?`<div class="box"><b>${esc(it.term[0])}</b>${rich(it.term[1])}</div>`:""].join("");
@@ -487,10 +501,10 @@ function storyHTML(it,idx){
       ${String(it.b||"").split(/\n\s*\n/).filter(x=>x.trim()).map(x=>`<p class="lede">${esc(x.trim())}</p>`).join("")}
       ${it.why?`<div class="callout"><b>Why it matters</b>${esc(it.why)}</div>`:""}
       ${boxes?`<div class="boxes">${boxes}</div>`:""}
-      ${it.detail||ear.length?`<div class="tools">${it.detail?`<button data-pane="d" data-id="${it.uid}" aria-expanded="${d}">${ic("detail")}Explain in depth</button>`:""}${ear.length?`<button data-pane="h" data-id="${it.uid}" aria-expanded="${h}">${ic("history")}Earlier coverage · ${ear.length}</button>`:""}</div>`:""}
+      ${it.detail||ear.length||src?`<div class="tools">${it.detail?`<button data-pane="d" data-id="${it.uid}" aria-expanded="${d}">${ic("detail")}Explain in depth</button>`:""}${ear.length?`<button data-pane="h" data-id="${it.uid}" aria-expanded="${h}">${ic("history")}Earlier coverage · ${ear.length}</button>`:""}${srcBtn(it,sp)}</div>`:""}
       ${d&&it.detail?`<div class="pane"><span class="ph">Explain in depth</span>${rich(it.detail)}</div>`:""}
       ${h&&ear.length?`<div class="pane"><span class="ph">How this story developed</span><ol class="tl">${ear.slice().reverse().map(({b,x})=>`<li><small>${esc(briefLabel(b))}</small><span class="et">${esc(x.t)}</span><span>${esc(x.new||x.s)}</span></li>`).join("")}<li class="now"><small>Now · ${esc(briefLabel(CUR))}</small><span class="et">${esc(it.t)}</span></li></ol></div>`:""}
-      ${src?`<div class="src">${src}</div>`:""}</div>`;
+      ${sp&&src?srcPane(it):""}</div>`;
   }
   return `<article class="story${open?" open":""}${rd?" read":""}" id="st-${it.uid}"><button class="head" data-open="${it.uid}" aria-expanded="${open}"><span class="num">${rd?`<span class="ck" aria-label="Read">✓</span>`:pad(idx+1)}</span><span><span class="tt">${esc(it.t)}</span><span class="ss">${esc(it.s)}</span>${metaHTML(it,{compact:true})}</span>${ic("chev","i chev")}</button>${body}</article>`;
 }
@@ -671,13 +685,18 @@ document.addEventListener("click",e=>{
   const g=t.closest("[data-tab]"); if(g){go(g.dataset.tab);return}
   const f=t.closest("[data-filter]"); if(f){state.filter=f.dataset.filter;render();return}
   const o=t.closest("[data-open]"); if(o){const id=o.dataset.open;if(state.open.has(id))state.open.delete(id);else{state.open.add(id);markRead(BYUID[id])}render();document.querySelector(`[data-open="${id}"]`)?.focus({preventScroll:true});return}
-  const p=t.closest("[data-pane]"); if(p){const k=p.dataset.id+p.dataset.pane;if(state.pane.has(k))state.pane.delete(k);else{["d","h"].forEach(q=>state.pane.delete(p.dataset.id+q));state.pane.add(k)}render();document.querySelector(`[data-pane="${p.dataset.pane}"][data-id="${p.dataset.id}"]`)?.focus({preventScroll:true});return}
+  const p=t.closest("[data-pane]"); if(p){const k=p.dataset.id+p.dataset.pane;if(state.pane.has(k))state.pane.delete(k);else{["d","h","s"].forEach(q=>state.pane.delete(p.dataset.id+q));state.pane.add(k)}render();document.querySelector(`[data-pane="${p.dataset.pane}"][data-id="${p.dataset.id}"]`)?.focus({preventScroll:true});return}
 });
 document.addEventListener("input",e=>{
   if(e.target.id==="pq"){PQ=e.target.value;$("#pres").innerHTML=pastBody()}
   if(e.target.id==="gq"){GQ=e.target.value;$("#gres").innerHTML=glossBody()}
 });
 window.addEventListener("hashchange",fromHash);
+{let lastY=window.scrollY;const mq=matchMedia("(max-width:1023px)");
+ window.addEventListener("scroll",()=>{const y=window.scrollY,dy=y-lastY;
+  if(!mq.matches||y<80){document.body.classList.remove("hidebars");lastY=y;return}
+  if(dy>8){document.body.classList.add("hidebars");lastY=y}else if(dy<-8){document.body.classList.remove("hidebars");lastY=y}},{passive:true});
+ window.addEventListener("hashchange",()=>document.body.classList.remove("hidebars"));}
 
 /* ── load: brief.json beside the page, then the copy inside this file, then ask for the file ── */
 function start(d){
