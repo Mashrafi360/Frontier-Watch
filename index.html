@@ -699,6 +699,9 @@ function renderGlossary(){
 /* ── render and routing ── */
 function render(){
   if(!DATA||!CUR) return;
+  try{draw()}catch(err){console.error(err);if(state.tab!=="today"){state.tab="today";try{draw();return}catch(e2){console.error(e2)}}showError(["Something went wrong","Reload the page to try again."])}
+}
+function draw(){
   navHTML();
   const v=state.tab;
   $("#view").dataset.v=v;
@@ -739,6 +742,7 @@ document.addEventListener("click",e=>{
     if(!document.startViewTransition||RM.matches){apply();return}
     const bx=t.closest("#thm").getBoundingClientRect(),x=bx.left+bx.width/2,y=bx.top+bx.height/2,rad=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y));
     document.startViewTransition(apply).ready.then(()=>r.animate({clipPath:[`circle(0px at ${x}px ${y}px)`,`circle(${rad}px at ${x}px ${y}px)`]},{duration:600,easing:"cubic-bezier(.4,0,.2,1)",pseudoElement:"::view-transition-new(root)"})).catch(()=>{});return}
+  if(t.closest("[data-retry]")){if(DATA)render();else{$("#view").innerHTML="";load()}return}
   if(!DATA) return;
   if(t.closest("[data-back]")){if(NAV>0){NAV--;history.back()}else go("today");return}
   if(t.closest("[data-latest]")){useBrief(DATA.current);go("today");return}
@@ -776,10 +780,25 @@ function readFile(f){if(!f)return;const r=new FileReader();r.onload=()=>{try{sta
 document.addEventListener("change",e=>{if(e.target.id==="pick")readFile(e.target.files[0])});
 document.addEventListener("dragover",e=>{if(!DATA)e.preventDefault()});
 document.addEventListener("drop",e=>{if(DATA)return;e.preventDefault();readFile(e.dataTransfer.files[0])});
-function load(){
-  const fallback=()=>{try{start(embedded())}catch(e){showPicker()}};
-  try{fetch("brief.json",{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()}).then(d=>{try{start(d)}catch(e){fallback()}}).catch(fallback)}catch(e){fallback()}
+function getBrief(){return fetch("brief.json?t="+Date.now(),{cache:"no-store"}).then(r=>{if(!r.ok)throw new Error(r.status);return r.json()})}
+function showError(msg){
+  $("#view").innerHTML=`<div class="wrap main narrow"><div class="phead"><h1>${esc(msg[0])}</h1><p>${esc(msg[1])}</p></div><button class="go" data-retry>Try again</button></div>`;
 }
+let LOADING=false;
+function load(tries=0){
+  if(LOADING&&!tries)return;LOADING=true;
+  getBrief().then(d=>{LOADING=false;start(d)}).catch(err=>{
+    if(DATA){LOADING=false;return}
+    if(tries<3){setTimeout(()=>load(tries+1),[800,2000,4000][tries]);return}
+    LOADING=false;
+    let e=null;try{e=embedded()}catch(x){}
+    if(e){try{start(e);return}catch(x){}}
+    if(location.protocol==="file:"){showPicker();return}
+    showError(navigator.onLine===false?["You're offline","Connect to the internet and the brief will load."]:["Couldn't load the brief","Check your connection, then try again."]);
+  });
+}
+window.addEventListener("online",()=>{if(!DATA)load()});
+window.addEventListener("pageshow",e=>{if(e.persisted&&DATA)getBrief().then(d=>{if(d&&d.current&&d.current.covered_until!==DATA.current.covered_until)start(d)}).catch(()=>{})});
 load();
 }
 </script>
