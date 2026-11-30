@@ -1,73 +1,111 @@
 {
- "covered_until": "2026-11-30T01:16:00Z",
+ "covered_until": "2026-11-30T03:36:00Z",
  "current": {
   "edition": "morning",
   "label": "Morning brief",
   "date": "2026-11-30",
   "date_label": "Monday, 30 November",
   "covered_from": "2026-11-29T03:35:00Z",
-  "covered_until": "2026-11-30T01:16:00Z",
-  "covered_label": "9:35 AM (29 Nov) → 7:16 AM (Dhaka)",
-  "source": "web",
-  "title": "Iran claims new tanker mine strikes in Hormuz, a larger test weakens the Claude sabotage claims, and AI shoppers lift Black Friday",
-  "lead": "Iran says two more tankers hit mines in the Strait of Hormuz",
+  "covered_until": "2026-11-30T03:36:00Z",
+  "covered_label": "9:35 AM (29 Nov) → 9:36 AM (Dhaka)",
+  "source": "lists",
+  "title": "A renamed MIT panel ties Anthropic to encryption rumours, Axiom machine-checks a Riemann case, and Trump backs Huang before hearings",
+  "lead": "Renamed MIT panel ties Anthropic to rumoured encryption advance",
   "gist": [
-   "Iran says two more oil tankers hit mines in the Strait of Hormuz, a claim not yet independently confirmed.",
-   "A larger rerun of the first test of the Claude sabotage claims found a much smaller, statistically unclear gap.",
-   "Visitors who reached US retail sites through AI tools bought 68% more often than others on Black Friday.",
-   "Kevin Hassett warned that chip export rules would tighten if banned Nvidia chips are confirmed in Shanghai."
+   "An MIT workshop panel on 'the Anthropic results' was renamed, linking Anthropic to the rumoured AI advance against encryption; Anthropic has confirmed nothing.",
+   "Axiom published a Lean proof of the extended Riemann hypothesis for totally real and CM fields, conditional on three published theorems.",
+   "President Trump backed Jensen Huang and ruled out Blackwell for China as Huang prepares to face Congress over chips found in Shanghai.",
+   "Zelenskyy said Ukraine is ready for a ceasefire along the current front line; Russia has not responded."
   ],
   "coming": [
    [
-    "30 Nov–4 Dec",
-    "Amazon Web Services holds its re:Invent cloud and AI conference in Las Vegas, with chief executive Matt Garman's keynote on 1 December."
+    "1 Dec",
+    "Jensen Huang gives a closed-door interview to three House committees on Nvidia chips found in China."
    ],
    [
-    "1–2 Dec",
-    "Jensen Huang and Nvidia general counsel Tim Teter sit for closed-door interviews with three House committees on chip smuggling."
+    "1–3 Dec",
+    "Nvidia's GTC conference runs in Washington, D.C."
    ],
    [
-    "4 Dec",
-    "A UK parliamentary committee's deadline for Anthropic to hand over an unredacted METR report on AI speeding up research."
+    "3 Dec",
+    "Jensen Huang testifies before the Senate Banking Committee."
    ]
   ],
   "items": [
    {
-    "tab": "news",
-    "group": "Policy & geopolitics",
-    "level": "med",
+    "tab": "ai",
+    "group": "Industry & policy",
+    "level": "high",
     "conf": "reported",
-    "thread": "hormuz-crisis",
+    "update": true,
+    "thread": "ai-crypto-rumours",
+    "new": "A closed-door MIT workshop panel titled 'Understanding the Anthropic results' was renamed 'Discussion', and most of the workshop's speakers turned out to be members of the new cryptography review group.",
     "topics": [
-     "Iran",
-     "Strait of Hormuz",
-     "Oil"
+     "Anthropic",
+     "Cryptography",
+     "AI safety"
     ],
-    "t": "Iran says two more tankers hit mines in the Strait of Hormuz",
-    "s": "Iran's Revolutionary Guards said two more oil tankers struck sea mines in the Strait of Hormuz on Sunday. The claim has not been independently confirmed. Iran says the strait stays closed.",
-    "b": "Iran's Islamic Revolutionary Guard Corps said on Sunday that two more oil tankers had hit sea mines in the Strait of Hormuz. It called the ships \"violating\" vessels, meaning ships it says broke its closure of the waterway. The claim has not been independently confirmed, and the ships have not been publicly named.\n\nIran says the strait will stay closed until the United States \"recognizes Iran's position.\" The United States is keeping up its blockade of Iranian ports. Brent crude, the global oil benchmark, ended Friday at about $95 a barrel.\n\nFatih Birol, head of the International Energy Agency, has warned of higher energy prices this winter. Any confirmed damage to tankers would add to pressure on oil supplies.",
-    "why": "About a fifth of the world's oil passes through Hormuz, so attacks on shipping there affect fuel prices and inflation worldwide.",
+    "t": "Renamed MIT panel ties Anthropic to rumoured encryption advance",
+    "s": "A closed-door MIT workshop listed a panel on 'the Anthropic results', then renamed it. Most speakers belong to a new group preparing a statement on AI and encryption. Anthropic has confirmed nothing.",
+    "b": "The rumours of an AI breakthrough against encryption now point at Anthropic. The Lattice Frontier Workshop, an invitation-only meeting at MIT on 16 and 17 November, listed a noon panel on its second day called \"Understanding the Anthropic results.\" On 29 November the title was changed to simply \"Discussion.\"\n\nThe overlap with a new body is also drawing attention. Fourteen of the 17 people named on the workshop programme are founding members of the 21-member Cryptography Incident Review Group, which has posted only a note promising a forthcoming statement. MIT professor Vinod Vaikuntanathan, one of the workshop's hosts, wrote that \"the future of cryptography cannot depend solely on the hope that our existing assumptions survive AI.\" Anthropic engineer Steve Weis said the review group is not an Anthropic group.\n\nAnthropic has not described any result. AI commentator Andrew Curran argued that Claude has likely made a theoretical advance against lattice-based encryption without a practical attack on systems in use, and Elon Musk said he had heard similar rumours. What the results are, and whether they matter for real-world security, remains unknown until the group or Anthropic speaks.",
+    "why": "Lattice-based encryption is what governments chose to protect data against future quantum computers, so even a theoretical AI advance against it would shake the plans for securing the internet.",
     "term": [
-     "Blockade",
-     "Using military force to stop ships from entering or leaving a country's ports."
+     "Cryptanalysis",
+     "The study of how to break codes and encryption, or show that they are weaker than believed."
     ],
-    "detail": "<h4>First, the background</h4><p>The Strait of Hormuz is a narrow sea passage between Iran and Oman. It links the oil fields of the Persian Gulf to the open ocean. Tankers carrying about a fifth of the world's oil normally sail through it every day. Since the United States and Israel struck Iran in March, the strait has been at the centre of the conflict.</p><h4>What actually changed</h4><p>On Sunday, Iran's Revolutionary Guards said two more tankers hit mines. Iran had already said it would keep the strait closed. The United States, for its part, is blockading Iran's own ports. Neither the ships nor any damage have been independently confirmed.</p><h4>How it works</h4><p>A sea mine is an explosive placed in the water that goes off when a ship touches or passes near it. Mines are cheap but hard to find and clear. Even the threat of mines makes ship owners and insurers wary, so fewer ships risk the route. Think of a busy highway where a few drivers report potholes that wreck tyres: many others take a long detour or stay home, even if most of the road is fine.</p><h4>Why people care</h4><p>When less oil can reach the market, prices tend to rise. Higher oil prices feed into petrol, shipping and airline costs, and then into the prices of many goods. Brent crude was about $95 a barrel on Friday, and the International Energy Agency has warned of higher energy prices this winter.</p><h4>What happens next</h4><p>The key questions are whether the attacks are confirmed, which ships were hit, and whether Iran and the United States move toward talks. Clear details on shipping traffic through the strait will show how much oil is still getting out.</p><h4>Words to know</h4><ul><li><b>Strait:</b> a narrow strip of sea connecting two larger bodies of water.</li><li><b>Brent crude:</b> the main benchmark price for oil traded around the world.</li><li><b>Sea mine:</b> an underwater explosive that damages ships that touch or pass near it.</li></ul>",
+    "detail": "<h4>First, the background</h4><p>Almost everything private online, from bank logins to messages, is protected by encryption. Encryption works because certain maths problems are believed to be extremely hard to solve. Nobody has proved they are hard; people simply have not found a fast way to solve them.</p><h4>What actually changed</h4><p>A private MIT workshop on lattice cryptography had a panel titled \"Understanding the Anthropic results\". That title was later changed to \"Discussion\". Most of the speakers also founded a new group that says it will publish a statement. Together, these suggest that experts were shown something done with Anthropic's AI that they consider important.</p><h4>How it works</h4><p>Lattice encryption hides information inside a huge grid of points in many dimensions. Breaking it means finding a short path through that grid, which is like finding one specific grain of sand on a beach the size of a continent. An advance could make that search somewhat faster on paper without making it practical.</p><h4>Why people care</h4><p>The US government picked lattice schemes as the new standard to replace older methods such as RSA before quantum computers arrive. If AI can find weaknesses that humans missed, experts can no longer treat decades of failed human attacks as proof of safety.</p><h4>What happens next</h4><p>The review group's statement is the next step. It should say what was found, how serious it is, and whether any systems need changes. Until then, no deployed system is known to be affected. Anthropic said in July that its earlier work on HAWK and AES did not affect any production systems.</p><h4>Words to know</h4><ul><li><b>Lattice:</b> A regular grid of points in many dimensions, used as the basis of some modern encryption.</li><li><b>Post-quantum encryption:</b> Encryption designed to stay safe even against future quantum computers.</li></ul>",
     "src": [
      [
-      "The Star (article)",
-      "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/29/the-middle-east-war---iran-says-two-039violating039-oil-tankers-hit-sea-mines-in--the-strait-of-hormuz"
+      "@AndrewCurran_ (post)",
+      "https://x.com/AndrewCurran_/status/2127127873802911864"
      ],
      [
-      "A News (article)",
-      "https://www.anews.com.tr/world/2026/11/29/two-tankers-hit-naval-mines-in-strait-of-hormuz"
+      "CellCog (article)",
+      "https://cellcog.ai/blog/anthropic-cryptography-rumor/"
      ],
      [
-      "Report.az (article)",
-      "https://report.az/en/region/two-oil-tankers-hit-mines-in-strait-of-hormuz"
+      "OfficeChai (article)",
+      "https://officechai.com/miscellaneous/mit-workshop-panel-titled-understanding-the-anthropic-results-was-quietly-renamed-discussion-fuelling-rumours-of-an-ai-cryptography-breakthrough/"
      ],
      [
-      "AND Magazine (morning brief)",
-      "https://andmagazine.substack.com/p/morning-brief-29-november-2026"
+      "@kimmonismus (post)",
+      "https://x.com/kimmonismus/status/2127135295628013607"
+     ]
+    ]
+   },
+   {
+    "tab": "ai",
+    "group": "Research",
+    "level": "high",
+    "conf": "confirmed",
+    "thread": "axiom-erh",
+    "topics": [
+     "Axiom",
+     "Mathematics",
+     "Lean",
+     "Riemann hypothesis"
+    ],
+    "t": "Axiom publishes a machine-checked proof of a Riemann hypothesis case",
+    "s": "AI maths company Axiom released a Lean proof of the extended Riemann hypothesis for two large families of number fields. A computer has checked every step, though it relies on three published theorems.",
+    "b": "Axiom, a start-up that builds AI systems for mathematics, has published a computer-checked proof of the extended Riemann hypothesis for totally real and CM number fields. The result says that a family of important functions in number theory has no zeros in a region where mathematicians long suspected there were none. Every step has been checked by Lean, a program that verifies proofs line by line.\n\nThe proof is conditional on three published theorems, from papers by Xinyi Yuan and Shou-Wu Zhang and by Samit Dasgupta, Mahesh Kakde and colleagues. These are taken as given rather than re-proved. It builds on mathematician Levent Alpöge's earlier Lean proof for Dirichlet L-functions. Axiom chief executive Carina Hong said the work combined Axiom's own earlier results with arguments from Alpöge and Claude.\n\nAxiom also announced a new route to the generalised Ramanujan–Petersson conjecture that differs from Pierre Deligne's classic proof. A written paper has been posted, but the work has not yet been peer reviewed. Axiom says explanatory videos and posts will follow.",
+    "why": "Riemann-type questions sit at the centre of number theory, and a fully machine-checked result of this size shows AI-assisted maths moving from contest problems to research frontiers.",
+    "term": [
+     "Lean",
+     "A programming language and proof checker that confirms every step of a mathematical proof is correct."
+    ],
+    "detail": "<h4>First, the background</h4><p>The Riemann hypothesis is one of the most famous unsolved problems in maths. It predicts where special numbers called zeros of the zeta function lie, and this controls how prime numbers are spread out. The extended version asks the same question for more general number systems, called number fields.</p><h4>What actually changed</h4><p>Axiom has proved the extended version for two large families of number fields, called totally real and CM fields. The whole argument is written in Lean, so a computer has checked every step. Three published theorems are assumed rather than re-checked.</p><h4>How it works</h4><p>Writing a proof in Lean is like writing a recipe so precise that a machine can cook it without guessing. Any gap or mistake stops the program. AI systems help by drafting and filling in the huge number of small steps that a human would skip.</p><h4>Why people care</h4><p>Checking long proofs by hand can take experts years, and mistakes slip through. A machine-checked proof removes most of that doubt. It also shows that AI tools can now take part in work at the edge of research mathematics, not just solve exam-style puzzles.</p><h4>What happens next</h4><p>Mathematicians will study the written paper and the three assumed theorems. Peer review will judge how new the ideas are. The full Riemann hypothesis for all number fields remains open.</p><h4>Words to know</h4><ul><li><b>Number field:</b> A number system that extends ordinary fractions by adding roots of equations, such as the square root of 2.</li><li><b>Zeta function:</b> A function whose zeros encode how prime numbers are distributed.</li></ul>",
+    "src": [
+     [
+      "@axiommathai (post)",
+      "https://x.com/axiommathai/status/2127116318730235913"
+     ],
+     [
+      "AxiomMath (GitHub repo)",
+      "https://github.com/AxiomMath/erh-totally-real"
+     ],
+     [
+      "Digg (summary)",
+      "https://digg.com/ai/4bjv16rp"
      ]
     ]
    },
@@ -143,77 +181,245 @@
     "group": "Research",
     "level": "low",
     "conf": "reported",
-    "update": true,
-    "new": "A 21-member cryptography review panel says a statement is forthcoming; it has not been published.",
-    "thread": "ai-crypto-rumours",
+    "thread": "gdpx-legal",
     "topics": [
-     "Encryption",
-     "Scott Aaronson",
-     "AI research"
+     "Benchmarks",
+     "Legal AI",
+     "GPT-6.2 Astra",
+     "Gemini 4 Neon"
     ],
-    "t": "Cryptography review panel prepares a statement on AI encryption rumours",
-    "s": "A 21-member Cryptography Incident Review Group now lists a forthcoming statement, as rumours grow that AI labs have made a hidden theoretical advance related to encryption. No lab has confirmed any result.",
-    "b": "A 21-member panel called the Cryptography Incident Review Group now lists a \"forthcoming statement\" on its website. It comes amid rumours, repeated by computer scientist Scott Aaronson, that AI labs will soon reveal a major theoretical advance related to breaking encryption. The statement has not been published, and no AI lab has confirmed any result.",
-    "why": "Encryption protects banking, messaging and most of the internet, so any credible sign of a weakness draws attention from governments and security teams.",
+    "t": "No AI model reliably completes real legal tasks on a new test",
+    "s": "On the GDPx legal tasks, GPT-6.2 Astra was the only model to fully pass any, on 1.7% of them. Gemini 4 Neon led on partial credit with 41.3%.",
+    "b": "No AI model could reliably finish the legal tasks in the GDPx benchmark. GPT-6.2 Astra was the only model to fully pass any task, on 1.7% of them. On partial credit, Gemini 4 Neon led with 41.3%, ahead of Astra.",
+    "why": "It shows that top models still fall well short of finishing professional legal work on their own.",
     "src": [
      [
-      "The Decoder (article)",
-      "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/"
-     ],
-     [
-      "Shtetl-Optimized (Aaronson)",
-      "https://scottaaronson.blog/?p=10387"
+      "@SemiAnalysis_ (post)",
+      "https://x.com/SemiAnalysis_/status/2127190909913579862"
      ]
     ]
    },
    {
-    "tab": "tech",
-    "group": "Chips & Compute",
+    "tab": "ai",
+    "group": "Tools & agents",
     "level": "low",
-    "conf": "reported",
-    "update": true,
-    "new": "The White House's top economic adviser said chip export rules would tighten if the Shanghai reports are confirmed.",
-    "thread": "megaspeed-blackwell",
-    "topics": [
-     "Nvidia",
-     "Export controls",
-     "China",
-     "Alice Huang"
-    ],
-    "t": "White House adviser warns of tighter chip rules over Nvidia smuggling reports",
-    "s": "Kevin Hassett said US export controls would tighten if banned Nvidia Blackwell chips are confirmed to have reached a Shanghai data center. Representative Jim Himes said the inquiry should focus on Alice Huang.",
-    "b": "Kevin Hassett, director of the White House National Economic Council, said on CNN on Sunday that US export controls would be tightened if reports that banned Nvidia Blackwell chips reached a Shanghai data center are confirmed. He said sales of next-generation chips would face stricter oversight. Representative Jim Himes, the incoming chair of the House Intelligence Committee, said the investigation should focus on Alice Huang rather than Nvidia chief executive Jensen Huang.",
-    "why": "Tighter rules would affect where Nvidia and other US chipmakers can sell their most advanced AI chips.",
-    "src": [
-     [
-      "CNN (via ABC17)",
-      "https://abc17news.com/politics/national-politics/cnn-us-politics/2026/11/29/incoming-house-intel-chair-says-investigation-into-nvidia-scandal-should-focus-on-alice-huang/"
-     ],
-     [
-      "AI Weekly (digest)",
-      "https://aiweekly.co/ai-news-today"
-     ]
-    ]
-   },
-   {
-    "tab": "tech",
-    "group": "Chips & Compute",
-    "level": "low",
-    "conf": "reported",
-    "thread": "google-belgium-dc",
+    "conf": "confirmed",
+    "thread": "google-account-bans",
     "topics": [
      "Google",
-     "Data centers",
-     "Belgium"
+     "Gemini",
+     "Antigravity"
     ],
-    "t": "Google halts work on a Belgian data center in a permit dispute",
-    "s": "Google stopped construction at its data-center site in Farciennes, Belgium, after local officials said the work lacked the right permit. Google said it was following the authorities' direction.",
-    "b": "Google has stopped construction at its data-center site in Farciennes, in Belgium's Wallonia region, after local officials said the work was going ahead without the right permit. \"We have halted works consistent with the direction from local authorities,\" Google said.",
-    "why": "Local permits and public pushback are becoming a real brake on how fast tech companies can build AI data centers.",
+    "t": "Google promises fixes after a wave of wrongful account bans",
+    "s": "Developers reported Google accounts being suspended without warning. Google's Logan Kilpatrick promised a fix, and the most widely shared case was reversed.",
+    "b": "Developers reported their whole Google accounts being suspended without warning, and Elon Musk called it \"a four-alarm fire.\" Google's Logan Kilpatrick replied \"we will fix, you have my word.\" The most widely shared ban has been reversed and was not caused by use of Antigravity or Gemini.",
+    "why": "Losing a Google account can cut people off from email, files and payments, so false bans erode trust in Google's AI tools.",
     "src": [
      [
-      "The Next Web (article)",
-      "https://thenextweb.com/news/google-reportedly-halts-its-belgian-data-centre-in-a-wallonia-permit-row"
+      "@OfficialLoganK (via @theo)",
+      "https://x.com/theo/status/2127166262900130061"
+     ],
+     [
+      "@elonmusk (post)",
+      "https://x.com/elonmusk/status/2127100782973702443"
+     ]
+    ]
+   },
+   {
+    "tab": "tech",
+    "group": "Chips & Compute",
+    "level": "med",
+    "conf": "confirmed",
+    "update": true,
+    "thread": "megaspeed-blackwell",
+    "new": "Trump backed Jensen Huang and ruled out Blackwell sales to China, Gigabyte traced the Shanghai servers to a Malaysian customer, and Huang faces Congress this week.",
+    "topics": [
+     "Nvidia",
+     "Jensen Huang",
+     "Export controls",
+     "China"
+    ],
+    "t": "Trump backs Huang as Nvidia smuggling inquiry heads to Congress",
+    "s": "President Trump called Jensen Huang the Babe Ruth of chips and said China should not get Blackwell. Gigabyte traced the Shanghai servers to a Malaysian customer. Huang faces lawmakers on Tuesday and Thursday.",
+    "b": "President Donald Trump strongly defended Nvidia chief executive Jensen Huang days before Huang faces Congress over banned chips found in China. Speaking to reporters at the White House on Sunday, Trump said removing Huang would be \"like taking Babe Ruth off the Yankees.\" He said Nvidia has two new chips coming \"fairly soon\" that will make Blackwell obsolete. Asked whether China should get Blackwell chips, he said: \"No, not to Blackwell.\"\n\nTaiwanese server maker Gigabyte said serial numbers showed that servers with banned Nvidia chips found at a Shanghai site came from its late-2025 shipments to a Malaysian customer. It said they \"should not have ended up in Shanghai.\" The site is linked to Alice Huang, the figure at the centre of Jensen Huang's brief resignation.\n\nHuang is due to give a closed-door interview to three House committees on Tuesday and to testify publicly before the Senate Banking Committee on Thursday. He is reportedly not expected at public events during Nvidia's GTC conference in Washington this week.",
+    "why": "The case tests whether US export controls on AI chips can be enforced, and its outcome could tighten the rules for every chip seller.",
+    "mk": "Tighter export rules or penalties would affect Nvidia and server makers that sell through Southeast Asia.",
+    "term": [
+     "Export controls",
+     "Government rules that limit which products can be sold to certain countries."
+    ],
+    "detail": "<h4>First, the background</h4><p>The US bans sales of Nvidia's most powerful AI chips, called Blackwell, to China. In November, Jensen Huang briefly resigned over his ties to Alice Huang, a businesswoman later linked to a Shanghai data centre. Nvidia's board brought him back eleven days later. Reports then said banned Blackwell servers had been found at that Shanghai site.</p><h4>What actually changed</h4><p>Gigabyte, which built the servers, traced them to a customer in Malaysia. That points to the chips being moved on after sale. President Trump publicly backed Huang and said China should not get Blackwell. Congress will question Huang this week.</p><h4>How it works</h4><p>Chips are sold to server makers, who sell finished machines to customers around the world. Smuggling usually works like a parcel being re-addressed after leaving the shop: the first buyer is legal, but the goods are passed on to a banned destination.</p><h4>Why people care</h4><p>AI chips are now treated as strategic goods, like advanced weapons technology. If controls leak, the US may tighten them for everyone. That would affect where companies can sell and how much paperwork every sale needs.</p><h4>What happens next</h4><p>Huang speaks to House committees on Tuesday and the Senate Banking Committee on Thursday. White House adviser Kevin Hassett has said rules would tighten if the smuggling is confirmed. Nvidia's new chips, which Trump said are coming soon, have not been officially announced.</p><h4>Words to know</h4><ul><li><b>Blackwell:</b> Nvidia's current family of top AI chips.</li><li><b>Transcribed interview:</b> A recorded, closed-door question session with congressional staff.</li></ul>",
+    "src": [
+     [
+      "Business Standard (article)",
+      "https://www.business-standard.com/amp/world-news/without-jensen-it-wouldn-t-be-the-same-company-trump-praises-nvidia-ceo-126113000066_1.html"
+     ],
+     [
+      "Nation Press (article)",
+      "https://www.nationpress.com/international/trump-backs-nvidias-huang-ahead-of-hearings"
+     ],
+     [
+      "Reuters via MarketScreener (Gigabyte)",
+      "https://www.marketscreener.com/news/taiwan-s-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer-ce7851dedb88f526"
+     ],
+     [
+      "@KobeissiLetter (post)",
+      "https://x.com/KobeissiLetter/status/2127226483097874438"
+     ],
+     [
+      "@FirstSquawk (WSJ report)",
+      "https://x.com/FirstSquawk/status/2127168440167457118"
+     ]
+    ]
+   },
+   {
+    "tab": "tech",
+    "group": "Chips & Compute",
+    "level": "med",
+    "conf": "reported",
+    "thread": "amazon-trainium",
+    "topics": [
+     "Amazon",
+     "Trainium",
+     "AI chips",
+     "Nvidia"
+    ],
+    "t": "Amazon tests Trainium AI chips in data centers outside AWS",
+    "s": "Amazon is testing its Trainium AI chips in other companies' data centers and making them work with outside networking gear. It plans to sell the chips directly from late 2027.",
+    "b": "Amazon is testing its Trainium AI chips in data centers outside its own cloud, Amazon Web Services, as it prepares to sell them directly to other companies. It is also working to make the chips compatible with networking equipment from other makers, and has reportedly rehired sales executive Mike Clayville to lead the effort. Amazon has not confirmed these details.\n\nChief executive Andy Jassy said on the October earnings call that Amazon intends to sell Trainium outside AWS \"late in 2027.\" Until now, customers could only rent the chips through AWS. Amazon has not given prices, customers or volumes.",
+    "why": "Selling chips directly would make Amazon a new rival to Nvidia and give AI companies another source of computing power.",
+    "mk": "A direct Trainium business would put new price pressure on Nvidia and AMD in AI chips.",
+    "detail": "<h4>First, the background</h4><p>Training and running AI models needs huge numbers of specialised chips. Nvidia sells most of them. Amazon designed its own chip, Trainium, to cut costs, but has only rented it out inside its own cloud.</p><h4>What actually changed</h4><p>Amazon is now testing Trainium in data centres it does not own, and making it work with other companies' networking equipment. These are the practical steps needed before selling the chips to outside buyers.</p><h4>How it works</h4><p>Renting a chip in the cloud is like renting a car. Selling it directly is like opening a car dealership: buyers install the chips in their own buildings, connect them to their own networks and need support from the seller.</p><h4>Why people care</h4><p>More suppliers usually means lower prices and fewer shortages. Large AI companies want alternatives to Nvidia so they are not dependent on one firm.</p><h4>What happens next</h4><p>Amazon says direct sales should start in late 2027. Details on price, customers and support have not been published.</p><h4>Words to know</h4><ul><li><b>Trainium:</b> Amazon's own chip designed for training and running AI models.</li></ul>",
+    "src": [
+     [
+      "@wallstengine (post)",
+      "https://x.com/wallstengine/status/2127179500282896793"
+     ],
+     [
+      "explainx (article)",
+      "https://explainx.ai/blog/amazon-trainium-outside-aws-late-2027-jassy-bloomberg-what-is-confirmed-november-2026"
+     ]
+    ]
+   },
+   {
+    "tab": "tech",
+    "group": "Chips & Compute",
+    "level": "low",
+    "conf": "confirmed",
+    "thread": "colossus-2-tva",
+    "topics": [
+     "SpaceX",
+     "Colossus 2",
+     "Data centers",
+     "Energy"
+    ],
+    "t": "SpaceX's Colossus 2 AI data center connects to the TVA grid",
+    "s": "The Tennessee Valley Authority said SpaceX's Colossus 2 AI data center is now connected to its power grid, with large battery storage on site.",
+    "b": "The Tennessee Valley Authority said SpaceX's Colossus 2 AI data center in the Memphis area is now connected to its grid at half a megavolt. The site also has large-scale battery storage.",
+    "why": "Power supply is now one of the main limits on how fast AI companies can grow their computing.",
+    "src": [
+     [
+      "@TVAnews (post)",
+      "https://x.com/TVAnews/status/2127183212132925751"
+     ]
+    ]
+   },
+   {
+    "tab": "news",
+    "group": "Policy & geopolitics",
+    "level": "med",
+    "conf": "reported",
+    "thread": "hormuz-crisis",
+    "topics": [
+     "Iran",
+     "Strait of Hormuz",
+     "Oil"
+    ],
+    "t": "Iran says two more tankers hit mines in the Strait of Hormuz",
+    "s": "Iran's Revolutionary Guards said two more oil tankers struck sea mines in the Strait of Hormuz on Sunday. The claim has not been independently confirmed. Iran says the strait stays closed.",
+    "b": "Iran's Islamic Revolutionary Guard Corps said on Sunday that two more oil tankers had hit sea mines in the Strait of Hormuz. It called the ships \"violating\" vessels, meaning ships it says broke its closure of the waterway. The claim has not been independently confirmed, and the ships have not been publicly named.\n\nIran says the strait will stay closed until the United States \"recognizes Iran's position.\" The United States is keeping up its blockade of Iranian ports. Brent crude, the global oil benchmark, ended Friday at about $95 a barrel.\n\nFatih Birol, head of the International Energy Agency, has warned of higher energy prices this winter. Any confirmed damage to tankers would add to pressure on oil supplies.",
+    "why": "About a fifth of the world's oil passes through Hormuz, so attacks on shipping there affect fuel prices and inflation worldwide.",
+    "term": [
+     "Blockade",
+     "Using military force to stop ships from entering or leaving a country's ports."
+    ],
+    "detail": "<h4>First, the background</h4><p>The Strait of Hormuz is a narrow sea passage between Iran and Oman. It links the oil fields of the Persian Gulf to the open ocean. Tankers carrying about a fifth of the world's oil normally sail through it every day. Since the United States and Israel struck Iran in March, the strait has been at the centre of the conflict.</p><h4>What actually changed</h4><p>On Sunday, Iran's Revolutionary Guards said two more tankers hit mines. Iran had already said it would keep the strait closed. The United States, for its part, is blockading Iran's own ports. Neither the ships nor any damage have been independently confirmed.</p><h4>How it works</h4><p>A sea mine is an explosive placed in the water that goes off when a ship touches or passes near it. Mines are cheap but hard to find and clear. Even the threat of mines makes ship owners and insurers wary, so fewer ships risk the route. Think of a busy highway where a few drivers report potholes that wreck tyres: many others take a long detour or stay home, even if most of the road is fine.</p><h4>Why people care</h4><p>When less oil can reach the market, prices tend to rise. Higher oil prices feed into petrol, shipping and airline costs, and then into the prices of many goods. Brent crude was about $95 a barrel on Friday, and the International Energy Agency has warned of higher energy prices this winter.</p><h4>What happens next</h4><p>The key questions are whether the attacks are confirmed, which ships were hit, and whether Iran and the United States move toward talks. Clear details on shipping traffic through the strait will show how much oil is still getting out.</p><h4>Words to know</h4><ul><li><b>Strait:</b> a narrow strip of sea connecting two larger bodies of water.</li><li><b>Brent crude:</b> the main benchmark price for oil traded around the world.</li><li><b>Sea mine:</b> an underwater explosive that damages ships that touch or pass near it.</li></ul>",
+    "src": [
+     [
+      "The Star (article)",
+      "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/29/the-middle-east-war---iran-says-two-039violating039-oil-tankers-hit-sea-mines-in--the-strait-of-hormuz"
+     ],
+     [
+      "A News (article)",
+      "https://www.anews.com.tr/world/2026/11/29/two-tankers-hit-naval-mines-in-strait-of-hormuz"
+     ],
+     [
+      "Report.az (article)",
+      "https://report.az/en/region/two-oil-tankers-hit-mines-in-strait-of-hormuz"
+     ],
+     [
+      "AND Magazine (morning brief)",
+      "https://andmagazine.substack.com/p/morning-brief-29-november-2026"
+     ]
+    ]
+   },
+   {
+    "tab": "news",
+    "group": "Policy & geopolitics",
+    "level": "med",
+    "conf": "reported",
+    "thread": "ukraine-ceasefire",
+    "topics": [
+     "Ukraine",
+     "Russia",
+     "Ceasefire"
+    ],
+    "t": "Zelenskyy says Ukraine is ready for a ceasefire along the front line",
+    "s": "President Volodymyr Zelenskyy said Ukraine would accept a ceasefire along the current front line and move to talks, while rejecting any recognition of annexations. President Trump welcomed it.",
+    "b": "Ukrainian President Volodymyr Zelenskyy said on Sunday that Ukraine is ready for a ceasefire along the current front line, followed by peace talks. He called it a very big compromise. He said Ukraine would still not recognise Russia's claims to occupied land.\n\nPresident Donald Trump said Zelenskyy is ready to accept a ceasefire along the current contact line and treated it as progress. Russia has not accepted the proposal, and fighting continued.",
+    "why": "A ceasefire would be the biggest step toward ending Europe's largest war since 1945, with effects on energy prices and defence spending.",
+    "term": [
+     "Line of contact",
+     "The front line where two armies currently face each other."
+    ],
+    "detail": "<h4>First, the background</h4><p>Russia invaded Ukraine in February 2022. Russian forces hold parts of eastern and southern Ukraine. Many earlier attempts at talks failed, partly because Ukraine refused to give up land.</p><h4>What actually changed</h4><p>Zelenskyy now says Ukraine would stop fighting where the armies currently stand and then negotiate. He still says Ukraine will not legally recognise Russia's claims to the occupied regions.</p><h4>How it works</h4><p>A ceasefire on the line of contact freezes the map without settling who owns what. It is like pausing a game and agreeing to talk about the score later.</p><h4>Why people care</h4><p>An end to fighting would save lives and could lower energy prices and risk in Europe. It also shapes how much the US and Europe spend on defence.</p><h4>What happens next</h4><p>Everything depends on Russia's response, which has not been given. Any deal would also need rules on monitoring and security guarantees.</p><h4>Words to know</h4><ul><li><b>Annexation:</b> When one country declares another country's land to be its own.</li></ul>",
+    "src": [
+     [
+      "UNN (article)",
+      "https://unn.ua/en/news/trump-considers-zelenskyys-readiness-for-a-ceasefire-along-the-line-of-contact-to-be-progress"
+     ],
+     [
+      "UNITED24 Media (article)",
+      "https://united24media.com/war-in-ukraine/ukraine-ready-for-ceasefire-along-current-front-line-and-peace-talks-zelenskyy-says-24811"
+     ],
+     [
+      "@FirstSquawk (post)",
+      "https://x.com/FirstSquawk/status/2127167883650445507"
+     ]
+    ]
+   },
+   {
+    "tab": "news",
+    "group": "Policy & geopolitics",
+    "level": "low",
+    "conf": "reported",
+    "thread": "spain-election",
+    "topics": [
+     "Spain",
+     "Elections"
+    ],
+    "t": "Spain's conservatives win election and will govern with far-right Vox",
+    "s": "The People's Party won Spain's election and is expected to form a coalition with Vox, ending Pedro Sánchez's time as prime minister.",
+    "b": "The conservative People's Party won the most seats in Spain's general election and is expected to form a majority coalition with the hard-right Vox party. Alberto Núñez Feijóo is set to become prime minister, replacing Socialist Pedro Sánchez. It would bring the far right into Spain's central government for the first time.",
+    "why": "It is the latest major European shift to the right and changes the politics of the EU's fourth-largest economy.",
+    "src": [
+     [
+      "@Reuters (post)",
+      "https://x.com/Reuters/status/2127226119073984626"
+     ],
+     [
+      "@business (post)",
+      "https://x.com/business/status/2127189011076665534"
      ]
     ]
    },
