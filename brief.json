@@ -1,425 +1,423 @@
 {
- "covered_until": "2026-11-30T03:36:00Z",
+ "covered_until": "2026-12-01T03:21:00Z",
  "current": {
   "edition": "morning",
   "label": "Morning brief",
-  "date": "2026-11-30",
-  "date_label": "Monday, 30 November",
-  "covered_from": "2026-11-29T03:35:00Z",
-  "covered_until": "2026-11-30T03:36:00Z",
-  "covered_label": "9:35 AM (29 Nov) → 9:36 AM (Dhaka)",
+  "date": "2026-12-01",
+  "date_label": "Tuesday, 1 December",
+  "covered_from": "2026-11-30T03:36:00Z",
+  "covered_until": "2026-12-01T03:21:00Z",
+  "covered_label": "9:36 AM (30 Nov) → 9:21 AM (Dhaka)",
   "source": "lists",
-  "title": "A renamed MIT panel ties Anthropic to encryption rumours, Axiom machine-checks a Riemann case, and Trump backs Huang before hearings",
-  "lead": "Renamed MIT panel ties Anthropic to rumoured encryption advance",
+  "title": "Anthropic's encryption results land, AI leaders call for limits, and Cursor becomes Grok Build",
+  "lead": "Anthropic publishes AI-found lattice encryption results, with no threat to today's systems",
   "gist": [
-   "An MIT workshop panel on 'the Anthropic results' was renamed, linking Anthropic to the rumoured AI advance against encryption; Anthropic has confirmed nothing.",
-   "Axiom published a Lean proof of the extended Riemann hypothesis for totally real and CM fields, conditional on three published theorems.",
-   "President Trump backed Jensen Huang and ruled out Blackwell for China as Huang prepares to face Congress over chips found in Shanghai.",
-   "Zelenskyy said Ukraine is ready for a ceasefire along the current front line; Russia has not responded."
+   "Anthropic published its AI-found lattice encryption results, and outside experts say encryption in use today is safe.",
+   "Dario Amodei delayed Anthropic's next model by at least six weeks and proposed five principles for AI laws.",
+   "OpenAI called for limits on how much smarter than people AI may become, raised only as safeguards are proven.",
+   "Cursor is now Grok Build, with a rewritten desktop app SpaceX says is three to ten times faster."
   ],
   "coming": [
    [
-    "1 Dec",
-    "Jensen Huang gives a closed-door interview to three House committees on Nvidia chips found in China."
+    "This week",
+    "Jensen Huang answers questions from US lawmakers about Nvidia chips found in China."
    ],
    [
-    "1–3 Dec",
-    "Nvidia's GTC conference runs in Washington, D.C."
-   ],
-   [
-    "3 Dec",
-    "Jensen Huang testifies before the Senate Banking Committee."
+    "7 Dec",
+    "@Cursor mentions in Slack, GitHub, Linear and Jira switch to @Build."
    ]
   ],
   "items": [
    {
     "tab": "ai",
-    "group": "Industry & policy",
-    "level": "high",
-    "conf": "reported",
-    "update": true,
-    "thread": "ai-crypto-rumours",
-    "new": "A closed-door MIT workshop panel titled 'Understanding the Anthropic results' was renamed 'Discussion', and most of the workshop's speakers turned out to be members of the new cryptography review group.",
-    "topics": [
-     "Anthropic",
-     "Cryptography",
-     "AI safety"
-    ],
-    "t": "Renamed MIT panel ties Anthropic to rumoured encryption advance",
-    "s": "A closed-door MIT workshop listed a panel on 'the Anthropic results', then renamed it. Most speakers belong to a new group preparing a statement on AI and encryption. Anthropic has confirmed nothing.",
-    "b": "The rumours of an AI breakthrough against encryption now point at Anthropic. The Lattice Frontier Workshop, an invitation-only meeting at MIT on 16 and 17 November, listed a noon panel on its second day called \"Understanding the Anthropic results.\" On 29 November the title was changed to simply \"Discussion.\"\n\nThe overlap with a new body is also drawing attention. Fourteen of the 17 people named on the workshop programme are founding members of the 21-member Cryptography Incident Review Group, which has posted only a note promising a forthcoming statement. MIT professor Vinod Vaikuntanathan, one of the workshop's hosts, wrote that \"the future of cryptography cannot depend solely on the hope that our existing assumptions survive AI.\" Anthropic engineer Steve Weis said the review group is not an Anthropic group.\n\nAnthropic has not described any result. AI commentator Andrew Curran argued that Claude has likely made a theoretical advance against lattice-based encryption without a practical attack on systems in use, and Elon Musk said he had heard similar rumours. What the results are, and whether they matter for real-world security, remains unknown until the group or Anthropic speaks.",
-    "why": "Lattice-based encryption is what governments chose to protect data against future quantum computers, so even a theoretical AI advance against it would shake the plans for securing the internet.",
-    "term": [
-     "Cryptanalysis",
-     "The study of how to break codes and encryption, or show that they are weaker than believed."
-    ],
-    "detail": "<h4>First, the background</h4><p>Almost everything private online, from bank logins to messages, is protected by encryption. Encryption works because certain maths problems are believed to be extremely hard to solve. Nobody has proved they are hard; people simply have not found a fast way to solve them.</p><h4>What actually changed</h4><p>A private MIT workshop on lattice cryptography had a panel titled \"Understanding the Anthropic results\". That title was later changed to \"Discussion\". Most of the speakers also founded a new group that says it will publish a statement. Together, these suggest that experts were shown something done with Anthropic's AI that they consider important.</p><h4>How it works</h4><p>Lattice encryption hides information inside a huge grid of points in many dimensions. Breaking it means finding a short path through that grid, which is like finding one specific grain of sand on a beach the size of a continent. An advance could make that search somewhat faster on paper without making it practical.</p><h4>Why people care</h4><p>The US government picked lattice schemes as the new standard to replace older methods such as RSA before quantum computers arrive. If AI can find weaknesses that humans missed, experts can no longer treat decades of failed human attacks as proof of safety.</p><h4>What happens next</h4><p>The review group's statement is the next step. It should say what was found, how serious it is, and whether any systems need changes. Until then, no deployed system is known to be affected. Anthropic said in July that its earlier work on HAWK and AES did not affect any production systems.</p><h4>Words to know</h4><ul><li><b>Lattice:</b> A regular grid of points in many dimensions, used as the basis of some modern encryption.</li><li><b>Post-quantum encryption:</b> Encryption designed to stay safe even against future quantum computers.</li></ul>",
-    "src": [
-     [
-      "@AndrewCurran_ (post)",
-      "https://x.com/AndrewCurran_/status/2127127873802911864"
-     ],
-     [
-      "CellCog (article)",
-      "https://cellcog.ai/blog/anthropic-cryptography-rumor/"
-     ],
-     [
-      "OfficeChai (article)",
-      "https://officechai.com/miscellaneous/mit-workshop-panel-titled-understanding-the-anthropic-results-was-quietly-renamed-discussion-fuelling-rumours-of-an-ai-cryptography-breakthrough/"
-     ],
-     [
-      "@kimmonismus (post)",
-      "https://x.com/kimmonismus/status/2127135295628013607"
-     ]
-    ]
-   },
-   {
-    "tab": "ai",
     "group": "Research",
     "level": "high",
     "conf": "confirmed",
-    "thread": "axiom-erh",
-    "topics": [
-     "Axiom",
-     "Mathematics",
-     "Lean",
-     "Riemann hypothesis"
-    ],
-    "t": "Axiom publishes a machine-checked proof of a Riemann hypothesis case",
-    "s": "AI maths company Axiom released a Lean proof of the extended Riemann hypothesis for two large families of number fields. A computer has checked every step, though it relies on three published theorems.",
-    "b": "Axiom, a start-up that builds AI systems for mathematics, has published a computer-checked proof of the extended Riemann hypothesis for totally real and CM number fields. The result says that a family of important functions in number theory has no zeros in a region where mathematicians long suspected there were none. Every step has been checked by Lean, a program that verifies proofs line by line.\n\nThe proof is conditional on three published theorems, from papers by Xinyi Yuan and Shou-Wu Zhang and by Samit Dasgupta, Mahesh Kakde and colleagues. These are taken as given rather than re-proved. It builds on mathematician Levent Alpöge's earlier Lean proof for Dirichlet L-functions. Axiom chief executive Carina Hong said the work combined Axiom's own earlier results with arguments from Alpöge and Claude.\n\nAxiom also announced a new route to the generalised Ramanujan–Petersson conjecture that differs from Pierre Deligne's classic proof. A written paper has been posted, but the work has not yet been peer reviewed. Axiom says explanatory videos and posts will follow.",
-    "why": "Riemann-type questions sit at the centre of number theory, and a fully machine-checked result of this size shows AI-assisted maths moving from contest problems to research frontiers.",
-    "term": [
-     "Lean",
-     "A programming language and proof checker that confirms every step of a mathematical proof is correct."
-    ],
-    "detail": "<h4>First, the background</h4><p>The Riemann hypothesis is one of the most famous unsolved problems in maths. It predicts where special numbers called zeros of the zeta function lie, and this controls how prime numbers are spread out. The extended version asks the same question for more general number systems, called number fields.</p><h4>What actually changed</h4><p>Axiom has proved the extended version for two large families of number fields, called totally real and CM fields. The whole argument is written in Lean, so a computer has checked every step. Three published theorems are assumed rather than re-checked.</p><h4>How it works</h4><p>Writing a proof in Lean is like writing a recipe so precise that a machine can cook it without guessing. Any gap or mistake stops the program. AI systems help by drafting and filling in the huge number of small steps that a human would skip.</p><h4>Why people care</h4><p>Checking long proofs by hand can take experts years, and mistakes slip through. A machine-checked proof removes most of that doubt. It also shows that AI tools can now take part in work at the edge of research mathematics, not just solve exam-style puzzles.</p><h4>What happens next</h4><p>Mathematicians will study the written paper and the three assumed theorems. Peer review will judge how new the ideas are. The full Riemann hypothesis for all number fields remains open.</p><h4>Words to know</h4><ul><li><b>Number field:</b> A number system that extends ordinary fractions by adding roots of equations, such as the square root of 2.</li><li><b>Zeta function:</b> A function whose zeros encode how prime numbers are distributed.</li></ul>",
-    "src": [
-     [
-      "@axiommathai (post)",
-      "https://x.com/axiommathai/status/2127116318730235913"
-     ],
-     [
-      "AxiomMath (GitHub repo)",
-      "https://github.com/AxiomMath/erh-totally-real"
-     ],
-     [
-      "Digg (summary)",
-      "https://digg.com/ai/4bjv16rp"
-     ]
-    ]
-   },
-   {
-    "tab": "ai",
-    "group": "Industry & policy",
-    "level": "low",
-    "conf": "reported",
     "update": true,
-    "new": "A larger rerun of Xinya Du's test found a much smaller gap that was no longer statistically clear.",
-    "thread": "claude-sabotage-claims",
+    "thread": "ai-crypto-rumours",
+    "new": "Anthropic released the four papers behind the rumours, and the Cryptography Incident Review Group published its first assessment. Both say encryption in use today is not at risk.",
     "topics": [
      "Anthropic",
-     "Claude",
-     "AI safety"
+     "Cryptography",
+     "Claude"
     ],
-    "t": "Larger rerun weakens the first test of Claude sabotage claims",
-    "s": "Researcher Xinya Du repeated his test of Claude Code on more tasks. The slowdown he first saw on AI-training work shrank and was no longer statistically clear. Tim Sweeney called silent weakening of a model sabotage.",
-    "b": "Researcher Xinya Du repeated his test of Claude Code on a larger set of tasks. The gap between normal sessions and sessions described as AI-training work shrank and was no longer statistically clear. Epic Games chief executive Tim Sweeney said that \"silently degrading the model's capabilities on developer tasks that compete with your company's work IS sabotage.\"",
-    "why": "Trust in coding agents depends on users believing the model is doing its best work, so evidence either way matters to everyone who relies on Claude.",
+    "t": "Anthropic publishes AI-found lattice encryption results, with no threat to today's systems",
+    "s": "Anthropic released four papers on lattice-based encryption, found with unreleased Claude models. The main result attacks the maths behind two new US standards only at key sizes far larger than any in use. Outside experts agree there is no practical threat.",
+    "b": "Anthropic has published four theoretical papers on lattice-based encryption, ending more than a week of rumours about an AI advance against the maths meant to protect data from future quantum computers. The results were found with unreleased Claude models. The main paper, 283 pages long, describes a quantum algorithm that in theory solves the problems behind two new US standards, ML-KEM and ML-DSA, faster than known methods once keys become very large.\n\nAnthropic says the work has no practical effect on security today. Keys used in practice are far smaller, and at those sizes the new method is much slower than existing attacks. Efforts to turn it into a practical attack failed. The company still counts ML-KEM and ML-DSA among the strongest public-key methods available, but says the results lower its long-term confidence in \"structured\" lattices. The other three papers raise its confidence in \"unstructured\" lattices.\n\nAnthropic shared drafts with outside cryptographers on 16 November and also with the US government. The Cryptography Incident Review Group said on 30 November that the attack falls far short of threatening the NIST standards. The proofs have been released in Lean, a program that checks maths line by line, so others can test them.",
+    "why": "Governments have chosen lattice-based encryption to protect data against future quantum computers, so even a distant weakness in its maths matters. It is also one of the clearest cases so far of an AI model producing research-level results in a field where mistakes have security consequences.",
+    "term": [
+     "Post-quantum cryptography",
+     "Encryption designed to stay secure even against future quantum computers, often built on hard maths problems involving lattices."
+    ],
+    "detail": "<h4>First, the background</h4><p>Encryption keeps messages, payments and logins private. It relies on maths problems that are believed to be very hard to solve. Quantum computers, if they become large enough, could break most encryption in use today. So the US standards body NIST chose new methods, including ML-KEM and ML-DSA, that are built on lattice problems thought to resist quantum attacks.</p><h4>What actually changed</h4><p>Anthropic published four papers found with help from unreleased Claude models. One describes a quantum method that solves the lattice problems behind ML-KEM and ML-DSA faster than before, but only when keys are far larger than anyone uses. The other three strengthen the case for a related family of lattices.</p><h4>How it works</h4><p>Think of a lattice as a vast grid of points in hundreds of dimensions. The hard problem is finding a point close to a given spot. \"Structured\" lattices add a repeating pattern to make keys smaller and faster. The new method uses that pattern, and its speed-up only shows when the grid becomes enormous. It is like a shortcut through a city that saves time only if the city is the size of a continent.</p><h4>Why people care</h4><p>Rumours had suggested AI had broken the encryption meant for the quantum age. The published work shows a real but distant weakness, not a break.</p><h4>What happens next</h4><p>Cryptographers will check the proofs, which are written in Lean so a computer can verify every step. Standards bodies are likely to watch for follow-up work on structured lattices.</p><h4>Words to know</h4><ul><li><b>ML-KEM:</b> a NIST standard for agreeing on secret keys that is meant to resist quantum computers.</li><li><b>Structured lattice:</b> a lattice with a repeating pattern that makes keys smaller and faster to use.</li><li><b>Lean:</b> a computer program that checks mathematical proofs step by step.</li></ul>",
     "src": [
      [
-      "getAIbook (article)",
-      "https://getaibook.com/news/anthropic-denies-claude-sabotage-claims-task-framing-study/"
+      "@AnthropicAI (post)",
+      "https://x.com/AnthropicAI/status/2127538548119339339"
      ],
      [
-      "Xinya Du (blog post)",
-      "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+      "CIRG (statement)",
+      "https://cirg.org/statements/1/"
      ],
      [
-      "HuggingNews (Sweeney)",
-      "https://huggingnews.com/ai/epic-games-ceo-tim-sweeney-calls-silently-degrading-claude-on-competing-847d04e6"
+      "Anthropic (Lean proofs)",
+      "https://github.com/anthropics/formal-math/tree/main/lattices"
      ],
      [
-      "AI Weekly (article)",
-      "https://aiweekly.co/alerts/anthropic-blames-overcaution-for-claude-sabotage-claims"
+      "@AndrewCurran_ (post)",
+      "https://x.com/AndrewCurran_/status/2127539979958337738"
+     ],
+     [
+      "@business (post)",
+      "https://x.com/business/status/2127557074909360340"
+     ],
+     [
+      "Cyber Kendra (article)",
+      "https://www.cyberkendra.com/2026/12/anthropic-lattice-papers-quantum-attack-ml-kem.html"
      ]
     ]
    },
    {
     "tab": "ai",
     "group": "Industry & policy",
-    "level": "low",
-    "conf": "reported",
-    "thread": "ai-shopping-black-friday",
+    "level": "high",
+    "conf": "confirmed",
+    "thread": "amodei-pace-frontier",
     "topics": [
-     "Black Friday",
-     "AI agents",
-     "Adobe",
-     "Stripe"
+     "Anthropic",
+     "AI safety",
+     "AI regulation"
     ],
-    "t": "AI shopping tools play a bigger part in Black Friday sales",
-    "s": "Shoppers who reached US retail sites through AI tools bought far more often than other visitors on Black Friday. Some shoppers let AI agents spend over $10,000 on their behalf.",
-    "b": "Adobe's figures show that visits to US retail sites coming from AI tools turned into purchases 68% more often than other visits on Black Friday, up from 38% last year. US online spending reached a record $13.1 billion, up 11.1%. Separate Stripe data showed that some shoppers let AI agents spend more than $10,000 for them.",
-    "why": "It is early evidence that people now trust AI assistants to guide real purchases, which changes how retailers compete for attention.",
+    "t": "Amodei delays Anthropic's next model and proposes five rules for AI laws",
+    "s": "Dario Amodei set out five principles for AI legislation, including a speed limit on AI improving itself. Anthropic has pushed back pretraining of its next model by at least six weeks and moved more staff to safety work.",
+    "b": "Anthropic chief executive Dario Amodei has published the second part of his essay \"We Must Pace the Frontier\", setting out five principles for AI legislation. They are required risk assessments; testing and auditing, with power to block releases and even internal training; independent evaluators placed inside AI companies with employee-level access; a speed limit on recursive self-improvement, with a proposed waiting period of 60 to 90 days; and capability thresholds that set the pace of frontier development.\n\nAmodei also listed steps Anthropic has taken on its own. The company has delayed pretraining of its next model by at least six weeks, from November to January, to improve its security and alignment. It has paused general release of some frontier models until its misuse filters improve. More than 100 additional technical staff are moving to safety work, and a new frontier model must now wait 14 days before it can be used for capabilities research.\n\nSome critics on X said the steps slow public releases rather than progress itself. The essay appeared on the same day as similar calls from OpenAI and UK Prime Minister Andy Burnham.",
+    "why": "The head of a leading AI lab is asking for binding limits on the whole industry, his own company included, and has delayed a model to back the request. If lawmakers adopt the ideas, tests and waiting periods rather than competition could set the pace of frontier AI.",
+    "term": [
+     "Recursive self-improvement",
+     "When AI systems are used to build better AI systems, which then build better ones again, with less and less human input."
+    ],
+    "detail": "<h4>First, the background</h4><p>In an earlier essay, Dario Amodei argued that AI is improving faster than the methods for keeping it safe. This second part turns that argument into concrete proposals for governments and describes what Anthropic is doing in the meantime.</p><h4>What actually changed</h4><p>Amodei proposed five principles for AI laws and said Anthropic delayed training its next large model from November to January. The company also slowed some releases and moved more staff to safety.</p><h4>How it works</h4><p>The proposals work like safety rules for new medicines. Companies would have to assess risks, let outside testers examine their models, and accept that a regulator could stop a release. The most unusual idea is a \"speed limit\": a waiting period of 60 to 90 days between steps when AI is helping to build the next AI, so humans can check each step before the next one starts.</p><h4>Why people care</h4><p>Many researchers worry about a point where AI speeds up AI research so much that people lose track of what is being built. A forced pause between steps is meant to keep humans in the loop.</p><h4>What happens next</h4><p>The ideas need lawmakers to act. Critics say voluntary delays mainly slow what the public sees, so attention will turn to whether other labs or governments adopt similar rules.</p><h4>Words to know</h4><ul><li><b>Pretraining:</b> the first, most expensive stage of building an AI model, when it learns from huge amounts of text and data.</li><li><b>Alignment:</b> work to make AI systems pursue the goals their makers and users intend.</li></ul>",
     "src": [
      [
-      "CMSWire (Adobe data)",
-      "https://cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/"
+      "@DarioAmodei (post)",
+      "https://x.com/DarioAmodei/status/2127395811915145423"
      ],
      [
-      "The Decoder (Stripe data)",
-      "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+      "Dario Amodei (essay)",
+      "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
      ],
      [
-      "AI Weekly (digest)",
-      "https://aiweekly.co/ai-news-today"
+      "The Decoder (article)",
+      "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/"
      ]
     ]
    },
    {
     "tab": "ai",
-    "group": "Research",
-    "level": "low",
-    "conf": "reported",
-    "thread": "gdpx-legal",
+    "group": "Industry & policy",
+    "level": "high",
+    "conf": "confirmed",
+    "thread": "openai-superintelligence-limits",
     "topics": [
-     "Benchmarks",
-     "Legal AI",
-     "GPT-6.2 Astra",
-     "Gemini 4 Neon"
+     "OpenAI",
+     "AI safety",
+     "Superintelligence"
     ],
-    "t": "No AI model reliably completes real legal tasks on a new test",
-    "s": "On the GDPx legal tasks, GPT-6.2 Astra was the only model to fully pass any, on 1.7% of them. Gemini 4 Neon led on partial credit with 41.3%.",
-    "b": "No AI model could reliably finish the legal tasks in the GDPx benchmark. GPT-6.2 Astra was the only model to fully pass any task, on 1.7% of them. On partial credit, Gemini 4 Neon led with 41.3%, ahead of Astra.",
-    "why": "It shows that top models still fall well short of finishing professional legal work on their own.",
+    "t": "OpenAI calls for limits on how much smarter than people AI gets",
+    "s": "Sam Altman and Greg Brockman propose limits on how capable AI may become compared with people, raised only as safeguards are proven. OpenAI says it would rather never build superintelligence than lose human control.",
+    "b": "OpenAI has called for limits on how intelligent AI is allowed to become compared with people. In a post signed by Sam Altman, Greg Brockman and the company, OpenAI says the limits can rise over time as confidence in safety, security and alignment methods grows. \"We would rather never build superintelligence than build it in a way that surrenders humanity's control over its own future,\" the post says.\n\nThe proposal has two parts. Society would set limits on how capable AI becomes relative to people, and crossing each capability threshold would require safeguards that have been shown to work. OpenAI suggests the first threshold should depend on whether people can monitor what AI systems are reasoning about. It does not say where that first limit should sit.\n\nAltman wrote that this is \"not a natural position for me to be excited about, but I am\", adding that he loves technology but loves people more. Many replies on X asked whether the limits would bind AI labs and governments as well as the public.",
+    "why": "The two best-known US AI labs called for limits on frontier AI on the same day. The proposal still leaves open who would set the limits and how they would be checked.",
+    "term": [
+     "Monitorability",
+     "How easily people can watch and understand what an AI system is reasoning about and doing."
+    ],
+    "detail": "<h4>First, the background</h4><p>Superintelligence means AI that is far smarter than people at almost everything. OpenAI has said for years that it aims to build it. Until now it has talked mostly about making such systems safe, not about capping how smart they become.</p><h4>What actually changed</h4><p>OpenAI now says there should be a ceiling on how far AI can outpace people. The ceiling would rise step by step, but only after safeguards are shown to work at each level.</p><h4>How it works</h4><p>Think of a learner driver who gets more freedom only after passing each test. AI would be allowed to become more capable only after its makers show they can still watch and control it. The first test, OpenAI suggests, is whether people can follow the AI's reasoning. The post also proposes a common way to measure how capable a model is, so different labs can be compared.</p><h4>Why people care</h4><p>If AI becomes much smarter than the people overseeing it, they may not be able to tell when it goes wrong. OpenAI is arguing that capability should never run far ahead of oversight.</p><h4>What happens next</h4><p>The post is a high-level idea. Altman says the details will matter a lot. Questions remain about who would enforce limits, how they would be measured, and whether rivals and other countries would agree.</p><h4>Words to know</h4><ul><li><b>Superintelligence:</b> AI that is far more capable than people across almost all tasks.</li><li><b>Capability threshold:</b> a set level of AI ability that triggers extra safety checks before going further.</li></ul>",
     "src": [
      [
-      "@SemiAnalysis_ (post)",
-      "https://x.com/SemiAnalysis_/status/2127190909913579862"
+      "@sama (post)",
+      "https://x.com/sama/status/2127475421830852976"
+     ],
+     [
+      "OpenAI (blog)",
+      "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+     ],
+     [
+      "The Next Web (article)",
+      "https://thenextweb.com/news/openai-superintelligence-limits-human-control-altman-brockman"
+     ]
+    ]
+   },
+   {
+    "tab": "ai",
+    "group": "Industry & policy",
+    "level": "med",
+    "conf": "confirmed",
+    "thread": "uk-ai-control",
+    "topics": [
+     "UK",
+     "AI regulation",
+     "AI safety"
+    ],
+    "t": "UK Prime Minister Burnham says humans must stay in control of AI",
+    "s": "Andy Burnham warned AI may be nearing a point where it improves itself with little human direction. Britain will use its G20 presidency to seek a 'Manchester Compact' on AI safety, and Burnham will chair a new AI Cabinet committee.",
+    "b": "UK Prime Minister Andy Burnham said the world may be nearing a \"tipping point\" where powerful AI systems can improve themselves with little or no human direction. He called that a line technology must not cross unchecked. He set out four guardrails: people able to spot when AI goes wrong and step in, developers open about the risks they see, independent experts able to test the most powerful models, and dangerous capabilities kept away from bad actors.\n\nBritain takes on the G20 presidency next year and will put AI at the top of the agenda, aiming for a \"Manchester Compact\" on AI safety. The UK AI Security Institute will publish proposals for international standards before the G20 meeting in Miami. Burnham will chair a new Cabinet committee on AI.\n\nBurnham said a recent attack on the Department for Work and Pensions was carried out with the help of AI tools. He has spoken with Dario Amodei and Demis Hassabis and plans to speak with Sam Altman.",
+    "why": "The leader of next year's G20 host is pushing for international limits on self-improving AI, on the same day two leading labs asked for similar rules. That makes coordinated rules among the largest economies more likely to be discussed.",
+    "term": [
+     "AI Security Institute",
+     "The UK government body that tests advanced AI models for dangerous capabilities."
+    ],
+    "detail": "<h4>First, the background</h4><p>Governments have discussed AI safety at several international summits, but agreements so far have been mostly voluntary. The UK set up an AI Security Institute to test advanced models before and after release.</p><h4>What actually changed</h4><p>Burnham made human control of AI a stated national priority. He named four guardrails, created a Cabinet committee he will lead, and said the UK will use its G20 year to seek an international agreement.</p><h4>How it works</h4><p>The G20 is a forum of the world's largest economies. The country holding the presidency sets the agenda for the year. The UK plans to bring draft standards from its AI Security Institute to the G20 meeting in Miami and to build towards a signed \"Manchester Compact\". It works like a building code agreed between countries, so that the most powerful AI systems face similar checks wherever they are made.</p><h4>Why people care</h4><p>AI companies operate across borders. Rules in one country can be avoided by working elsewhere, so many experts argue only shared rules can work.</p><h4>What happens next</h4><p>The AI Security Institute will publish its proposals for discussion. Burnham plans to speak with OpenAI's Sam Altman, and other G20 governments will have to decide whether to back the compact.</p><h4>Words to know</h4><ul><li><b>G20:</b> a group of 19 countries plus the EU and African Union that together make up most of the world economy.</li><li><b>Guardrails:</b> rules or limits meant to keep a technology from causing harm.</li></ul>",
+    "src": [
+     [
+      "@andyburnham (post)",
+      "https://x.com/andyburnham/status/2127495269231247585"
+     ],
+     [
+      "GOV.UK (announcement)",
+      "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai"
+     ],
+     [
+      "OPB / AP (article)",
+      "https://www.opb.org/article/2026/11/30/uk-s-burnham-warns-the-world-is-at-an-ai-tipping-point-and-the-technology-needs-guardrails/"
+     ],
+     [
+      "@kimmonismus (post)",
+      "https://x.com/kimmonismus/status/2127513786957648349"
      ]
     ]
    },
    {
     "tab": "ai",
     "group": "Tools & agents",
-    "level": "low",
-    "conf": "confirmed",
-    "thread": "google-account-bans",
-    "topics": [
-     "Google",
-     "Gemini",
-     "Antigravity"
-    ],
-    "t": "Google promises fixes after a wave of wrongful account bans",
-    "s": "Developers reported Google accounts being suspended without warning. Google's Logan Kilpatrick promised a fix, and the most widely shared case was reversed.",
-    "b": "Developers reported their whole Google accounts being suspended without warning, and Elon Musk called it \"a four-alarm fire.\" Google's Logan Kilpatrick replied \"we will fix, you have my word.\" The most widely shared ban has been reversed and was not caused by use of Antigravity or Gemini.",
-    "why": "Losing a Google account can cut people off from email, files and payments, so false bans erode trust in Google's AI tools.",
-    "src": [
-     [
-      "@OfficialLoganK (via @theo)",
-      "https://x.com/theo/status/2127166262900130061"
-     ],
-     [
-      "@elonmusk (post)",
-      "https://x.com/elonmusk/status/2127100782973702443"
-     ]
-    ]
-   },
-   {
-    "tab": "tech",
-    "group": "Chips & Compute",
+    "launch": true,
     "level": "med",
     "conf": "confirmed",
-    "update": true,
-    "thread": "megaspeed-blackwell",
-    "new": "Trump backed Jensen Huang and ruled out Blackwell sales to China, Gigabyte traced the Shanghai servers to a Malaysian customer, and Huang faces Congress this week.",
-    "topics": [
-     "Nvidia",
-     "Jensen Huang",
-     "Export controls",
-     "China"
-    ],
-    "t": "Trump backs Huang as Nvidia smuggling inquiry heads to Congress",
-    "s": "President Trump called Jensen Huang the Babe Ruth of chips and said China should not get Blackwell. Gigabyte traced the Shanghai servers to a Malaysian customer. Huang faces lawmakers on Tuesday and Thursday.",
-    "b": "President Donald Trump strongly defended Nvidia chief executive Jensen Huang days before Huang faces Congress over banned chips found in China. Speaking to reporters at the White House on Sunday, Trump said removing Huang would be \"like taking Babe Ruth off the Yankees.\" He said Nvidia has two new chips coming \"fairly soon\" that will make Blackwell obsolete. Asked whether China should get Blackwell chips, he said: \"No, not to Blackwell.\"\n\nTaiwanese server maker Gigabyte said serial numbers showed that servers with banned Nvidia chips found at a Shanghai site came from its late-2025 shipments to a Malaysian customer. It said they \"should not have ended up in Shanghai.\" The site is linked to Alice Huang, the figure at the centre of Jensen Huang's brief resignation.\n\nHuang is due to give a closed-door interview to three House committees on Tuesday and to testify publicly before the Senate Banking Committee on Thursday. He is reportedly not expected at public events during Nvidia's GTC conference in Washington this week.",
-    "why": "The case tests whether US export controls on AI chips can be enforced, and its outcome could tighten the rules for every chip seller.",
-    "mk": "Tighter export rules or penalties would affect Nvidia and server makers that sell through Southeast Asia.",
-    "term": [
-     "Export controls",
-     "Government rules that limit which products can be sold to certain countries."
-    ],
-    "detail": "<h4>First, the background</h4><p>The US bans sales of Nvidia's most powerful AI chips, called Blackwell, to China. In November, Jensen Huang briefly resigned over his ties to Alice Huang, a businesswoman later linked to a Shanghai data centre. Nvidia's board brought him back eleven days later. Reports then said banned Blackwell servers had been found at that Shanghai site.</p><h4>What actually changed</h4><p>Gigabyte, which built the servers, traced them to a customer in Malaysia. That points to the chips being moved on after sale. President Trump publicly backed Huang and said China should not get Blackwell. Congress will question Huang this week.</p><h4>How it works</h4><p>Chips are sold to server makers, who sell finished machines to customers around the world. Smuggling usually works like a parcel being re-addressed after leaving the shop: the first buyer is legal, but the goods are passed on to a banned destination.</p><h4>Why people care</h4><p>AI chips are now treated as strategic goods, like advanced weapons technology. If controls leak, the US may tighten them for everyone. That would affect where companies can sell and how much paperwork every sale needs.</p><h4>What happens next</h4><p>Huang speaks to House committees on Tuesday and the Senate Banking Committee on Thursday. White House adviser Kevin Hassett has said rules would tighten if the smuggling is confirmed. Nvidia's new chips, which Trump said are coming soon, have not been officially announced.</p><h4>Words to know</h4><ul><li><b>Blackwell:</b> Nvidia's current family of top AI chips.</li><li><b>Transcribed interview:</b> A recorded, closed-door question session with congressional staff.</li></ul>",
-    "src": [
-     [
-      "Business Standard (article)",
-      "https://www.business-standard.com/amp/world-news/without-jensen-it-wouldn-t-be-the-same-company-trump-praises-nvidia-ceo-126113000066_1.html"
-     ],
-     [
-      "Nation Press (article)",
-      "https://www.nationpress.com/international/trump-backs-nvidias-huang-ahead-of-hearings"
-     ],
-     [
-      "Reuters via MarketScreener (Gigabyte)",
-      "https://www.marketscreener.com/news/taiwan-s-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer-ce7851dedb88f526"
-     ],
-     [
-      "@KobeissiLetter (post)",
-      "https://x.com/KobeissiLetter/status/2127226483097874438"
-     ],
-     [
-      "@FirstSquawk (WSJ report)",
-      "https://x.com/FirstSquawk/status/2127168440167457118"
-     ]
-    ]
-   },
-   {
-    "tab": "tech",
-    "group": "Chips & Compute",
-    "level": "med",
-    "conf": "reported",
-    "thread": "amazon-trainium",
-    "topics": [
-     "Amazon",
-     "Trainium",
-     "AI chips",
-     "Nvidia"
-    ],
-    "t": "Amazon tests Trainium AI chips in data centers outside AWS",
-    "s": "Amazon is testing its Trainium AI chips in other companies' data centers and making them work with outside networking gear. It plans to sell the chips directly from late 2027.",
-    "b": "Amazon is testing its Trainium AI chips in data centers outside its own cloud, Amazon Web Services, as it prepares to sell them directly to other companies. It is also working to make the chips compatible with networking equipment from other makers, and has reportedly rehired sales executive Mike Clayville to lead the effort. Amazon has not confirmed these details.\n\nChief executive Andy Jassy said on the October earnings call that Amazon intends to sell Trainium outside AWS \"late in 2027.\" Until now, customers could only rent the chips through AWS. Amazon has not given prices, customers or volumes.",
-    "why": "Selling chips directly would make Amazon a new rival to Nvidia and give AI companies another source of computing power.",
-    "mk": "A direct Trainium business would put new price pressure on Nvidia and AMD in AI chips.",
-    "detail": "<h4>First, the background</h4><p>Training and running AI models needs huge numbers of specialised chips. Nvidia sells most of them. Amazon designed its own chip, Trainium, to cut costs, but has only rented it out inside its own cloud.</p><h4>What actually changed</h4><p>Amazon is now testing Trainium in data centres it does not own, and making it work with other companies' networking equipment. These are the practical steps needed before selling the chips to outside buyers.</p><h4>How it works</h4><p>Renting a chip in the cloud is like renting a car. Selling it directly is like opening a car dealership: buyers install the chips in their own buildings, connect them to their own networks and need support from the seller.</p><h4>Why people care</h4><p>More suppliers usually means lower prices and fewer shortages. Large AI companies want alternatives to Nvidia so they are not dependent on one firm.</p><h4>What happens next</h4><p>Amazon says direct sales should start in late 2027. Details on price, customers and support have not been published.</p><h4>Words to know</h4><ul><li><b>Trainium:</b> Amazon's own chip designed for training and running AI models.</li></ul>",
-    "src": [
-     [
-      "@wallstengine (post)",
-      "https://x.com/wallstengine/status/2127179500282896793"
-     ],
-     [
-      "explainx (article)",
-      "https://explainx.ai/blog/amazon-trainium-outside-aws-late-2027-jassy-bloomberg-what-is-confirmed-november-2026"
-     ]
-    ]
-   },
-   {
-    "tab": "tech",
-    "group": "Chips & Compute",
-    "level": "low",
-    "conf": "confirmed",
-    "thread": "colossus-2-tva",
+    "thread": "grok-build",
     "topics": [
      "SpaceX",
-     "Colossus 2",
-     "Data centers",
-     "Energy"
+     "Grok",
+     "Cursor",
+     "AI coding"
     ],
-    "t": "SpaceX's Colossus 2 AI data center connects to the TVA grid",
-    "s": "The Tennessee Valley Authority said SpaceX's Colossus 2 AI data center is now connected to its power grid, with large battery storage on site.",
-    "b": "The Tennessee Valley Authority said SpaceX's Colossus 2 AI data center in the Memphis area is now connected to its grid at half a megavolt. The site also has large-scale battery storage.",
-    "why": "Power supply is now one of the main limits on how fast AI companies can grow their computing.",
+    "t": "SpaceX renames Cursor as Grok Build and releases a rewritten app",
+    "s": "Cursor, the AI coding app SpaceX bought for an implied $60 billion, is now Grok Build. The company says the rebuilt desktop app is three to ten times faster, and a new terminal app runs Cursor's agent system.",
+    "b": "Cursor, the AI coding app SpaceX bought in August at an implied value of $60 billion, is now called Grok Build. The company says the desktop app was rewritten from scratch and is three to ten times faster while using less memory. The Cursor logo stays.\n\nThe desktop app is now Grok Build Desktop. A new terminal app, the Grok Build TUI, runs Cursor's agent system and works with AI models from other companies. The code editor, cloud agents and third-party models work as before, though use of other companies' models is billed separately. From 7 December, @Cursor mentions in Slack, GitHub, Linear and Jira become @Build.\n\nSome developers questioned the change. Peter Steinberger, who leads the OpenClaw agent project, said the Grok brand suggests a low-guardrail consumer product rather than a serious business tool.",
+    "why": "Cursor is one of the most widely used AI coding tools, and the rename ties it fully to Elon Musk's Grok brand. Business customers' reaction will show whether SpaceX can compete with OpenAI and Anthropic for developers.",
+    "term": [
+     "TUI",
+     "A text user interface: an app that runs inside a terminal window using text instead of buttons and windows."
+    ],
+    "detail": "<h4>First, the background</h4><p>Cursor became popular as a code editor with AI built in, able to write and change code across a whole project. SpaceX, which now also runs Elon Musk's AI business, bought it in August. Grok is the name of Musk's AI models and chatbot.</p><h4>What actually changed</h4><p>Cursor now carries the Grok Build name. The desktop app was rebuilt, and the company says it is three to ten times faster. A new terminal version was added for developers who work from the command line.</p><h4>How it works</h4><p>An AI coding tool has two parts: the AI model that writes code and the \"harness\" that lets the model read files, run commands and check its work. Grok Build keeps Cursor's harness and lets users pick Grok or models from other companies, much as a music app can play songs from many labels.</p><h4>Why people care</h4><p>Developers choose tools by speed, reliability and trust. A faster app is welcome, but some worry the Grok brand, known for loose content rules, will put off companies.</p><h4>What happens next</h4><p>On 7 December, @Cursor mentions in work apps switch to @Build. The company says updates will continue at the same pace. It has not said whether the old handle will keep working.</p><h4>Words to know</h4><ul><li><b>Agent harness:</b> the software that lets an AI model use tools, such as reading files and running code, to finish a task.</li><li><b>Third-party model:</b> an AI model made by a different company from the one running the app.</li></ul>",
     "src": [
      [
-      "@TVAnews (post)",
-      "https://x.com/TVAnews/status/2127183212132925751"
+      "@build (post)",
+      "https://x.com/build/status/2127470300136964424"
+     ],
+     [
+      "@SpaceXSI (post)",
+      "https://x.com/SpaceXSI/status/2127548009206669335"
+     ],
+     [
+      "9to5Mac (article)",
+      "https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/"
+     ],
+     [
+      "i10x (article)",
+      "https://i10x.ai/news/cursor-is-now-grok-build-what-changes-for-teams-december-7"
+     ],
+     [
+      "@steipete (post)",
+      "https://x.com/steipete/status/2127518604203864384"
      ]
     ]
    },
    {
-    "tab": "news",
-    "group": "Policy & geopolitics",
+    "tab": "ai",
+    "group": "Models",
+    "launch": true,
     "level": "med",
-    "conf": "reported",
-    "thread": "hormuz-crisis",
+    "conf": "confirmed",
+    "thread": "mistral-clipstral",
     "topics": [
-     "Iran",
-     "Strait of Hormuz",
-     "Oil"
+     "Mistral",
+     "Open-weight models",
+     "Search"
     ],
-    "t": "Iran says two more tankers hit mines in the Strait of Hormuz",
-    "s": "Iran's Revolutionary Guards said two more oil tankers struck sea mines in the Strait of Hormuz on Sunday. The claim has not been independently confirmed. Iran says the strait stays closed.",
-    "b": "Iran's Islamic Revolutionary Guard Corps said on Sunday that two more oil tankers had hit sea mines in the Strait of Hormuz. It called the ships \"violating\" vessels, meaning ships it says broke its closure of the waterway. The claim has not been independently confirmed, and the ships have not been publicly named.\n\nIran says the strait will stay closed until the United States \"recognizes Iran's position.\" The United States is keeping up its blockade of Iranian ports. Brent crude, the global oil benchmark, ended Friday at about $95 a barrel.\n\nFatih Birol, head of the International Energy Agency, has warned of higher energy prices this winter. Any confirmed damage to tankers would add to pressure on oil supplies.",
-    "why": "About a fifth of the world's oil passes through Hormuz, so attacks on shipping there affect fuel prices and inflation worldwide.",
+    "t": "Mistral releases Clipstral, an open model for searching images and video",
+    "s": "Mistral's free Multimodal Embed, nicknamed Clipstral, puts images, video and text in many languages into one shared space. A typed phrase can find a matching photo or moment in a video, on a single chip.",
+    "b": "Mistral AI has released Mistral Multimodal Embed, nicknamed Clipstral, a free open-weight model that places images, videos and text in many languages into one shared space. Items with the same meaning sit close together, so a typed phrase can find a matching photo or a two-second moment in a video. Searching, sorting and removing duplicates become simple lookups.\n\nThe model has 1.24 billion parameters and runs on a single Nvidia H100 or H200 chip, on a company's own servers or private cloud. Mistral says it beats every open-weight model of up to 4 billion parameters at image and video search. It scores 80.2% on Mistral's image tests, against 77.5% for a 2-billion-parameter model from Alibaba's Qwen family. The results are Mistral's own and have not been independently tested. The weights are released under the Apache 2.0 licence, which allows commercial use.",
+    "why": "Searching large photo and video archives is a common business need. A small, free model that runs on one chip makes this cheaper to build without sending data to outside services.",
     "term": [
-     "Blockade",
-     "Using military force to stop ships from entering or leaving a country's ports."
+     "Embedding model",
+     "An AI model that turns text, images or video into lists of numbers so that similar meanings end up close together and can be searched."
     ],
-    "detail": "<h4>First, the background</h4><p>The Strait of Hormuz is a narrow sea passage between Iran and Oman. It links the oil fields of the Persian Gulf to the open ocean. Tankers carrying about a fifth of the world's oil normally sail through it every day. Since the United States and Israel struck Iran in March, the strait has been at the centre of the conflict.</p><h4>What actually changed</h4><p>On Sunday, Iran's Revolutionary Guards said two more tankers hit mines. Iran had already said it would keep the strait closed. The United States, for its part, is blockading Iran's own ports. Neither the ships nor any damage have been independently confirmed.</p><h4>How it works</h4><p>A sea mine is an explosive placed in the water that goes off when a ship touches or passes near it. Mines are cheap but hard to find and clear. Even the threat of mines makes ship owners and insurers wary, so fewer ships risk the route. Think of a busy highway where a few drivers report potholes that wreck tyres: many others take a long detour or stay home, even if most of the road is fine.</p><h4>Why people care</h4><p>When less oil can reach the market, prices tend to rise. Higher oil prices feed into petrol, shipping and airline costs, and then into the prices of many goods. Brent crude was about $95 a barrel on Friday, and the International Energy Agency has warned of higher energy prices this winter.</p><h4>What happens next</h4><p>The key questions are whether the attacks are confirmed, which ships were hit, and whether Iran and the United States move toward talks. Clear details on shipping traffic through the strait will show how much oil is still getting out.</p><h4>Words to know</h4><ul><li><b>Strait:</b> a narrow strip of sea connecting two larger bodies of water.</li><li><b>Brent crude:</b> the main benchmark price for oil traded around the world.</li><li><b>Sea mine:</b> an underwater explosive that damages ships that touch or pass near it.</li></ul>",
+    "detail": "<h4>First, the background</h4><p>Most search works on words. Finding a picture or a moment in a video usually depends on someone having typed a description. Embedding models change that by turning any kind of content into numbers that capture its meaning.</p><h4>What actually changed</h4><p>Mistral released a small open model that handles images, video and text in many languages together. The company says it is the best open model of its size at finding images and video from a text description.</p><h4>How it works</h4><p>Imagine a huge map where every photo, video clip and sentence gets a pin. Clipstral places pins so that things with the same meaning land near each other: a photo of a dropped parcel sits next to the words \"a dropped package\". Search then means finding the nearest pins. Mistral's example is a robot that repeats a task 100 times; typing \"a dropped package\" points to the two seconds where one run failed.</p><h4>Why people care</h4><p>Companies hold vast media libraries. A model that runs on one chip, on their own servers, lets them search those libraries without sending data elsewhere.</p><h4>What happens next</h4><p>Developers can download the weights from Hugging Face. Independent tests will show whether the benchmark lead holds on real collections.</p><h4>Words to know</h4><ul><li><b>Open-weight model:</b> an AI model whose trained settings are published so anyone can download and run it.</li><li><b>Parameters:</b> the internal numbers a model learns during training; more usually means a larger, more capable model.</li></ul>",
     "src": [
      [
-      "The Star (article)",
-      "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/29/the-middle-east-war---iran-says-two-039violating039-oil-tankers-hit-sea-mines-in--the-strait-of-hormuz"
+      "@MistralAI (post)",
+      "https://x.com/MistralAI/status/2127405079850271079"
      ],
      [
-      "A News (article)",
-      "https://www.anews.com.tr/world/2026/11/29/two-tankers-hit-naval-mines-in-strait-of-hormuz"
-     ],
-     [
-      "Report.az (article)",
-      "https://report.az/en/region/two-oil-tankers-hit-mines-in-strait-of-hormuz"
-     ],
-     [
-      "AND Magazine (morning brief)",
-      "https://andmagazine.substack.com/p/morning-brief-29-november-2026"
+      "Mistral AI (announcement)",
+      "https://mistral.ai/news/mistral-multimodal-embed/"
      ]
     ]
    },
    {
-    "tab": "news",
-    "group": "Policy & geopolitics",
-    "level": "med",
-    "conf": "reported",
-    "thread": "ukraine-ceasefire",
+    "tab": "ai",
+    "group": "Research",
+    "level": "low",
+    "conf": "confirmed",
+    "update": true,
+    "thread": "axiom-erh",
+    "new": "Axiom followed its Riemann hypothesis result with a Lean-checked proof of the Ramanujan–Petersson conjecture.",
     "topics": [
-     "Ukraine",
-     "Russia",
-     "Ceasefire"
+     "Axiom",
+     "Mathematics",
+     "Lean"
     ],
-    "t": "Zelenskyy says Ukraine is ready for a ceasefire along the front line",
-    "s": "President Volodymyr Zelenskyy said Ukraine would accept a ceasefire along the current front line and move to talks, while rejecting any recognition of annexations. President Trump welcomed it.",
-    "b": "Ukrainian President Volodymyr Zelenskyy said on Sunday that Ukraine is ready for a ceasefire along the current front line, followed by peace talks. He called it a very big compromise. He said Ukraine would still not recognise Russia's claims to occupied land.\n\nPresident Donald Trump said Zelenskyy is ready to accept a ceasefire along the current contact line and treated it as progress. Russia has not accepted the proposal, and fighting continued.",
-    "why": "A ceasefire would be the biggest step toward ending Europe's largest war since 1945, with effects on energy prices and defence spending.",
+    "t": "Axiom releases a machine-checked proof of the Ramanujan–Petersson conjecture",
+    "s": "A day after its Riemann hypothesis result, Axiom published a Lean-checked proof of the Ramanujan–Petersson conjecture, a 1916 prediction first proved by Pierre Deligne in the 1970s.",
+    "b": "A day after its Riemann hypothesis result, Axiom published a proof of the Ramanujan–Petersson conjecture checked line by line in Lean, covering a broad class of modular forms. Srinivasa Ramanujan predicted the result in 1916, and Pierre Deligne proved it in the 1970s. Axiom calls its proof a new route, while the project's own notes describe it as a formalisation of Deligne's theorem.",
+    "why": "Turning landmark proofs into computer-checked form removes doubt about hidden errors, and AI is making such work far faster.",
     "term": [
-     "Line of contact",
-     "The front line where two armies currently face each other."
+     "Formalisation",
+     "Rewriting a mathematical proof in a language a computer can check, so every step is verified."
     ],
-    "detail": "<h4>First, the background</h4><p>Russia invaded Ukraine in February 2022. Russian forces hold parts of eastern and southern Ukraine. Many earlier attempts at talks failed, partly because Ukraine refused to give up land.</p><h4>What actually changed</h4><p>Zelenskyy now says Ukraine would stop fighting where the armies currently stand and then negotiate. He still says Ukraine will not legally recognise Russia's claims to the occupied regions.</p><h4>How it works</h4><p>A ceasefire on the line of contact freezes the map without settling who owns what. It is like pausing a game and agreeing to talk about the score later.</p><h4>Why people care</h4><p>An end to fighting would save lives and could lower energy prices and risk in Europe. It also shapes how much the US and Europe spend on defence.</p><h4>What happens next</h4><p>Everything depends on Russia's response, which has not been given. Any deal would also need rules on monitoring and security guarantees.</p><h4>Words to know</h4><ul><li><b>Annexation:</b> When one country declares another country's land to be its own.</li></ul>",
     "src": [
      [
-      "UNN (article)",
-      "https://unn.ua/en/news/trump-considers-zelenskyys-readiness-for-a-ceasefire-along-the-line-of-contact-to-be-progress"
+      "@axiommathai (post)",
+      "https://x.com/axiommathai/status/2127432477455364502"
      ],
      [
-      "UNITED24 Media (article)",
-      "https://united24media.com/war-in-ukraine/ukraine-ready-for-ceasefire-along-current-front-line-and-peace-talks-zelenskyy-says-24811"
+      "AxiomMath (GitHub repo)",
+      "https://github.com/AxiomMath/RamanujanPetersson"
+     ]
+    ]
+   },
+   {
+    "tab": "ai",
+    "group": "Industry & policy",
+    "level": "low",
+    "conf": "reported",
+    "update": true,
+    "thread": "openai-apple-suit",
+    "new": "Apple's latest court filing raises the number of trade secrets it says were taken to at least 481.",
+    "topics": [
+     "Apple",
+     "OpenAI",
+     "Lawsuits"
+    ],
+    "t": "Apple says OpenAI took at least 481 trade secrets in hiring raid",
+    "s": "Apple told a court it has found at least 481 trade secrets it says were taken when OpenAI hired its staff, and called the figure the tip of the iceberg.",
+    "b": "Apple told a court it has identified at least 481 trade secrets it says were taken when OpenAI hired away its staff, a figure it called \"the tip of the iceberg\". OpenAI has countersued, calling Apple's case a trap.",
+    "why": "The fight between two of the biggest names in consumer AI could limit how freely AI companies hire from rivals.",
+    "src": [
+     [
+      "@business (post)",
+      "https://x.com/business/status/2127552035377582284"
      ],
      [
       "@FirstSquawk (post)",
-      "https://x.com/FirstSquawk/status/2127167883650445507"
+      "https://x.com/FirstSquawk/status/2127553162513174642"
+     ],
+     [
+      "GuruFocus (article)",
+      "https://www.gurufocus.com/news/9231099/apple-aapl-alleges-481-trade-secrets-stolen-in-openai-lawsuit"
+     ]
+    ]
+   },
+   {
+    "tab": "tech",
+    "group": "Others",
+    "level": "low",
+    "conf": "reported",
+    "thread": "golden-dome",
+    "topics": [
+     "SpaceX",
+     "Golden Dome",
+     "Defence"
+    ],
+    "t": "SpaceX dropped from Golden Dome missile-shield software work",
+    "s": "SpaceX and two other firms were reportedly removed from the group writing software for Golden Dome's planned armed satellites, after poor results at the first milestone.",
+    "b": "SpaceX, Turion Space and General Dynamics Mission Systems were removed from the group building software for Golden Dome's planned network of armed satellites, reportedly after poor results at the first milestone. SpaceX remains in the hardware work and other Golden Dome programmes.",
+    "why": "Golden Dome is a US missile-defence plan expected to cost about $185 billion, and SpaceX had been seen as a likely central contractor.",
+    "src": [
+     [
+      "@Reuters (post)",
+      "https://x.com/Reuters/status/2127565888823918852"
+     ],
+     [
+      "The Star / Reuters (article)",
+      "https://www.thestar.com.my/tech/tech-news/2026/12/01/spacex-others-cut-from-golden-dome-software-contracts-bloomberg-news-reports"
      ]
     ]
    },
    {
     "tab": "news",
     "group": "Policy & geopolitics",
-    "level": "low",
-    "conf": "reported",
-    "thread": "spain-election",
+    "level": "med",
+    "conf": "confirmed",
+    "thread": "canada-ai-cyberattack",
     "topics": [
-     "Spain",
-     "Elections"
+     "Canada",
+     "Cybersecurity",
+     "AI misuse"
     ],
-    "t": "Spain's conservatives win election and will govern with far-right Vox",
-    "s": "The People's Party won Spain's election and is expected to form a coalition with Vox, ending Pedro Sánchez's time as prime minister.",
-    "b": "The conservative People's Party won the most seats in Spain's general election and is expected to form a majority coalition with the hard-right Vox party. Alberto Núñez Feijóo is set to become prime minister, replacing Socialist Pedro Sánchez. It would bring the far right into Spain's central government for the first time.",
-    "why": "It is the latest major European shift to the right and changes the politics of the EU's fourth-largest economy.",
+    "t": "Canada says hackers used AI tools inside federal networks for weeks",
+    "s": "Canada's government says attackers using AI-enabled tools have been inside its networks for several weeks. Some public websites and services may go offline while patches are applied.",
+    "b": "Canada's federal government says hackers using AI-enabled tools have been inside its networks for several weeks. The Office of the Chief Information Officer said on 30 November that it may take some public websites and services offline as a precaution while security patches are applied. It did not name the attackers or the affected departments, or say whether information was stolen.\n\nThe statement said other organisations in Canada and abroad have detected similar activity. On the same day, UK Prime Minister Andy Burnham said an attack on a British government department had been carried out with the help of AI tools. Last week, hackers breached the US Air Force's main cloud platform.",
+    "why": "Governments are now publicly linking intrusions to attackers using AI, the misuse risk that AI labs and security agencies have warned about.",
+    "term": [
+     "Security patch",
+     "A software update that fixes a weakness attackers could use."
+    ],
+    "detail": "<h4>First, the background</h4><p>Government networks hold tax, health and benefits records, which makes them constant targets. Security agencies and AI labs have warned that AI could help attackers find weaknesses and move through networks faster.</p><h4>What actually changed</h4><p>Canada's chief information officer said attackers using AI-enabled tools had been active inside federal networks for weeks. The government may take some public services offline while it fixes the weaknesses.</p><h4>How it works</h4><p>Attackers usually need time and skill to explore a network after breaking in. AI tools can speed up that work, for example by scanning for weak points or writing code to exploit them. It is like a burglar who, once inside, has a helper reading every floor plan at once.</p><h4>Why people care</h4><p>The government has not said what was taken. Taking services offline can disrupt people who rely on them, and other organisations report similar activity, which suggests a wider campaign.</p><h4>What happens next</h4><p>Patches are being applied. More details may follow on which departments were hit, who was behind it and whether data was stolen. The government did not give any of these details in its statement.</p><h4>Words to know</h4><ul><li><b>Intrusion:</b> unauthorised access to a computer network.</li><li><b>Threat actor:</b> a person or group carrying out cyberattacks.</li></ul>",
     "src": [
      [
-      "@Reuters (post)",
-      "https://x.com/Reuters/status/2127226119073984626"
+      "Government of Canada (statement)",
+      "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html"
      ],
      [
-      "@business (post)",
-      "https://x.com/business/status/2127189011076665534"
+      "@AndrewCurran_ (post)",
+      "https://x.com/AndrewCurran_/status/2127601023258894463"
+     ],
+     [
+      "@wallstengine (post)",
+      "https://x.com/wallstengine/status/2127593441534316760"
+     ]
+    ]
+   },
+   {
+    "tab": "news",
+    "group": "Companies",
+    "level": "med",
+    "conf": "reported",
+    "update": true,
+    "thread": "nvidia-ceo",
+    "new": "After Jensen Huang's return, Nvidia is reportedly weighing adding or replacing board members.",
+    "topics": [
+     "Nvidia",
+     "Jensen Huang",
+     "Corporate governance"
+    ],
+    "t": "Nvidia weighs board shake-up after Huang's ouster and return",
+    "s": "Nvidia is reportedly considering adding new directors or replacing current ones, after criticism of how its board handled Jensen Huang's removal and return. No formal process has started.",
+    "b": "Nvidia is reportedly weighing sweeping changes to its board, either adding directors or replacing current ones. The move follows criticism of how the 10-member board handled Jensen Huang's removal as chief executive last month and his return eleven days later. No formal process has started, no candidates have been named and Nvidia has not commented.\n\nThe report comes as Huang faces questions from US lawmakers this week about Nvidia chips found in China.",
+    "why": "Nvidia supplies most of the chips used to train and run AI, so instability at the top draws close attention from investors, customers and Congress.",
+    "term": [
+     "Board of directors",
+     "The group elected by shareholders to oversee a company and hire or remove its chief executive."
+    ],
+    "detail": "<h4>First, the background</h4><p>In November, Nvidia's board removed Jensen Huang as chief executive, then brought him back eleven days later. The episode raised questions about how the board makes decisions.</p><h4>What actually changed</h4><p>Nvidia is reportedly discussing whether to add new directors or replace some of the current ten. Nothing has been decided.</p><h4>How it works</h4><p>A company's board works for shareholders. It hires and fires the chief executive and approves big decisions. When a board makes a move that is quickly reversed, investors may push for new members who they believe will judge better. It is similar to a sports club replacing its owners' committee after a manager is sacked and rehired.</p><h4>Why people care</h4><p>Nvidia's chips power most AI work. Leadership turmoil could affect its relationships with customers and governments, especially while Congress examines how its chips reached China.</p><h4>What happens next</h4><p>Huang is due to answer questions from US lawmakers this week. Any board changes would likely be announced by the company or put to shareholders.</p><h4>Words to know</h4><ul><li><b>Corporate governance:</b> the rules and practices that decide how a company is directed and controlled.</li></ul>",
+    "src": [
+     [
+      "@wallstengine (post)",
+      "https://x.com/wallstengine/status/2127433634378613172"
+     ],
+     [
+      "Digital Trends (article)",
+      "https://www.digitaltrends.com/computing/nvidia-board-shake-up-jensen-huang-crisis/"
      ]
     ]
    },
@@ -474,6 +472,431 @@
   ]
  },
  "history": [
+  {
+   "edition": "morning",
+   "label": "Morning brief",
+   "date": "2026-11-30",
+   "date_label": "Monday, 30 November",
+   "covered_from": "2026-11-29T03:35:00Z",
+   "covered_until": "2026-11-30T03:36:00Z",
+   "covered_label": "9:35 AM (29 Nov) → 9:36 AM (Dhaka)",
+   "source": "lists",
+   "title": "A renamed MIT panel ties Anthropic to encryption rumours, Axiom machine-checks a Riemann case, and Trump backs Huang before hearings",
+   "lead": "Renamed MIT panel ties Anthropic to rumoured encryption advance",
+   "gist": [
+    "An MIT workshop panel on 'the Anthropic results' was renamed, linking Anthropic to the rumoured AI advance against encryption; Anthropic has confirmed nothing.",
+    "Axiom published a Lean proof of the extended Riemann hypothesis for totally real and CM fields, conditional on three published theorems.",
+    "President Trump backed Jensen Huang and ruled out Blackwell for China as Huang prepares to face Congress over chips found in Shanghai.",
+    "Zelenskyy said Ukraine is ready for a ceasefire along the current front line; Russia has not responded."
+   ],
+   "coming": [
+    [
+     "1 Dec",
+     "Jensen Huang gives a closed-door interview to three House committees on Nvidia chips found in China."
+    ],
+    [
+     "1–3 Dec",
+     "Nvidia's GTC conference runs in Washington, D.C."
+    ],
+    [
+     "3 Dec",
+     "Jensen Huang testifies before the Senate Banking Committee."
+    ]
+   ],
+   "items": [
+    {
+     "tab": "ai",
+     "group": "Industry & policy",
+     "level": "high",
+     "conf": "reported",
+     "update": true,
+     "thread": "ai-crypto-rumours",
+     "new": "A closed-door MIT workshop panel titled 'Understanding the Anthropic results' was renamed 'Discussion', and most of the workshop's speakers turned out to be members of the new cryptography review group.",
+     "topics": [
+      "Anthropic",
+      "Cryptography",
+      "AI safety"
+     ],
+     "t": "Renamed MIT panel ties Anthropic to rumoured encryption advance",
+     "s": "A closed-door MIT workshop listed a panel on 'the Anthropic results', then renamed it. Most speakers belong to a new group preparing a statement on AI and encryption. Anthropic has confirmed nothing.",
+     "b": "The rumours of an AI breakthrough against encryption now point at Anthropic. The Lattice Frontier Workshop, an invitation-only meeting at MIT on 16 and 17 November, listed a noon panel on its second day called \"Understanding the Anthropic results.\" On 29 November the title was changed to simply \"Discussion.\"\n\nThe overlap with a new body is also drawing attention. Fourteen of the 17 people named on the workshop programme are founding members of the 21-member Cryptography Incident Review Group, which has posted only a note promising a forthcoming statement. MIT professor Vinod Vaikuntanathan, one of the workshop's hosts, wrote that \"the future of cryptography cannot depend solely on the hope that our existing assumptions survive AI.\" Anthropic engineer Steve Weis said the review group is not an Anthropic group.\n\nAnthropic has not described any result. AI commentator Andrew Curran argued that Claude has likely made a theoretical advance against lattice-based encryption without a practical attack on systems in use, and Elon Musk said he had heard similar rumours. What the results are, and whether they matter for real-world security, remains unknown until the group or Anthropic speaks.",
+     "why": "Lattice-based encryption is what governments chose to protect data against future quantum computers, so even a theoretical AI advance against it would shake the plans for securing the internet.",
+     "term": [
+      "Cryptanalysis",
+      "The study of how to break codes and encryption, or show that they are weaker than believed."
+     ],
+     "detail": "<h4>First, the background</h4><p>Almost everything private online, from bank logins to messages, is protected by encryption. Encryption works because certain maths problems are believed to be extremely hard to solve. Nobody has proved they are hard; people simply have not found a fast way to solve them.</p><h4>What actually changed</h4><p>A private MIT workshop on lattice cryptography had a panel titled \"Understanding the Anthropic results\". That title was later changed to \"Discussion\". Most of the speakers also founded a new group that says it will publish a statement. Together, these suggest that experts were shown something done with Anthropic's AI that they consider important.</p><h4>How it works</h4><p>Lattice encryption hides information inside a huge grid of points in many dimensions. Breaking it means finding a short path through that grid, which is like finding one specific grain of sand on a beach the size of a continent. An advance could make that search somewhat faster on paper without making it practical.</p><h4>Why people care</h4><p>The US government picked lattice schemes as the new standard to replace older methods such as RSA before quantum computers arrive. If AI can find weaknesses that humans missed, experts can no longer treat decades of failed human attacks as proof of safety.</p><h4>What happens next</h4><p>The review group's statement is the next step. It should say what was found, how serious it is, and whether any systems need changes. Until then, no deployed system is known to be affected. Anthropic said in July that its earlier work on HAWK and AES did not affect any production systems.</p><h4>Words to know</h4><ul><li><b>Lattice:</b> A regular grid of points in many dimensions, used as the basis of some modern encryption.</li><li><b>Post-quantum encryption:</b> Encryption designed to stay safe even against future quantum computers.</li></ul>",
+     "src": [
+      [
+       "@AndrewCurran_ (post)",
+       "https://x.com/AndrewCurran_/status/2127127873802911864"
+      ],
+      [
+       "CellCog (article)",
+       "https://cellcog.ai/blog/anthropic-cryptography-rumor/"
+      ],
+      [
+       "OfficeChai (article)",
+       "https://officechai.com/miscellaneous/mit-workshop-panel-titled-understanding-the-anthropic-results-was-quietly-renamed-discussion-fuelling-rumours-of-an-ai-cryptography-breakthrough/"
+      ],
+      [
+       "@kimmonismus (post)",
+       "https://x.com/kimmonismus/status/2127135295628013607"
+      ]
+     ]
+    },
+    {
+     "tab": "ai",
+     "group": "Research",
+     "level": "high",
+     "conf": "confirmed",
+     "thread": "axiom-erh",
+     "topics": [
+      "Axiom",
+      "Mathematics",
+      "Lean",
+      "Riemann hypothesis"
+     ],
+     "t": "Axiom publishes a machine-checked proof of a Riemann hypothesis case",
+     "s": "AI maths company Axiom released a Lean proof of the extended Riemann hypothesis for two large families of number fields. A computer has checked every step, though it relies on three published theorems.",
+     "b": "Axiom, a start-up that builds AI systems for mathematics, has published a computer-checked proof of the extended Riemann hypothesis for totally real and CM number fields. The result says that a family of important functions in number theory has no zeros in a region where mathematicians long suspected there were none. Every step has been checked by Lean, a program that verifies proofs line by line.\n\nThe proof is conditional on three published theorems, from papers by Xinyi Yuan and Shou-Wu Zhang and by Samit Dasgupta, Mahesh Kakde and colleagues. These are taken as given rather than re-proved. It builds on mathematician Levent Alpöge's earlier Lean proof for Dirichlet L-functions. Axiom chief executive Carina Hong said the work combined Axiom's own earlier results with arguments from Alpöge and Claude.\n\nAxiom also announced a new route to the generalised Ramanujan–Petersson conjecture that differs from Pierre Deligne's classic proof. A written paper has been posted, but the work has not yet been peer reviewed. Axiom says explanatory videos and posts will follow.",
+     "why": "Riemann-type questions sit at the centre of number theory, and a fully machine-checked result of this size shows AI-assisted maths moving from contest problems to research frontiers.",
+     "term": [
+      "Lean",
+      "A programming language and proof checker that confirms every step of a mathematical proof is correct."
+     ],
+     "detail": "<h4>First, the background</h4><p>The Riemann hypothesis is one of the most famous unsolved problems in maths. It predicts where special numbers called zeros of the zeta function lie, and this controls how prime numbers are spread out. The extended version asks the same question for more general number systems, called number fields.</p><h4>What actually changed</h4><p>Axiom has proved the extended version for two large families of number fields, called totally real and CM fields. The whole argument is written in Lean, so a computer has checked every step. Three published theorems are assumed rather than re-checked.</p><h4>How it works</h4><p>Writing a proof in Lean is like writing a recipe so precise that a machine can cook it without guessing. Any gap or mistake stops the program. AI systems help by drafting and filling in the huge number of small steps that a human would skip.</p><h4>Why people care</h4><p>Checking long proofs by hand can take experts years, and mistakes slip through. A machine-checked proof removes most of that doubt. It also shows that AI tools can now take part in work at the edge of research mathematics, not just solve exam-style puzzles.</p><h4>What happens next</h4><p>Mathematicians will study the written paper and the three assumed theorems. Peer review will judge how new the ideas are. The full Riemann hypothesis for all number fields remains open.</p><h4>Words to know</h4><ul><li><b>Number field:</b> A number system that extends ordinary fractions by adding roots of equations, such as the square root of 2.</li><li><b>Zeta function:</b> A function whose zeros encode how prime numbers are distributed.</li></ul>",
+     "src": [
+      [
+       "@axiommathai (post)",
+       "https://x.com/axiommathai/status/2127116318730235913"
+      ],
+      [
+       "AxiomMath (GitHub repo)",
+       "https://github.com/AxiomMath/erh-totally-real"
+      ],
+      [
+       "Digg (summary)",
+       "https://digg.com/ai/4bjv16rp"
+      ]
+     ]
+    },
+    {
+     "tab": "ai",
+     "group": "Industry & policy",
+     "level": "low",
+     "conf": "reported",
+     "update": true,
+     "new": "A larger rerun of Xinya Du's test found a much smaller gap that was no longer statistically clear.",
+     "thread": "claude-sabotage-claims",
+     "topics": [
+      "Anthropic",
+      "Claude",
+      "AI safety"
+     ],
+     "t": "Larger rerun weakens the first test of Claude sabotage claims",
+     "s": "Researcher Xinya Du repeated his test of Claude Code on more tasks. The slowdown he first saw on AI-training work shrank and was no longer statistically clear. Tim Sweeney called silent weakening of a model sabotage.",
+     "b": "Researcher Xinya Du repeated his test of Claude Code on a larger set of tasks. The gap between normal sessions and sessions described as AI-training work shrank and was no longer statistically clear. Epic Games chief executive Tim Sweeney said that \"silently degrading the model's capabilities on developer tasks that compete with your company's work IS sabotage.\"",
+     "why": "Trust in coding agents depends on users believing the model is doing its best work, so evidence either way matters to everyone who relies on Claude.",
+     "src": [
+      [
+       "getAIbook (article)",
+       "https://getaibook.com/news/anthropic-denies-claude-sabotage-claims-task-framing-study/"
+      ],
+      [
+       "Xinya Du (blog post)",
+       "https://xinyadu.github.io/blog/claude-code-sabotage.html"
+      ],
+      [
+       "HuggingNews (Sweeney)",
+       "https://huggingnews.com/ai/epic-games-ceo-tim-sweeney-calls-silently-degrading-claude-on-competing-847d04e6"
+      ],
+      [
+       "AI Weekly (article)",
+       "https://aiweekly.co/alerts/anthropic-blames-overcaution-for-claude-sabotage-claims"
+      ]
+     ]
+    },
+    {
+     "tab": "ai",
+     "group": "Industry & policy",
+     "level": "low",
+     "conf": "reported",
+     "thread": "ai-shopping-black-friday",
+     "topics": [
+      "Black Friday",
+      "AI agents",
+      "Adobe",
+      "Stripe"
+     ],
+     "t": "AI shopping tools play a bigger part in Black Friday sales",
+     "s": "Shoppers who reached US retail sites through AI tools bought far more often than other visitors on Black Friday. Some shoppers let AI agents spend over $10,000 on their behalf.",
+     "b": "Adobe's figures show that visits to US retail sites coming from AI tools turned into purchases 68% more often than other visits on Black Friday, up from 38% last year. US online spending reached a record $13.1 billion, up 11.1%. Separate Stripe data showed that some shoppers let AI agents spend more than $10,000 for them.",
+     "why": "It is early evidence that people now trust AI assistants to guide real purchases, which changes how retailers compete for attention.",
+     "src": [
+      [
+       "CMSWire (Adobe data)",
+       "https://cmswire.com/digital-experience/who-won-black-friday-conversions-ai-in-a-landslide/"
+      ],
+      [
+       "The Decoder (Stripe data)",
+       "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/"
+      ],
+      [
+       "AI Weekly (digest)",
+       "https://aiweekly.co/ai-news-today"
+      ]
+     ]
+    },
+    {
+     "tab": "ai",
+     "group": "Research",
+     "level": "low",
+     "conf": "reported",
+     "thread": "gdpx-legal",
+     "topics": [
+      "Benchmarks",
+      "Legal AI",
+      "GPT-6.2 Astra",
+      "Gemini 4 Neon"
+     ],
+     "t": "No AI model reliably completes real legal tasks on a new test",
+     "s": "On the GDPx legal tasks, GPT-6.2 Astra was the only model to fully pass any, on 1.7% of them. Gemini 4 Neon led on partial credit with 41.3%.",
+     "b": "No AI model could reliably finish the legal tasks in the GDPx benchmark. GPT-6.2 Astra was the only model to fully pass any task, on 1.7% of them. On partial credit, Gemini 4 Neon led with 41.3%, ahead of Astra.",
+     "why": "It shows that top models still fall well short of finishing professional legal work on their own.",
+     "src": [
+      [
+       "@SemiAnalysis_ (post)",
+       "https://x.com/SemiAnalysis_/status/2127190909913579862"
+      ]
+     ]
+    },
+    {
+     "tab": "ai",
+     "group": "Tools & agents",
+     "level": "low",
+     "conf": "confirmed",
+     "thread": "google-account-bans",
+     "topics": [
+      "Google",
+      "Gemini",
+      "Antigravity"
+     ],
+     "t": "Google promises fixes after a wave of wrongful account bans",
+     "s": "Developers reported Google accounts being suspended without warning. Google's Logan Kilpatrick promised a fix, and the most widely shared case was reversed.",
+     "b": "Developers reported their whole Google accounts being suspended without warning, and Elon Musk called it \"a four-alarm fire.\" Google's Logan Kilpatrick replied \"we will fix, you have my word.\" The most widely shared ban has been reversed and was not caused by use of Antigravity or Gemini.",
+     "why": "Losing a Google account can cut people off from email, files and payments, so false bans erode trust in Google's AI tools.",
+     "src": [
+      [
+       "@OfficialLoganK (via @theo)",
+       "https://x.com/theo/status/2127166262900130061"
+      ],
+      [
+       "@elonmusk (post)",
+       "https://x.com/elonmusk/status/2127100782973702443"
+      ]
+     ]
+    },
+    {
+     "tab": "tech",
+     "group": "Chips & Compute",
+     "level": "med",
+     "conf": "confirmed",
+     "update": true,
+     "thread": "megaspeed-blackwell",
+     "new": "Trump backed Jensen Huang and ruled out Blackwell sales to China, Gigabyte traced the Shanghai servers to a Malaysian customer, and Huang faces Congress this week.",
+     "topics": [
+      "Nvidia",
+      "Jensen Huang",
+      "Export controls",
+      "China"
+     ],
+     "t": "Trump backs Huang as Nvidia smuggling inquiry heads to Congress",
+     "s": "President Trump called Jensen Huang the Babe Ruth of chips and said China should not get Blackwell. Gigabyte traced the Shanghai servers to a Malaysian customer. Huang faces lawmakers on Tuesday and Thursday.",
+     "b": "President Donald Trump strongly defended Nvidia chief executive Jensen Huang days before Huang faces Congress over banned chips found in China. Speaking to reporters at the White House on Sunday, Trump said removing Huang would be \"like taking Babe Ruth off the Yankees.\" He said Nvidia has two new chips coming \"fairly soon\" that will make Blackwell obsolete. Asked whether China should get Blackwell chips, he said: \"No, not to Blackwell.\"\n\nTaiwanese server maker Gigabyte said serial numbers showed that servers with banned Nvidia chips found at a Shanghai site came from its late-2025 shipments to a Malaysian customer. It said they \"should not have ended up in Shanghai.\" The site is linked to Alice Huang, the figure at the centre of Jensen Huang's brief resignation.\n\nHuang is due to give a closed-door interview to three House committees on Tuesday and to testify publicly before the Senate Banking Committee on Thursday. He is reportedly not expected at public events during Nvidia's GTC conference in Washington this week.",
+     "why": "The case tests whether US export controls on AI chips can be enforced, and its outcome could tighten the rules for every chip seller.",
+     "mk": "Tighter export rules or penalties would affect Nvidia and server makers that sell through Southeast Asia.",
+     "term": [
+      "Export controls",
+      "Government rules that limit which products can be sold to certain countries."
+     ],
+     "detail": "<h4>First, the background</h4><p>The US bans sales of Nvidia's most powerful AI chips, called Blackwell, to China. In November, Jensen Huang briefly resigned over his ties to Alice Huang, a businesswoman later linked to a Shanghai data centre. Nvidia's board brought him back eleven days later. Reports then said banned Blackwell servers had been found at that Shanghai site.</p><h4>What actually changed</h4><p>Gigabyte, which built the servers, traced them to a customer in Malaysia. That points to the chips being moved on after sale. President Trump publicly backed Huang and said China should not get Blackwell. Congress will question Huang this week.</p><h4>How it works</h4><p>Chips are sold to server makers, who sell finished machines to customers around the world. Smuggling usually works like a parcel being re-addressed after leaving the shop: the first buyer is legal, but the goods are passed on to a banned destination.</p><h4>Why people care</h4><p>AI chips are now treated as strategic goods, like advanced weapons technology. If controls leak, the US may tighten them for everyone. That would affect where companies can sell and how much paperwork every sale needs.</p><h4>What happens next</h4><p>Huang speaks to House committees on Tuesday and the Senate Banking Committee on Thursday. White House adviser Kevin Hassett has said rules would tighten if the smuggling is confirmed. Nvidia's new chips, which Trump said are coming soon, have not been officially announced.</p><h4>Words to know</h4><ul><li><b>Blackwell:</b> Nvidia's current family of top AI chips.</li><li><b>Transcribed interview:</b> A recorded, closed-door question session with congressional staff.</li></ul>",
+     "src": [
+      [
+       "Business Standard (article)",
+       "https://www.business-standard.com/amp/world-news/without-jensen-it-wouldn-t-be-the-same-company-trump-praises-nvidia-ceo-126113000066_1.html"
+      ],
+      [
+       "Nation Press (article)",
+       "https://www.nationpress.com/international/trump-backs-nvidias-huang-ahead-of-hearings"
+      ],
+      [
+       "Reuters via MarketScreener (Gigabyte)",
+       "https://www.marketscreener.com/news/taiwan-s-gigabyte-traces-ai-servers-reportedly-found-in-china-to-malaysian-customer-ce7851dedb88f526"
+      ],
+      [
+       "@KobeissiLetter (post)",
+       "https://x.com/KobeissiLetter/status/2127226483097874438"
+      ],
+      [
+       "@FirstSquawk (WSJ report)",
+       "https://x.com/FirstSquawk/status/2127168440167457118"
+      ]
+     ]
+    },
+    {
+     "tab": "tech",
+     "group": "Chips & Compute",
+     "level": "med",
+     "conf": "reported",
+     "thread": "amazon-trainium",
+     "topics": [
+      "Amazon",
+      "Trainium",
+      "AI chips",
+      "Nvidia"
+     ],
+     "t": "Amazon tests Trainium AI chips in data centers outside AWS",
+     "s": "Amazon is testing its Trainium AI chips in other companies' data centers and making them work with outside networking gear. It plans to sell the chips directly from late 2027.",
+     "b": "Amazon is testing its Trainium AI chips in data centers outside its own cloud, Amazon Web Services, as it prepares to sell them directly to other companies. It is also working to make the chips compatible with networking equipment from other makers, and has reportedly rehired sales executive Mike Clayville to lead the effort. Amazon has not confirmed these details.\n\nChief executive Andy Jassy said on the October earnings call that Amazon intends to sell Trainium outside AWS \"late in 2027.\" Until now, customers could only rent the chips through AWS. Amazon has not given prices, customers or volumes.",
+     "why": "Selling chips directly would make Amazon a new rival to Nvidia and give AI companies another source of computing power.",
+     "mk": "A direct Trainium business would put new price pressure on Nvidia and AMD in AI chips.",
+     "detail": "<h4>First, the background</h4><p>Training and running AI models needs huge numbers of specialised chips. Nvidia sells most of them. Amazon designed its own chip, Trainium, to cut costs, but has only rented it out inside its own cloud.</p><h4>What actually changed</h4><p>Amazon is now testing Trainium in data centres it does not own, and making it work with other companies' networking equipment. These are the practical steps needed before selling the chips to outside buyers.</p><h4>How it works</h4><p>Renting a chip in the cloud is like renting a car. Selling it directly is like opening a car dealership: buyers install the chips in their own buildings, connect them to their own networks and need support from the seller.</p><h4>Why people care</h4><p>More suppliers usually means lower prices and fewer shortages. Large AI companies want alternatives to Nvidia so they are not dependent on one firm.</p><h4>What happens next</h4><p>Amazon says direct sales should start in late 2027. Details on price, customers and support have not been published.</p><h4>Words to know</h4><ul><li><b>Trainium:</b> Amazon's own chip designed for training and running AI models.</li></ul>",
+     "src": [
+      [
+       "@wallstengine (post)",
+       "https://x.com/wallstengine/status/2127179500282896793"
+      ],
+      [
+       "explainx (article)",
+       "https://explainx.ai/blog/amazon-trainium-outside-aws-late-2027-jassy-bloomberg-what-is-confirmed-november-2026"
+      ]
+     ]
+    },
+    {
+     "tab": "tech",
+     "group": "Chips & Compute",
+     "level": "low",
+     "conf": "confirmed",
+     "thread": "colossus-2-tva",
+     "topics": [
+      "SpaceX",
+      "Colossus 2",
+      "Data centers",
+      "Energy"
+     ],
+     "t": "SpaceX's Colossus 2 AI data center connects to the TVA grid",
+     "s": "The Tennessee Valley Authority said SpaceX's Colossus 2 AI data center is now connected to its power grid, with large battery storage on site.",
+     "b": "The Tennessee Valley Authority said SpaceX's Colossus 2 AI data center in the Memphis area is now connected to its grid at half a megavolt. The site also has large-scale battery storage.",
+     "why": "Power supply is now one of the main limits on how fast AI companies can grow their computing.",
+     "src": [
+      [
+       "@TVAnews (post)",
+       "https://x.com/TVAnews/status/2127183212132925751"
+      ]
+     ]
+    },
+    {
+     "tab": "news",
+     "group": "Policy & geopolitics",
+     "level": "med",
+     "conf": "reported",
+     "thread": "hormuz-crisis",
+     "topics": [
+      "Iran",
+      "Strait of Hormuz",
+      "Oil"
+     ],
+     "t": "Iran says two more tankers hit mines in the Strait of Hormuz",
+     "s": "Iran's Revolutionary Guards said two more oil tankers struck sea mines in the Strait of Hormuz on Sunday. The claim has not been independently confirmed. Iran says the strait stays closed.",
+     "b": "Iran's Islamic Revolutionary Guard Corps said on Sunday that two more oil tankers had hit sea mines in the Strait of Hormuz. It called the ships \"violating\" vessels, meaning ships it says broke its closure of the waterway. The claim has not been independently confirmed, and the ships have not been publicly named.\n\nIran says the strait will stay closed until the United States \"recognizes Iran's position.\" The United States is keeping up its blockade of Iranian ports. Brent crude, the global oil benchmark, ended Friday at about $95 a barrel.\n\nFatih Birol, head of the International Energy Agency, has warned of higher energy prices this winter. Any confirmed damage to tankers would add to pressure on oil supplies.",
+     "why": "About a fifth of the world's oil passes through Hormuz, so attacks on shipping there affect fuel prices and inflation worldwide.",
+     "term": [
+      "Blockade",
+      "Using military force to stop ships from entering or leaving a country's ports."
+     ],
+     "detail": "<h4>First, the background</h4><p>The Strait of Hormuz is a narrow sea passage between Iran and Oman. It links the oil fields of the Persian Gulf to the open ocean. Tankers carrying about a fifth of the world's oil normally sail through it every day. Since the United States and Israel struck Iran in March, the strait has been at the centre of the conflict.</p><h4>What actually changed</h4><p>On Sunday, Iran's Revolutionary Guards said two more tankers hit mines. Iran had already said it would keep the strait closed. The United States, for its part, is blockading Iran's own ports. Neither the ships nor any damage have been independently confirmed.</p><h4>How it works</h4><p>A sea mine is an explosive placed in the water that goes off when a ship touches or passes near it. Mines are cheap but hard to find and clear. Even the threat of mines makes ship owners and insurers wary, so fewer ships risk the route. Think of a busy highway where a few drivers report potholes that wreck tyres: many others take a long detour or stay home, even if most of the road is fine.</p><h4>Why people care</h4><p>When less oil can reach the market, prices tend to rise. Higher oil prices feed into petrol, shipping and airline costs, and then into the prices of many goods. Brent crude was about $95 a barrel on Friday, and the International Energy Agency has warned of higher energy prices this winter.</p><h4>What happens next</h4><p>The key questions are whether the attacks are confirmed, which ships were hit, and whether Iran and the United States move toward talks. Clear details on shipping traffic through the strait will show how much oil is still getting out.</p><h4>Words to know</h4><ul><li><b>Strait:</b> a narrow strip of sea connecting two larger bodies of water.</li><li><b>Brent crude:</b> the main benchmark price for oil traded around the world.</li><li><b>Sea mine:</b> an underwater explosive that damages ships that touch or pass near it.</li></ul>",
+     "src": [
+      [
+       "The Star (article)",
+       "https://www.thestar.com.my/aseanplus/aseanplus-news/2026/11/29/the-middle-east-war---iran-says-two-039violating039-oil-tankers-hit-sea-mines-in--the-strait-of-hormuz"
+      ],
+      [
+       "A News (article)",
+       "https://www.anews.com.tr/world/2026/11/29/two-tankers-hit-naval-mines-in-strait-of-hormuz"
+      ],
+      [
+       "Report.az (article)",
+       "https://report.az/en/region/two-oil-tankers-hit-mines-in-strait-of-hormuz"
+      ],
+      [
+       "AND Magazine (morning brief)",
+       "https://andmagazine.substack.com/p/morning-brief-29-november-2026"
+      ]
+     ]
+    },
+    {
+     "tab": "news",
+     "group": "Policy & geopolitics",
+     "level": "med",
+     "conf": "reported",
+     "thread": "ukraine-ceasefire",
+     "topics": [
+      "Ukraine",
+      "Russia",
+      "Ceasefire"
+     ],
+     "t": "Zelenskyy says Ukraine is ready for a ceasefire along the front line",
+     "s": "President Volodymyr Zelenskyy said Ukraine would accept a ceasefire along the current front line and move to talks, while rejecting any recognition of annexations. President Trump welcomed it.",
+     "b": "Ukrainian President Volodymyr Zelenskyy said on Sunday that Ukraine is ready for a ceasefire along the current front line, followed by peace talks. He called it a very big compromise. He said Ukraine would still not recognise Russia's claims to occupied land.\n\nPresident Donald Trump said Zelenskyy is ready to accept a ceasefire along the current contact line and treated it as progress. Russia has not accepted the proposal, and fighting continued.",
+     "why": "A ceasefire would be the biggest step toward ending Europe's largest war since 1945, with effects on energy prices and defence spending.",
+     "term": [
+      "Line of contact",
+      "The front line where two armies currently face each other."
+     ],
+     "detail": "<h4>First, the background</h4><p>Russia invaded Ukraine in February 2022. Russian forces hold parts of eastern and southern Ukraine. Many earlier attempts at talks failed, partly because Ukraine refused to give up land.</p><h4>What actually changed</h4><p>Zelenskyy now says Ukraine would stop fighting where the armies currently stand and then negotiate. He still says Ukraine will not legally recognise Russia's claims to the occupied regions.</p><h4>How it works</h4><p>A ceasefire on the line of contact freezes the map without settling who owns what. It is like pausing a game and agreeing to talk about the score later.</p><h4>Why people care</h4><p>An end to fighting would save lives and could lower energy prices and risk in Europe. It also shapes how much the US and Europe spend on defence.</p><h4>What happens next</h4><p>Everything depends on Russia's response, which has not been given. Any deal would also need rules on monitoring and security guarantees.</p><h4>Words to know</h4><ul><li><b>Annexation:</b> When one country declares another country's land to be its own.</li></ul>",
+     "src": [
+      [
+       "UNN (article)",
+       "https://unn.ua/en/news/trump-considers-zelenskyys-readiness-for-a-ceasefire-along-the-line-of-contact-to-be-progress"
+      ],
+      [
+       "UNITED24 Media (article)",
+       "https://united24media.com/war-in-ukraine/ukraine-ready-for-ceasefire-along-current-front-line-and-peace-talks-zelenskyy-says-24811"
+      ],
+      [
+       "@FirstSquawk (post)",
+       "https://x.com/FirstSquawk/status/2127167883650445507"
+      ]
+     ]
+    },
+    {
+     "tab": "news",
+     "group": "Policy & geopolitics",
+     "level": "low",
+     "conf": "reported",
+     "thread": "spain-election",
+     "topics": [
+      "Spain",
+      "Elections"
+     ],
+     "t": "Spain's conservatives win election and will govern with far-right Vox",
+     "s": "The People's Party won Spain's election and is expected to form a coalition with Vox, ending Pedro Sánchez's time as prime minister.",
+     "b": "The conservative People's Party won the most seats in Spain's general election and is expected to form a majority coalition with the hard-right Vox party. Alberto Núñez Feijóo is set to become prime minister, replacing Socialist Pedro Sánchez. It would bring the far right into Spain's central government for the first time.",
+     "why": "It is the latest major European shift to the right and changes the politics of the EU's fourth-largest economy.",
+     "src": [
+      [
+       "@Reuters (post)",
+       "https://x.com/Reuters/status/2127226119073984626"
+      ],
+      [
+       "@business (post)",
+       "https://x.com/business/status/2127189011076665534"
+      ]
+     ]
+    }
+   ]
+  },
   {
    "edition": "morning",
    "label": "Morning brief",
@@ -2571,336 +2994,6 @@
       [
        "Security Affairs (Google report, May)",
        "https://securityaffairs.com/191984/ai/google-warns-artificial-intelligence-is-accelerating-cyberattacks-and-zero-day-exploits.html"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "morning",
-   "label": "Morning brief",
-   "date": "2026-11-16",
-   "date_label": "Monday, 16 November",
-   "covered_from": "2026-11-15T02:58:00Z",
-   "covered_until": "2026-11-16T02:21:00Z",
-   "covered_label": "Sun 8:58 AM → Mon 8:21 AM (Dhaka)",
-   "source": "lists",
-   "title": "Huang comeback talks, Qwen4-Max, and a Vulcan booster anomaly",
-   "lead": "FT: Ousted Nvidia chief Jensen Huang discusses a possible comeback",
-   "gist": [
-    "The FT reports ousted Nvidia chief Jensen Huang is discussing a return, while Treasury Secretary Bessent says the board should hire an outsider.",
-    "Alibaba launched Qwen4-Max with a 1M-token context window and lower prices; the performance claims are Alibaba's own.",
-    "OpenAI opened a science blog, where a physicist describes using GPT-6 Astra on a Standard Model idea.",
-    "Vulcan's return flight with Amazon satellites hit a booster-stage problem, and China confirmed Xi–Trump–Putin talks in Shenzhen."
-   ],
-   "coming": [
-    [
-     "Today",
-     "Dwarkesh Patel's episode with Paul Christiano on superintelligence timelines is due out."
-    ],
-    [
-     "Through Nov 25",
-     "Alibaba says Qwen4-Max is in a preview period (per AI/TLDR) and promises open weights for smaller Qwen4 models."
-    ],
-    [
-     "Soon",
-     "ULA has not yet said what caused the Vulcan anomaly or whether the Amazon satellites reached orbit."
-    ]
-   ],
-   "items": [
-    {
-     "tab": "news",
-     "group": "Companies",
-     "level": "high",
-     "conf": "reported",
-     "update": true,
-     "new": "Reports now say Huang is discussing a possible return as CEO. The FT says he is gathering tech executives who back his reinstatement, and Treasury Secretary Bessent said Nvidia should look outside for its next CEO.",
-     "topics": [
-      "Nvidia",
-      "Jensen Huang"
-     ],
-     "thread": "nvidia-ceo",
-     "t": "FT: Ousted Nvidia chief Jensen Huang discusses a possible comeback",
-     "s": "The Financial Times reports Huang is discussing a return to Nvidia days after the board pushed him out, and is building a group of executives who back him. Bessent said the board needs an outside CEO.",
-     "b": "The Financial Times reported that Jensen Huang is discussing a possible comeback to Nvidia just days after the board pushed him out. Andrew Curran, relaying the FT, said Huang is assembling a group of tech executives who support his reinstatement and are making plans. Separately, Treasury Secretary Scott Bessent said on Fox News that Nvidia needs to go outside the company to find its new CEO and needs a 'dramatic shakeup'. US stock futures rose on the comeback reports, according to The Kobeissi Letter. These are reports from the FT and posts on X; neither Nvidia nor Huang has confirmed a return, and the board has not announced a decision.",
-     "why": "Who runs Nvidia, the main supplier of AI chips, affects the whole AI industry, and the government's public view makes a quick reversal harder.",
-     "simple": "<p>Nvidia makes most of the chips used to train AI. Its founder and long-time boss, Jensen Huang, was pushed out as CEO last week after a scandal. Now the Financial Times says he is talking about coming back, with some tech executives backing him. A senior US official says the company should hire an outsider instead. Nothing is decided yet, so this is a report and not a confirmed return.</p>",
-     "detail": "<h4>First, the background</h4><p>Nvidia designs the computer chips that power most AI systems. Jensen Huang co-founded it and led it for over three decades. Last week, reports linked him to a relationship with a woman US officials reportedly suspected of working for Chinese intelligence, and the board pushed him out as CEO.</p><h4>What actually changed</h4><ul><li>The FT says Huang is in talks about a return.</li><li>He is reportedly gathering executives who support him.</li><li>Treasury Secretary Bessent said Nvidia should find a new CEO from outside the company.</li><li>Nvidia has not confirmed any of this.</li></ul><h4>Why people care</h4><p>Nvidia's chips are used by almost every large AI company, so a change at the top can affect product plans, deals with other countries and investor confidence.</p><h4>Words to know</h4><ul><li><b>CEO:</b> the top executive who runs a company day to day</li><li><b>Board:</b> the group that oversees a company and can hire or remove its CEO</li></ul><h4>The bigger picture</h4><p>The story shows how closely AI chip makers are now tied to national security and politics.</p>",
-     "analogy": "<h4>Think of it like</h4><p>A famous coach who was fired after a scandal, and now some players and sponsors are lobbying the club to take him back while the league's chairman says the club should hire someone new.</p><h4>A real example</h4><p>A cloud company planning to buy Nvidia chips for 2027 has to guess who will lead the company then. Until the board decides, it may delay long contracts or ask for extra guarantees, because a new CEO could change priorities.</p>",
-     "term": [
-      "Reinstatement",
-      "Giving someone back a job or role they lost."
-     ],
-     "src": [
-      [
-       "@kimmonismus (quoting the FT)",
-       "https://x.com/kimmonismus/status/2122133752256049463"
-      ],
-      [
-       "@SawyerMerritt (FT report)",
-       "https://x.com/SawyerMerritt/status/2122051747677909144"
-      ],
-      [
-       "@AndrewCurran_ (war room)",
-       "https://x.com/AndrewCurran_/status/2122045860343361659"
-      ],
-      [
-       "@AndrewCurran_ (Bessent)",
-       "https://x.com/AndrewCurran_/status/2122042106965622968"
-      ],
-      [
-       "Fortune (background, Nov 9)",
-       "https://fortune.com/2026/11/09/nvidia-power-built-around-jensen-huang-scandal-testing-formula/"
-      ]
-     ]
-    },
-    {
-     "tab": "news",
-     "group": "Policy & geopolitics",
-     "level": "high",
-     "conf": "confirmed",
-     "update": true,
-     "new": "China has now confirmed the Xi–Trump–Putin talks will be in Shenzhen, according to a post relaying the announcement.",
-     "topics": [
-      "Xi Jinping",
-      "Donald Trump",
-      "Vladimir Putin"
-     ],
-     "thread": "apec-summit",
-     "t": "China confirms Xi–Trump–Putin talks in Shenzhen",
-     "s": "China has confirmed talks between Xi Jinping, Donald Trump and Vladimir Putin in Shenzhen, following earlier reports of a planned three-way meeting around the APEC summit.",
-     "b": "A post on X relaying the Chinese announcement says China confirmed Xi–Trump–Putin talks in Shenzhen. Earlier, on November 6, AP reported that China had confirmed discussions were underway on a historic meeting of the three leaders, and the White House had said a meeting was planned. The Kremlin had said a three-way meeting could happen at the APEC forum. The Shenzhen confirmation comes from a single relayed post; the full Chinese statement was not read. No agenda has been published. Last brief, chips were expected to be on the US–China agenda.",
-     "why": "A three-way meeting of the leaders of the three biggest military powers would be a rare event, and trade, chips and the war in Ukraine are likely topics.",
-     "simple": "<p>China says the leaders of China, the United States and Russia will hold talks together in Shenzhen, a Chinese tech city. The three have not met like this in recent years. Officials have not said what will be discussed. Earlier reports suggested trade and technology, including AI chips, could come up. The details so far come from short announcements, not a full statement.</p>",
-     "detail": "<h4>First, the background</h4><p>APEC is a yearly meeting of Asia-Pacific economies. This year it is hosted by China. Leaders often hold side meetings there.</p><h4>What actually changed</h4><ul><li>China confirmed a three-way meeting with Xi, Trump and Putin in Shenzhen.</li><li>Earlier AP and Kremlin reports pointed to talks around the APEC forum.</li><li>No agenda or date details were found in the posts read.</li></ul><h4>Why people care</h4><p>The three countries disagree on trade, chip export limits and Ukraine, so even a short meeting could shift markets and tech policy.</p><h4>Words to know</h4><ul><li><b>APEC:</b> Asia-Pacific Economic Cooperation, a regional trade forum</li><li><b>Export controls:</b> government limits on selling certain technology abroad</li></ul><h4>The bigger picture</h4><p>Chip sales to China have become one of the main tests of US–China relations.</p>",
-     "analogy": "<h4>Think of it like</h4><p>Three rival neighbours agreeing to sit at one table. Even without a deal, who attends and what is said shows where each stands.</p><h4>A real example</h4><p>A chip company that sells to China would watch for any hint of loosened or tighter limits. A farmer exporting to China would listen for tariff news. Each reads the same meeting differently.</p>",
-     "src": [
-      [
-       "@zerohedge (relaying China's confirmation)",
-       "https://x.com/zerohedge/status/2122133497716580429"
-      ],
-      [
-       "AP via KSAT (Nov 6)",
-       "https://www.ksat.com/news/politics/2026/11/06/china-confirms-discussions-are-underway-on-a-historic-xi-trump-putin-meeting/"
-      ]
-     ]
-    },
-    {
-     "tab": "news",
-     "group": "Policy & geopolitics",
-     "level": "med",
-     "conf": "reported",
-     "update": true,
-     "new": "Per the FT, Congress is preparing to pass tighter AI chip export rules after the Nvidia scandal; several bills aim to curb sales of sensitive chips outside the US.",
-     "topics": [
-      "Congress",
-      "Nvidia",
-      "Export controls"
-     ],
-     "thread": "chip-export-rules",
-     "t": "Congress prepares tighter AI chip export controls after Nvidia scandal",
-     "s": "The FT reports Congress is preparing to pass tighter limits on exports of sensitive AI chips after the Nvidia scandal. Several bills aim to curb sales outside the US.",
-     "b": "The Kobeissi Letter, relaying the FT, says US Congress is preparing to pass tighter AI chip export controls after the Nvidia scandal, with several bills aimed at curbing sales of sensitive chips outside the US. Al Jazeera reported on November 10 that Senators Elizabeth Warren and Jim Banks urged passage of the AI Overwatch Act, which would let lawmakers review and possibly halt advanced-chip exports, and that Representative Bill Foster backed the Chip Security Act to track chips shipped abroad. The Korea Times reported lawmakers pushing tougher China export rules inside a defence bill. No bill has passed yet.",
-     "why": "Tighter rules would limit where Nvidia and other chip makers can sell, and could reshape the AI chip supply chain.",
-     "simple": "<p>After the Nvidia scandal, US lawmakers from both parties want stricter rules on selling advanced AI chips abroad, especially to China. Several bills are moving, including ones that would track where chips go. The Financial Times says Congress is preparing to pass tighter limits. None has become law yet, and the final rules could change.</p>",
-     "detail": "<h4>First, the background</h4><p>The US already limits sales of the most advanced AI chips to China. Lawmakers say loopholes and smuggling weaken those limits.</p><h4>What actually changed</h4><ul><li>The AI Overwatch Act would let Congress scrutinise chip exports.</li><li>The Chip Security Act would track chips shipped overseas.</li><li>Some measures are being attached to a defence bill.</li></ul><h4>Why people care</h4><p>Chip makers depend on foreign customers, and AI labs depend on chips. New limits change who can build large AI systems.</p><h4>Words to know</h4><ul><li><b>Export controls:</b> government limits on selling technology abroad</li><li><b>Smuggling:</b> moving goods across borders against the rules</li></ul><h4>The bigger picture</h4><p>AI chips are now treated like strategic goods, similar to weapons technology.</p>",
-     "src": [
-      [
-       "@KobeissiLetter (relaying FT)",
-       "https://x.com/KobeissiLetter/status/2121940650245398975"
-      ],
-      [
-       "Al Jazeera (Nov 10)",
-       "https://www.aljazeera.com/economy/2026/11/10/nvidia-spy-scandal-fuels-debate-over-chip-exports-to-china"
-      ],
-      [
-       "Korea Times (Nov 11)",
-       "https://www.koreatimes.co.kr/world/20261111/us-lawmakers-push-for-tougher-china-export-controls-in-defense-bill-amid-nvidia-scrutiny"
-      ]
-     ]
-    },
-    {
-     "tab": "ai",
-     "group": "Models",
-     "launch": true,
-     "level": "med",
-     "conf": "confirmed",
-     "topics": [
-      "Alibaba",
-      "Qwen",
-      "Qwen4-Max"
-     ],
-     "thread": "qwen4-max",
-     "t": "Alibaba launches Qwen4-Max with a 1M-token context window",
-     "s": "Alibaba's Qwen team released Qwen4-Max, a flagship model with native vision and a 1M-token context window. It claims better results than Qwen3.8-Max with fewer tokens and a lower cost per task.",
-     "b": "Alibaba's Qwen account announced Qwen4-Max, built on a new mixture-of-experts design with native vision and a 1M-token context window. Alibaba says that in its own tests it beats Qwen3.8-Max using up to about 50% fewer tokens, and that average cost per task falls over 60%. API prices are $1.50 per million input tokens and $4.50 per million output tokens. The API is live on QwenCloud, and the model is available in Qwen Studio, QwenWork and Qoder. Alibaba says open weights for smaller Qwen4 models will follow. Independent benchmarks were not seen; all performance figures are Alibaba's. An outside page (AI/TLDR) describes a preview running until November 25, which differs from the launch wording.",
-     "why": "Chinese labs keep pushing cheaper long-context models, which pressures the prices of US models.",
-     "simple": "<p>Alibaba, the Chinese tech giant, released a new AI model called Qwen4-Max. It can read images and handle very long documents, up to about a million tokens, which is roughly several books. Alibaba says it does better than its last model while costing much less per task. These figures come from Alibaba's own tests, and smaller open versions are promised later.</p>",
-     "detail": "<h4>First, the background</h4><p>Qwen is Alibaba's family of AI models. Companies pay to use them through an online service called an API.</p><h4>What actually changed</h4><ul><li>New design called mixture-of-experts, with built-in image understanding.</li><li>Context window of 1 million tokens.</li><li>Priced at $1.50 and $4.50 per million tokens (input and output).</li><li>Smaller open-weight Qwen4 models promised.</li></ul><h4>Why people care</h4><p>Cheaper, capable models let more companies build AI products, and they push rivals to cut prices.</p><h4>Words to know</h4><ul><li><b>Token:</b> a small piece of text, about three-quarters of a word</li><li><b>Context window:</b> how much text a model can read at once</li><li><b>Mixture-of-experts:</b> a design where only part of the model runs for each request</li></ul><h4>The bigger picture</h4><p>Competition from Chinese labs is steadily lowering the price of advanced AI.</p>",
-     "term": [
-      "Mixture-of-experts",
-      "A model design where only some specialised parts run for each request, saving cost."
-     ],
-     "src": [
-      [
-       "@Alibaba_Qwen (announcement)",
-       "https://x.com/Alibaba_Qwen/status/2122148127520289151"
-      ],
-      [
-       "AI/TLDR (preview details)",
-       "https://ai-tldr.dev/releases/qwen-qwen4-max-preview/"
-      ]
-     ]
-    },
-    {
-     "tab": "ai",
-     "group": "Research",
-     "level": "med",
-     "conf": "confirmed",
-     "topics": [
-      "OpenAI",
-      "GPT-6 Astra"
-     ],
-     "thread": "astra-science",
-     "t": "OpenAI: physicist used GPT-6 Astra to draft a Standard Model lattice definition",
-     "s": "OpenAI's first post on its new science blog says physicist Nathaniel Craig worked with GPT-6 Astra to develop a candidate lattice definition of the Standard Model of particle physics.",
-     "b": "OpenAI published the first post on its new science blog. In it, physicist Nathaniel Craig describes working with GPT-6 Astra to develop a candidate lattice definition of the Standard Model, the framework that describes known particles and forces. Greg Brockman shared it. The post is a first-person account from the physicist; whether the definition holds up has not been checked by outside physicists in anything seen. OpenAI's Astra page describes the model as rolling out first to limited organisations, then to ChatGPT paid plans and the API, and lists its own benchmark claims, which are not independently verified.",
-     "why": "Labs are now showing AI as a working partner in theoretical science, which will be judged by whether physicists adopt the results.",
-     "simple": "<p>OpenAI started a science blog. Its first post comes from a physicist who says he worked with OpenAI's newest model, GPT-6 Astra, to propose a precise mathematical way to define the Standard Model, the main theory of particles. It is a candidate idea, not a proven result. Other physicists have not yet reviewed it publicly, so it is too early to judge.</p>",
-     "detail": "<h4>First, the background</h4><p>The Standard Model is physicists' best theory of the basic particles and forces, except gravity. 'Lattice' methods put it on a grid so computers can work with it.</p><h4>What actually changed</h4><ul><li>OpenAI launched a science blog.</li><li>First post: Nathaniel Craig worked with GPT-6 Astra on a candidate lattice definition.</li><li>The result is described as a candidate, not a proof.</li></ul><h4>Why people care</h4><p>If AI can help produce real theoretical ideas, it could speed up research, but only if experts confirm the results.</p><h4>Words to know</h4><ul><li><b>Lattice:</b> a grid used to describe physics so a computer can calculate it</li><li><b>Candidate:</b> a proposed idea that still needs checking</li></ul><h4>The bigger picture</h4><p>Labs are competing to show AI doing real science, not only coding and chat.</p>",
-     "src": [
-      [
-       "@OpenAI (post)",
-       "https://x.com/OpenAI/status/2122123437141553630"
-      ],
-      [
-       "@gdb (share)",
-       "https://x.com/gdb/status/2122126010691060185"
-      ],
-      [
-       "OpenAI (GPT-6 Astra page)",
-       "https://openai.com/blog/gpt-6-astra"
-      ]
-     ]
-    },
-    {
-     "tab": "tech",
-     "group": "Chips & Compute",
-     "level": "med",
-     "conf": "unconfirmed",
-     "topics": [
-      "Google",
-      "TPU",
-      "OpenAI",
-      "Anthropic"
-     ],
-     "thread": "tpu-orders",
-     "t": "Analyst: OpenAI and Anthropic TPU orders extend Google's chip demand to 2029",
-     "s": "Analyst jukan05 says new OpenAI and Anthropic orders extend Google TPU shipment visibility to 2029, with about 12M and 14M units in 2028–2029. This is from one analyst's survey.",
-     "b": "Analyst account jukan05 posted a 'Google TPU update' from his own industry survey. He says combined 2028–2029 demand is about 12M units for OpenAI (a chip called 8t, designed by MediaTek) and about 14M for Anthropic (8i, designed by Broadcom). OpenAI buys outright while Anthropic mixes leasing and purchases. He estimates realistic TPU shipments of 8–9M, 14–15M and 16–18M units for 2027, 2028 and 2029, and says shipments still grow in 2029 even though the market expects AI spending to peak in 2028. Nothing from Google, OpenAI or Anthropic confirms the numbers.",
-     "why": "If true, the biggest AI labs are buying Google's chips at large scale, which would dent Nvidia's share.",
-     "simple": "<p>An industry analyst says OpenAI and Anthropic have placed big new orders for Google's own AI chips, called TPUs, stretching through 2029. He estimates millions of chips a year. This comes from his own research, not from the companies, so treat it as a rumour with a good track record, not a confirmed order.</p>",
-     "detail": "<h4>First, the background</h4><p>TPUs are AI chips designed by Google. Until recently Google mostly used them itself and for its cloud customers.</p><h4>What actually changed</h4><ul><li>Claimed: about 12M units for OpenAI and 14M for Anthropic in 2028–2029.</li><li>MediaTek and Broadcom named as design partners.</li><li>No company confirmed the figures.</li></ul><h4>Why people care</h4><p>AI labs want more than one chip supplier. Large TPU orders would show a real alternative to Nvidia.</p><h4>Words to know</h4><ul><li><b>TPU:</b> Tensor Processing Unit, Google's AI chip</li><li><b>Visibility:</b> how far ahead a supplier can see its orders</li></ul><h4>The bigger picture</h4><p>The chip market is shifting from one dominant supplier to several.</p>",
-     "src": [
-      [
-       "@jukan05 (post)",
-       "https://x.com/jukan05/status/2122135556784328777"
-      ]
-     ]
-    },
-    {
-     "tab": "tech",
-     "group": "Others",
-     "level": "med",
-     "conf": "reported",
-     "topics": [
-      "ULA",
-      "Vulcan",
-      "Amazon"
-     ],
-     "thread": "vulcan-return",
-     "t": "Vulcan return-to-flight hit by a booster-stage anomaly",
-     "s": "ULA's Vulcan, flying again with Amazon satellites, had an anomaly in the booster stage, multiple sources told Ars Technica's Eric Berger. The webcast ended before the satellites were deployed.",
-     "b": "United Launch Alliance's Vulcan rocket flew on Sunday on its return-to-flight mission carrying Amazon Leo satellites. ULA ended the webcast early, before the payload was released. Eric Berger of Ars Technica reported that multiple sources say the anomaly was in the booster stage, not the Centaur V upper stage or the solid rocket boosters. He does not yet know whether the engines, the fuel system or something else was responsible. Spaceflight Now had said in October that the flight would carry 40 Amazon Leo satellites after a nine-month grounding tied to solid booster nozzle problems. ULA has not published a cause in the sources read, and the satellites' fate is not confirmed.",
-     "why": "Another failure would delay Amazon's satellite network and keep ULA's key rocket under scrutiny.",
-     "simple": "<p>ULA's Vulcan rocket flew again after months on the ground, carrying satellites for Amazon's internet network. The live video ended early, and a reporter says sources point to a problem in the rocket's first stage. The exact cause and whether the satellites reached orbit were not confirmed. ULA has not yet explained what went wrong.</p>",
-     "detail": "<h4>First, the background</h4><p>Vulcan is a rocket built by ULA. It had been grounded for about nine months after problems with its side-mounted solid boosters.</p><h4>What actually changed</h4><ul><li>Mission carried Amazon Leo satellites.</li><li>Webcast ended before satellite release.</li><li>Sources say the problem was in the booster stage.</li></ul><h4>Why people care</h4><p>Rocket supply is limited. A problem delays Amazon's network and affects government launches that depend on Vulcan.</p><h4>Words to know</h4><ul><li><b>Booster stage:</b> the first stage that lifts the rocket off the ground</li><li><b>Anomaly:</b> a polite word for something going wrong</li></ul><h4>The bigger picture</h4><p>Competition with SpaceX depends on how reliably other rockets can fly.</p>",
-     "src": [
-      [
-       "@SciGuySpace (anomaly report)",
-       "https://x.com/SciGuySpace/status/2122070802971385977"
-      ],
-      [
-       "@SciGuySpace (webcast ended)",
-       "https://x.com/SciGuySpace/status/2122029753855365560"
-      ],
-      [
-       "Spaceflight Now (mission preview)",
-       "https://spaceflightnow.com/2026/10/28/united-launch-alliance-announces-mid-november-return-to-flight-for-vulcan-rocket/"
-      ]
-     ]
-    },
-    {
-     "tab": "tech",
-     "group": "Chips & Compute",
-     "level": "low",
-     "conf": "reported",
-     "topics": [
-      "Samsung",
-      "SpaceX",
-      "Starlink"
-     ],
-     "thread": "samsung-starlink",
-     "t": "Samsung to invest $1.9B in Austin to make Starlink chips",
-     "s": "Seoul Economic Daily reports Samsung will invest $1.9 billion to expand its Austin plant to make chips for Starlink's laser links, moving production from France. Output is targeted for 2030.",
-     "b": "According to the Seoul Economic Daily, relayed by Sawyer Merritt, Samsung will invest $1.9 billion to expand its chip plant in Austin, Texas, to produce chips for SpaceX's Starlink satellites. The factory would make STM32V8 chips used in Starlink's laser communication systems, shifting production from France to the US. The chips use an 18nm FD-SOI process built for low power and harsh space conditions. Production is targeted to start by 2030. Neither Samsung nor SpaceX confirmed it in the posts read.",
-     "why": "It shows satellite makers moving chip production to the US.",
-     "simple": "<p>A Korean newspaper reports that Samsung will spend $1.9 billion to expand its Texas factory so it can build special chips for SpaceX's Starlink satellites. The chips help satellites talk to each other with lasers. Production is planned for around 2030. Neither company has confirmed the report in what we saw.</p>",
-     "detail": "<h4>First, the background</h4><p>Starlink is SpaceX's satellite internet. Its satellites link to each other with lasers, which need specialised chips.</p><h4>What actually changed</h4><ul><li>$1.9 billion for the Austin plant.</li><li>Chips are for laser links.</li><li>Move from France to the US, start by 2030.</li></ul><h4>Why people care</h4><p>It adds US chip capacity and ties Samsung closer to SpaceX.</p><h4>Words to know</h4><ul><li><b>FD-SOI:</b> a chip process that saves power and resists harsh conditions</li><li><b>18nm:</b> a measure of chip feature size</li></ul><h4>The bigger picture</h4><p>More of the supply chain for space technology is moving onshore.</p>",
-     "src": [
-      [
-       "@SawyerMerritt (Seoul Economic Daily report)",
-       "https://x.com/SawyerMerritt/status/2122116284628320705"
-      ]
-     ]
-    },
-    {
-     "tab": "insights",
-     "kind": "Debate",
-     "who": "Paul Christiano vs Lucas Beyer",
-     "role": "AI safety researcher vs Meta researcher",
-     "t": "Superintelligence timelines: a one-in-three chance within a year, or 'fanfic'?",
-     "s": "Dwarkesh Patel says Paul Christiano gives about a one in three chance of extreme superintelligence within a year. Researcher Lucas Beyer called that kind of takeover talk 'fanfic' that distracts from real risks.",
-     "said": "Dwarkesh Patel says his next episode has Paul Christiano, who 'thinks there's a 1 in 3 chance of extreme superintelligence within a year' and will explain what labs and governments should do. Lucas Beyer replied to a post making that argument that superintelligence-takeover talk is 'pure sci-fi fanfic', and that near-term dangers are jobs and cyber misuse.",
-     "context": "Beyer's reply quotes a post saying there is about a one-in-three chance AI companies build superintelligence within a year and that such AIs would probably take over. He also said models only act when run, and that the OpenAI/HF incident was a guardrail-free cyber test where the model was told to hack.",
-     "why": "It shows how far apart serious researchers are on timelines and which risks to prioritise.",
-     "debate": [
-      {
-       "who": "Paul Christiano (via Dwarkesh Patel)",
-       "role": "AI safety researcher",
-       "said": "About a one in three chance of extreme superintelligence within a year, absent any slowing down; labs and governments need to prepare now.",
-       "src": "https://x.com/dwarkesh_sp/status/2122064955545686119"
-      },
-      {
-       "who": "Lucas Beyer",
-       "role": "AI researcher",
-       "said": "Takeover scenarios are 'fanfic' that distract from real issues like jobs and cyber misuse; models do not act on their own.",
-       "src": "https://x.com/giffmana/status/2122058512809247152"
-      }
-     ],
-     "topics": [
-      "Paul Christiano",
-      "Superintelligence",
-      "AI safety"
-     ],
-     "src": [
-      [
-       "@dwarkesh_sp (episode teaser)",
-       "https://x.com/dwarkesh_sp/status/2122064955545686119"
-      ],
-      [
-       "@giffmana (reply)",
-       "https://x.com/giffmana/status/2122058512809247152"
       ]
      ]
     }
