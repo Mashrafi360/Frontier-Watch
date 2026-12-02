@@ -758,7 +758,10 @@ const RM=matchMedia("(prefers-reduced-motion: reduce)");
 const TTS=("speechSynthesis" in window)&&("SpeechSynthesisUtterance" in window);
 const P={q:[],i:0,c:0,on:false,paused:false,voice:null,key:null,tok:0};
 function pickVoice(){if(!TTS)return null;const vs=speechSynthesis.getVoices().filter(v=>/^en[-_]/i.test(v.lang)||v.lang==="en");
-  for(const r of [/Google UK English Female/,/Google US English/,/Samantha/,/Natural/i,/Microsoft (Aria|Jenny|Sonia|Libby)/,/en[-_]GB/i,/en[-_]US/i]){const v=vs.find(v=>r.test(v.name)||r.test(v.lang));if(v)return v}return vs[0]||null}
+  const male=[/Google UK English Male/i,/Microsoft (Andrew|Brian|Guy|Ryan|Christopher|Eric|Davis|Roger|Steffan|Thomas|William|Mark|David|George)\b/i,/\b(Daniel|Arthur|Aaron|Alex|Fred|Oliver|Rishi|Gordon|Lee|Tom)\b/,/x-(iol|iom|tpd|tpc|rjs|gbd|gbg?d)/i,/\bmale\b/i];
+  for(const r of male){const v=vs.find(v=>r.test(v.name)&&!/female/i.test(v.name));if(v){P.male=true;return v}}
+  P.male=false;
+  for(const r of [/Google UK English/,/Google US English/,/Natural/i,/en[-_]GB/i,/en[-_]US/i]){const v=vs.find(v=>(r.test(v.name)||r.test(v.lang))&&!/female/i.test(v.name));if(v)return v}return vs[0]||null}
 if(TTS)try{speechSynthesis.addEventListener("voiceschanged",()=>{P.voice=pickVoice()})}catch(e){}
 function chunks(text){const parts=String(text).replace(/\s+/g," ").trim().match(/[^.!?]+[.!?]+["'’”)\]]*\s*|[^.!?]+$/g)||[];const out=[];let cur="";
   for(const x of parts){if(cur&&(cur+x).length>220){out.push(cur.trim());cur=x}else cur+=x}if(cur.trim())out.push(cur.trim());
@@ -770,7 +773,7 @@ function briefOrder(){const lead=pickLead(),tops=topStories(lead),seen=new Set([
 function playList(list,intro){stopTTS(true);P.q=list.map(it=>({it,c:chunks(storyText(it))}));if(intro)P.q.unshift({it:null,c:chunks(intro)});P.i=0;P.c=0;P.on=true;P.paused=false;document.body.classList.add("playing");speakNext();playerUI()}
 function speakNext(){if(!P.on||P.paused)return;const cur=P.q[P.i];if(!cur){stopTTS();return}
   if(P.c>=cur.c.length){if(cur.it&&!isRead(cur.it)){markRead(cur.it);softRender()}P.i++;P.c=0;playerUI();speakNext();return}
-  const u=new SpeechSynthesisUtterance(cur.c[P.c]);if(!P.voice)P.voice=pickVoice();if(P.voice){u.voice=P.voice;u.lang=P.voice.lang}else u.lang="en-US";u.rate=1;
+  const u=new SpeechSynthesisUtterance(cur.c[P.c]);if(!P.voice)P.voice=pickVoice();if(P.voice){u.voice=P.voice;u.lang=P.voice.lang}else u.lang="en-US";u.rate=1;u.pitch=P.male?1:0.75;
   const tok=++P.tok;u.onend=()=>{if(tok!==P.tok)return;P.c++;speakNext()};u.onerror=e=>{if(tok!==P.tok)return;if(e.error==="interrupted"||e.error==="canceled")return;if(e.error==="not-allowed"){pauseTTS();return}P.c++;speakNext()};
   try{speechSynthesis.cancel()}catch(x){}speechSynthesis.speak(u)}
 function pauseTTS(){P.paused=true;P.tok++;try{speechSynthesis.cancel()}catch(e){}playerUI()}
