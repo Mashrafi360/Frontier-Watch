@@ -640,9 +640,8 @@ function renderToday(){
   const old=latest?"":`<div class="oldbar"><div class="wrap"><span>Viewing an earlier edition: <b>${esc(briefLabel(CUR))}</b></span><button data-latest>Return to the latest edition →</button></div></div>`;
   const dash=meHTML(list,r,upd);
   const caught=list.length&&r===list.length?`<div class="caught"><span class="ok">✓</span><div><b>All stories read</b><span>All ${list.length} stories in this edition have been read. The next edition is published tomorrow between 7 and 10 AM (GMT+6).</span></div></div>`:"";
-  const leadHTML=lead?`<article class="lead"><p class="kick"><span class="acc">Lead story</span><span>${SECLABEL[lead.tab]}${lead.group?`, ${esc(lead.group)}`:""}</span></p>
+  const leadHTML=lead?`<article class="lead"><p class="kick"><span class="acc">Lead story</span></p>
     <h1><button data-jump="${lead.uid}">${esc(lead.t)}</button></h1><p class="ls">${esc(lead.s)}</p>
-    ${metaHTML({...lead,level:null,group:null,conf:null,update:false},{compact:true})}
     <button class="go" data-jump="${lead.uid}">Read the full story ${ic("arrow")}</button></article>`:"";
   const gist=(CUR.gist||[]).length?`<aside class="gist"><h2>Today at a glance</h2><ol>${CUR.gist.map(g=>`<li><span>${esc(g)}</span></li>`).join("")}</ol></aside>`:"";
   const top=tops.length?`<section class="block"><div class="bhead"><h2>Top stories</h2></div><ul class="grid">${tops.map(tile).join("")}</ul></section>`:"";
