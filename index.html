@@ -906,7 +906,14 @@ function load(tries=0){
   });
 }
 window.addEventListener("online",()=>{if(!DATA)load()});
-window.addEventListener("pageshow",e=>{if(e.persisted&&DATA)getBrief().then(d=>{if(d&&d.current&&d.current.covered_until!==DATA.current.covered_until)start(d)}).catch(()=>{})});
+let LASTCHECK=Date.now();
+function checkNew(){if(!DATA||Date.now()-LASTCHECK<60000)return;LASTCHECK=Date.now();
+  getBrief().then(d=>{if(!d||!d.current||d.current.covered_until===DATA.current.covered_until)return;
+    const wasLatest=CUR===DATA.current;if(P.on)stopTTS();state.open.clear();state.pane.clear();start(d);
+    FX.enter=true;render();toast(wasLatest?"Today's brief is here":"A new edition is here",3000)}).catch(()=>{})}
+window.addEventListener("pageshow",e=>{if(e.persisted){LASTCHECK=0;checkNew()}});
+document.addEventListener("visibilitychange",()=>{if(document.visibilityState==="visible")checkNew()});
+window.addEventListener("focus",checkNew);
 load();
 }
 </script>
