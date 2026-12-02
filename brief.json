@@ -1,233 +1,132 @@
 {
- "covered_until": "2026-12-01T03:21:00Z",
+ "covered_until": "2026-12-02T03:03:00Z",
  "current": {
   "edition": "morning",
   "label": "Morning brief",
-  "date": "2026-12-01",
-  "date_label": "Tuesday, 1 December",
-  "covered_from": "2026-11-30T03:36:00Z",
-  "covered_until": "2026-12-01T03:21:00Z",
-  "covered_label": "9:36 AM (30 Nov) → 9:21 AM (Dhaka)",
+  "date": "2026-12-02",
+  "date_label": "Wednesday, 2 December",
+  "covered_from": "2026-12-01T03:21:00Z",
+  "covered_until": "2026-12-02T03:03:00Z",
+  "covered_label": "9:21 AM (1 Dec) → 9:03 AM (Dhaka)",
   "source": "lists",
-  "title": "Anthropic's encryption results land, AI leaders call for limits, and Cursor becomes Grok Build",
-  "lead": "Anthropic publishes AI-found lattice encryption results, with no threat to today's systems",
+  "title": "Amazon's Ergo leads US open models, DeepMind releases CellGemma, and Warren Buffett dies",
+  "lead": "Amazon releases Ergo, the strongest US open-weights AI model",
   "gist": [
-   "Anthropic published its AI-found lattice encryption results, and outside experts say encryption in use today is safe.",
-   "Dario Amodei delayed Anthropic's next model by at least six weeks and proposed five principles for AI laws.",
-   "OpenAI called for limits on how much smarter than people AI may become, raised only as safeguards are proven.",
-   "Cursor is now Grok Build, with a rewritten desktop app SpaceX says is three to ten times faster."
+   "Amazon released Ergo, a downloadable coding model that is now the strongest open AI model from a US company.",
+   "Google DeepMind released CellGemma, a free model that predicts how human cells react to medicines.",
+   "OpenAI announced GPT-6.2 Cyber and up to $25 million in AWS credits for security teams in essential services.",
+   "Warren Buffett, who built Berkshire Hathaway over six decades, died at 96."
   ],
   "coming": [
    [
-    "This week",
-    "Jensen Huang answers questions from US lawmakers about Nvidia chips found in China."
+    "3 Dec",
+    "Jensen Huang testifies in public before the Senate Banking Committee."
    ],
    [
-    "7 Dec",
-    "@Cursor mentions in Slack, GitHub, Linear and Jira switch to @Build."
+    "3 Dec",
+    "Meta's Muse Charm AI device reaches Meta's stores in the US."
+   ],
+   [
+    "10 Dec",
+    "Tesla is expected to open Cybercab rides to the public in Miami."
    ]
   ],
   "items": [
    {
     "tab": "ai",
-    "group": "Research",
+    "group": "Models",
+    "launch": true,
     "level": "high",
     "conf": "confirmed",
-    "update": true,
-    "thread": "ai-crypto-rumours",
-    "new": "Anthropic released the four papers behind the rumours, and the Cryptography Incident Review Group published its first assessment. Both say encryption in use today is not at risk.",
+    "thread": "amazon-ergo",
     "topics": [
-     "Anthropic",
-     "Cryptography",
-     "Claude"
+     "Amazon",
+     "Open-weight models",
+     "AI coding"
     ],
-    "t": "Anthropic publishes AI-found lattice encryption results, with no threat to today's systems",
-    "s": "Anthropic released four papers on lattice-based encryption, found with unreleased Claude models. The main result attacks the maths behind two new US standards only at key sizes far larger than any in use. Outside experts agree there is no practical threat.",
-    "b": "Anthropic has published four theoretical papers on lattice-based encryption, ending more than a week of rumours about an AI advance against the maths meant to protect data from future quantum computers. The results were found with unreleased Claude models. The main paper, 283 pages long, describes a quantum algorithm that in theory solves the problems behind two new US standards, ML-KEM and ML-DSA, faster than known methods once keys become very large.\n\nAnthropic says the work has no practical effect on security today. Keys used in practice are far smaller, and at those sizes the new method is much slower than existing attacks. Efforts to turn it into a practical attack failed. The company still counts ML-KEM and ML-DSA among the strongest public-key methods available, but says the results lower its long-term confidence in \"structured\" lattices. The other three papers raise its confidence in \"unstructured\" lattices.\n\nAnthropic shared drafts with outside cryptographers on 16 November and also with the US government. The Cryptography Incident Review Group said on 30 November that the attack falls far short of threatening the NIST standards. The proofs have been released in Lean, a program that checks maths line by line, so others can test them.",
-    "why": "Governments have chosen lattice-based encryption to protect data against future quantum computers, so even a distant weakness in its maths matters. It is also one of the clearest cases so far of an AI model producing research-level results in a field where mistakes have security consequences.",
+    "t": "Amazon releases Ergo, the strongest US open-weights AI model",
+    "s": "Amazon released Ergo, a 1.1-trillion-parameter model for coding and AI agents that anyone can download and modify. Independent tests put it seven points ahead of any other US open model.",
+    "b": "Amazon has released Ergo, an open-weights AI model built for software engineering and AI agents. It is now the strongest freely downloadable model from a US company. Until now, the best open models have mostly come from Chinese labs. Companies can download Ergo from Hugging Face, change it and build it into their own products, or rent it through Amazon Bedrock for $1 per million input tokens and $3 per million output tokens.\n\nErgo has 1.1 trillion parameters but uses only 55 billion of them for each token it produces, which makes it cheaper to run. It can take in about 1 million tokens at once. Amazon says Ergo ranks first among US open models on all seven coding tests it reports, including 74.2% on DeepSWE. Among all open models, it leads on four of the seven. China's Kimi K3.1 Pro scores higher on DeepSWE.\n\nArtificial Analysis gives Ergo 38 on its Intelligence Index, level with OpenAI's GPT-6.1 Terra at medium settings, though Ergo uses far more tokens to get there. The licence is free for most uses. Companies that sell AI models as a service and earn more than $20 million a year need a separate deal with Amazon.",
+    "why": "A strong US open model gives companies that cannot use Chinese models a near-frontier coding model they can run on their own servers. It also raises the bar for what other US companies release openly.",
+    "mk": "Ergo makes Amazon Bedrock more attractive against rival clouds and puts price pressure on paid coding models.",
     "term": [
-     "Post-quantum cryptography",
-     "Encryption designed to stay secure even against future quantum computers, often built on hard maths problems involving lattices."
+     "Open-weights model",
+     "An AI model whose trained settings are published, so anyone can download, run and change it."
     ],
-    "detail": "<h4>First, the background</h4><p>Encryption keeps messages, payments and logins private. It relies on maths problems that are believed to be very hard to solve. Quantum computers, if they become large enough, could break most encryption in use today. So the US standards body NIST chose new methods, including ML-KEM and ML-DSA, that are built on lattice problems thought to resist quantum attacks.</p><h4>What actually changed</h4><p>Anthropic published four papers found with help from unreleased Claude models. One describes a quantum method that solves the lattice problems behind ML-KEM and ML-DSA faster than before, but only when keys are far larger than anyone uses. The other three strengthen the case for a related family of lattices.</p><h4>How it works</h4><p>Think of a lattice as a vast grid of points in hundreds of dimensions. The hard problem is finding a point close to a given spot. \"Structured\" lattices add a repeating pattern to make keys smaller and faster. The new method uses that pattern, and its speed-up only shows when the grid becomes enormous. It is like a shortcut through a city that saves time only if the city is the size of a continent.</p><h4>Why people care</h4><p>Rumours had suggested AI had broken the encryption meant for the quantum age. The published work shows a real but distant weakness, not a break.</p><h4>What happens next</h4><p>Cryptographers will check the proofs, which are written in Lean so a computer can verify every step. Standards bodies are likely to watch for follow-up work on structured lattices.</p><h4>Words to know</h4><ul><li><b>ML-KEM:</b> a NIST standard for agreeing on secret keys that is meant to resist quantum computers.</li><li><b>Structured lattice:</b> a lattice with a repeating pattern that makes keys smaller and faster to use.</li><li><b>Lean:</b> a computer program that checks mathematical proofs step by step.</li></ul>",
+    "detail": "<h4>First, the background</h4><p>For the past two years, the best AI models that anyone can download have mostly come from Chinese labs such as DeepSeek, Alibaba's Qwen team and Moonshot, the maker of Kimi. US companies such as OpenAI, Anthropic and Google kept their strongest models closed. That left US firms that avoid Chinese software with weaker free options.</p><h4>What actually changed</h4><p>Amazon released Ergo with its full weights on Hugging Face. On independent tests, it is clearly ahead of every other US open model, and close to some paid models on coding work.</p><h4>How it works</h4><p>Ergo is a <b>mixture of experts</b> model. Instead of using its whole network for every word, it sends each piece of text to a small group of specialist parts. It is like a large hospital where each patient sees only the two or three doctors they need, not all of the staff. That is why a 1.1-trillion-parameter model only uses 55 billion parameters at a time and can run fast and cheaply.</p><h4>Why people care</h4><p>Open models let companies keep their data on their own servers, fine-tune the model for their own work and avoid paying per use. Ergo is built for coding agents, which are among the most valuable uses of AI today. The main drawback is that it uses many tokens to reach its answers, which adds cost.</p><h4>What happens next</h4><p>Developers will test Ergo on real projects over the coming weeks. Other US cloud companies may face pressure to release strong open models of their own.</p><h4>Words to know</h4><ul><li><b>Mixture of experts:</b> a model design that uses only part of its network for each piece of text, saving computing power.</li><li><b>Token:</b> a small chunk of text, about three-quarters of a word, that AI models read and write.</li></ul>",
     "src": [
      [
-      "@AnthropicAI (post)",
-      "https://x.com/AnthropicAI/status/2127538548119339339"
+      "@JeffBezos (post)",
+      "https://x.com/JeffBezos/status/2127828099622695164"
      ],
      [
-      "CIRG (statement)",
-      "https://cirg.org/statements/1/"
-     ],
-     [
-      "Anthropic (Lean proofs)",
-      "https://github.com/anthropics/formal-math/tree/main/lattices"
-     ],
-     [
-      "@AndrewCurran_ (post)",
-      "https://x.com/AndrewCurran_/status/2127539979958337738"
-     ],
-     [
-      "@business (post)",
-      "https://x.com/business/status/2127557074909360340"
-     ],
-     [
-      "Cyber Kendra (article)",
-      "https://www.cyberkendra.com/2026/12/anthropic-lattice-papers-quantum-attack-ml-kem.html"
-     ]
-    ]
-   },
-   {
-    "tab": "ai",
-    "group": "Industry & policy",
-    "level": "high",
-    "conf": "confirmed",
-    "thread": "amodei-pace-frontier",
-    "topics": [
-     "Anthropic",
-     "AI safety",
-     "AI regulation"
-    ],
-    "t": "Amodei delays Anthropic's next model and proposes five rules for AI laws",
-    "s": "Dario Amodei set out five principles for AI legislation, including a speed limit on AI improving itself. Anthropic has pushed back pretraining of its next model by at least six weeks and moved more staff to safety work.",
-    "b": "Anthropic chief executive Dario Amodei has published the second part of his essay \"We Must Pace the Frontier\", setting out five principles for AI legislation. They are required risk assessments; testing and auditing, with power to block releases and even internal training; independent evaluators placed inside AI companies with employee-level access; a speed limit on recursive self-improvement, with a proposed waiting period of 60 to 90 days; and capability thresholds that set the pace of frontier development.\n\nAmodei also listed steps Anthropic has taken on its own. The company has delayed pretraining of its next model by at least six weeks, from November to January, to improve its security and alignment. It has paused general release of some frontier models until its misuse filters improve. More than 100 additional technical staff are moving to safety work, and a new frontier model must now wait 14 days before it can be used for capabilities research.\n\nSome critics on X said the steps slow public releases rather than progress itself. The essay appeared on the same day as similar calls from OpenAI and UK Prime Minister Andy Burnham.",
-    "why": "The head of a leading AI lab is asking for binding limits on the whole industry, his own company included, and has delayed a model to back the request. If lawmakers adopt the ideas, tests and waiting periods rather than competition could set the pace of frontier AI.",
-    "term": [
-     "Recursive self-improvement",
-     "When AI systems are used to build better AI systems, which then build better ones again, with less and less human input."
-    ],
-    "detail": "<h4>First, the background</h4><p>In an earlier essay, Dario Amodei argued that AI is improving faster than the methods for keeping it safe. This second part turns that argument into concrete proposals for governments and describes what Anthropic is doing in the meantime.</p><h4>What actually changed</h4><p>Amodei proposed five principles for AI laws and said Anthropic delayed training its next large model from November to January. The company also slowed some releases and moved more staff to safety.</p><h4>How it works</h4><p>The proposals work like safety rules for new medicines. Companies would have to assess risks, let outside testers examine their models, and accept that a regulator could stop a release. The most unusual idea is a \"speed limit\": a waiting period of 60 to 90 days between steps when AI is helping to build the next AI, so humans can check each step before the next one starts.</p><h4>Why people care</h4><p>Many researchers worry about a point where AI speeds up AI research so much that people lose track of what is being built. A forced pause between steps is meant to keep humans in the loop.</p><h4>What happens next</h4><p>The ideas need lawmakers to act. Critics say voluntary delays mainly slow what the public sees, so attention will turn to whether other labs or governments adopt similar rules.</p><h4>Words to know</h4><ul><li><b>Pretraining:</b> the first, most expensive stage of building an AI model, when it learns from huge amounts of text and data.</li><li><b>Alignment:</b> work to make AI systems pursue the goals their makers and users intend.</li></ul>",
-    "src": [
-     [
-      "@DarioAmodei (post)",
-      "https://x.com/DarioAmodei/status/2127395811915145423"
-     ],
-     [
-      "Dario Amodei (essay)",
-      "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
-     ],
-     [
-      "The Decoder (article)",
-      "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/"
-     ]
-    ]
-   },
-   {
-    "tab": "ai",
-    "group": "Industry & policy",
-    "level": "high",
-    "conf": "confirmed",
-    "thread": "openai-superintelligence-limits",
-    "topics": [
-     "OpenAI",
-     "AI safety",
-     "Superintelligence"
-    ],
-    "t": "OpenAI calls for limits on how much smarter than people AI gets",
-    "s": "Sam Altman and Greg Brockman propose limits on how capable AI may become compared with people, raised only as safeguards are proven. OpenAI says it would rather never build superintelligence than lose human control.",
-    "b": "OpenAI has called for limits on how intelligent AI is allowed to become compared with people. In a post signed by Sam Altman, Greg Brockman and the company, OpenAI says the limits can rise over time as confidence in safety, security and alignment methods grows. \"We would rather never build superintelligence than build it in a way that surrenders humanity's control over its own future,\" the post says.\n\nThe proposal has two parts. Society would set limits on how capable AI becomes relative to people, and crossing each capability threshold would require safeguards that have been shown to work. OpenAI suggests the first threshold should depend on whether people can monitor what AI systems are reasoning about. It does not say where that first limit should sit.\n\nAltman wrote that this is \"not a natural position for me to be excited about, but I am\", adding that he loves technology but loves people more. Many replies on X asked whether the limits would bind AI labs and governments as well as the public.",
-    "why": "The two best-known US AI labs called for limits on frontier AI on the same day. The proposal still leaves open who would set the limits and how they would be checked.",
-    "term": [
-     "Monitorability",
-     "How easily people can watch and understand what an AI system is reasoning about and doing."
-    ],
-    "detail": "<h4>First, the background</h4><p>Superintelligence means AI that is far smarter than people at almost everything. OpenAI has said for years that it aims to build it. Until now it has talked mostly about making such systems safe, not about capping how smart they become.</p><h4>What actually changed</h4><p>OpenAI now says there should be a ceiling on how far AI can outpace people. The ceiling would rise step by step, but only after safeguards are shown to work at each level.</p><h4>How it works</h4><p>Think of a learner driver who gets more freedom only after passing each test. AI would be allowed to become more capable only after its makers show they can still watch and control it. The first test, OpenAI suggests, is whether people can follow the AI's reasoning. The post also proposes a common way to measure how capable a model is, so different labs can be compared.</p><h4>Why people care</h4><p>If AI becomes much smarter than the people overseeing it, they may not be able to tell when it goes wrong. OpenAI is arguing that capability should never run far ahead of oversight.</p><h4>What happens next</h4><p>The post is a high-level idea. Altman says the details will matter a lot. Questions remain about who would enforce limits, how they would be measured, and whether rivals and other countries would agree.</p><h4>Words to know</h4><ul><li><b>Superintelligence:</b> AI that is far more capable than people across almost all tasks.</li><li><b>Capability threshold:</b> a set level of AI ability that triggers extra safety checks before going further.</li></ul>",
-    "src": [
-     [
-      "@sama (post)",
-      "https://x.com/sama/status/2127475421830852976"
-     ],
-     [
-      "OpenAI (blog)",
-      "https://openai.com/index/people-must-remain-in-control-of-the-future/"
-     ],
-     [
-      "The Next Web (article)",
-      "https://thenextweb.com/news/openai-superintelligence-limits-human-control-altman-brockman"
-     ]
-    ]
-   },
-   {
-    "tab": "ai",
-    "group": "Industry & policy",
-    "level": "med",
-    "conf": "confirmed",
-    "thread": "uk-ai-control",
-    "topics": [
-     "UK",
-     "AI regulation",
-     "AI safety"
-    ],
-    "t": "UK Prime Minister Burnham says humans must stay in control of AI",
-    "s": "Andy Burnham warned AI may be nearing a point where it improves itself with little human direction. Britain will use its G20 presidency to seek a 'Manchester Compact' on AI safety, and Burnham will chair a new AI Cabinet committee.",
-    "b": "UK Prime Minister Andy Burnham said the world may be nearing a \"tipping point\" where powerful AI systems can improve themselves with little or no human direction. He called that a line technology must not cross unchecked. He set out four guardrails: people able to spot when AI goes wrong and step in, developers open about the risks they see, independent experts able to test the most powerful models, and dangerous capabilities kept away from bad actors.\n\nBritain takes on the G20 presidency next year and will put AI at the top of the agenda, aiming for a \"Manchester Compact\" on AI safety. The UK AI Security Institute will publish proposals for international standards before the G20 meeting in Miami. Burnham will chair a new Cabinet committee on AI.\n\nBurnham said a recent attack on the Department for Work and Pensions was carried out with the help of AI tools. He has spoken with Dario Amodei and Demis Hassabis and plans to speak with Sam Altman.",
-    "why": "The leader of next year's G20 host is pushing for international limits on self-improving AI, on the same day two leading labs asked for similar rules. That makes coordinated rules among the largest economies more likely to be discussed.",
-    "term": [
-     "AI Security Institute",
-     "The UK government body that tests advanced AI models for dangerous capabilities."
-    ],
-    "detail": "<h4>First, the background</h4><p>Governments have discussed AI safety at several international summits, but agreements so far have been mostly voluntary. The UK set up an AI Security Institute to test advanced models before and after release.</p><h4>What actually changed</h4><p>Burnham made human control of AI a stated national priority. He named four guardrails, created a Cabinet committee he will lead, and said the UK will use its G20 year to seek an international agreement.</p><h4>How it works</h4><p>The G20 is a forum of the world's largest economies. The country holding the presidency sets the agenda for the year. The UK plans to bring draft standards from its AI Security Institute to the G20 meeting in Miami and to build towards a signed \"Manchester Compact\". It works like a building code agreed between countries, so that the most powerful AI systems face similar checks wherever they are made.</p><h4>Why people care</h4><p>AI companies operate across borders. Rules in one country can be avoided by working elsewhere, so many experts argue only shared rules can work.</p><h4>What happens next</h4><p>The AI Security Institute will publish its proposals for discussion. Burnham plans to speak with OpenAI's Sam Altman, and other G20 governments will have to decide whether to back the compact.</p><h4>Words to know</h4><ul><li><b>G20:</b> a group of 19 countries plus the EU and African Union that together make up most of the world economy.</li><li><b>Guardrails:</b> rules or limits meant to keep a technology from causing harm.</li></ul>",
-    "src": [
-     [
-      "@andyburnham (post)",
-      "https://x.com/andyburnham/status/2127495269231247585"
-     ],
-     [
-      "GOV.UK (announcement)",
-      "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai"
-     ],
-     [
-      "OPB / AP (article)",
-      "https://www.opb.org/article/2026/11/30/uk-s-burnham-warns-the-world-is-at-an-ai-tipping-point-and-the-technology-needs-guardrails/"
+      "@ArtificialAnlys (post)",
+      "https://x.com/ArtificialAnlys/status/2127880592868229498"
      ],
      [
       "@kimmonismus (post)",
-      "https://x.com/kimmonismus/status/2127513786957648349"
+      "https://x.com/kimmonismus/status/2127830217989197963"
+     ],
+     [
+      "@AndrewYNg (post)",
+      "https://x.com/AndrewYNg/status/2127895067151225017"
+     ],
+     [
+      "AWS (Ergo page)",
+      "https://aws.amazon.com/products/ergo/"
+     ],
+     [
+      "AWS (Bedrock model card)",
+      "https://docs.aws.amazon.com/bedrock/latest/userguide/model-card-amazon-ergo-1-0.html"
+     ],
+     [
+      "Decrypt (article)",
+      "https://decrypt.co/384382/amazon-unveils-ergo-massive-open-ai-model-agentic-coding"
      ]
     ]
    },
    {
     "tab": "ai",
-    "group": "Tools & agents",
+    "group": "Research",
     "launch": true,
-    "level": "med",
+    "level": "high",
     "conf": "confirmed",
-    "thread": "grok-build",
+    "thread": "cellgemma",
     "topics": [
-     "SpaceX",
-     "Grok",
-     "Cursor",
-     "AI coding"
+     "Google",
+     "Biology",
+     "Drug discovery",
+     "Open-weight models"
     ],
-    "t": "SpaceX renames Cursor as Grok Build and releases a rewritten app",
-    "s": "Cursor, the AI coding app SpaceX bought for an implied $60 billion, is now Grok Build. The company says the rebuilt desktop app is three to ten times faster, and a new terminal app runs Cursor's agent system.",
-    "b": "Cursor, the AI coding app SpaceX bought in August at an implied value of $60 billion, is now called Grok Build. The company says the desktop app was rewritten from scratch and is three to ten times faster while using less memory. The Cursor logo stays.\n\nThe desktop app is now Grok Build Desktop. A new terminal app, the Grok Build TUI, runs Cursor's agent system and works with AI models from other companies. The code editor, cloud agents and third-party models work as before, though use of other companies' models is billed separately. From 7 December, @Cursor mentions in Slack, GitHub, Linear and Jira become @Build.\n\nSome developers questioned the change. Peter Steinberger, who leads the OpenClaw agent project, said the Grok brand suggests a low-guardrail consumer product rather than a serious business tool.",
-    "why": "Cursor is one of the most widely used AI coding tools, and the rename ties it fully to Elon Musk's Grok brand. Business customers' reaction will show whether SpaceX can compete with OpenAI and Anthropic for developers.",
+    "t": "Google DeepMind releases CellGemma to predict how cells react to medicines",
+    "s": "Google DeepMind released CellGemma, a free model that predicts how human cells respond to drugs and gene edits. In early lab tests, it helped find drugs that let an immune therapy attack resistant tumour cells.",
+    "b": "Google DeepMind has released CellGemma, an open AI model that predicts how human cells will react to medicines. It lets scientists test thousands of possible treatments on a computer before running experiments in the lab. The model is free under the Apache 2.0 licence and is available on Hugging Face, Google Colab and Google AI Studio. It is small enough to run on a single workstation graphics card.\n\nCellGemma is built on Google's Gemma 4 model and was trained on more than 564 million cell states. It predicts how the activity of a cell's genes changes after a drug, an immune signal, a CRISPR gene edit or a clinical treatment. DeepMind says it was the only model in its study to beat a simple average across all 32 tests.\n\nIn an early lab test with thyroid cancer cells, the model picked out several drugs that made resistant tumour cells open to attack by CAR-T cells, an immune therapy that had failed against them before. Demis Hassabis said the model is 'already accelerating cancer therapy research.' The result comes from DeepMind's own preprint and was done in cell lines, not patients. DeepMind is inviting research teams to work with it on further studies.",
+    "why": "Testing drugs on cells in the lab is slow and costly. A free model that narrows the list first could make early drug discovery faster and cheaper for any lab, not only large companies.",
     "term": [
-     "TUI",
-     "A text user interface: an app that runs inside a terminal window using text instead of buttons and windows."
+     "Virtual screen",
+     "Using a computer model to test many possible drugs at once, so only the most promising go on to lab experiments."
     ],
-    "detail": "<h4>First, the background</h4><p>Cursor became popular as a code editor with AI built in, able to write and change code across a whole project. SpaceX, which now also runs Elon Musk's AI business, bought it in August. Grok is the name of Musk's AI models and chatbot.</p><h4>What actually changed</h4><p>Cursor now carries the Grok Build name. The desktop app was rebuilt, and the company says it is three to ten times faster. A new terminal version was added for developers who work from the command line.</p><h4>How it works</h4><p>An AI coding tool has two parts: the AI model that writes code and the \"harness\" that lets the model read files, run commands and check its work. Grok Build keeps Cursor's harness and lets users pick Grok or models from other companies, much as a music app can play songs from many labels.</p><h4>Why people care</h4><p>Developers choose tools by speed, reliability and trust. A faster app is welcome, but some worry the Grok brand, known for loose content rules, will put off companies.</p><h4>What happens next</h4><p>On 7 December, @Cursor mentions in work apps switch to @Build. The company says updates will continue at the same pace. It has not said whether the old handle will keep working.</p><h4>Words to know</h4><ul><li><b>Agent harness:</b> the software that lets an AI model use tools, such as reading files and running code, to finish a task.</li><li><b>Third-party model:</b> an AI model made by a different company from the one running the app.</li></ul>",
+    "detail": "<h4>First, the background</h4><p>Every cell in the body contains the same genes, but each cell switches different genes on and off. When a drug enters a cell, it changes which genes are active. Measuring those changes in the lab for thousands of drugs takes months and a lot of money.</p><h4>What actually changed</h4><p>Google DeepMind released a model that predicts those changes on a computer. It is open, so any lab can download and use it, and it runs on one ordinary research computer.</p><h4>How it works</h4><p>CellGemma learned from more than 564 million records of cells and how their genes behaved. Given a cell type and a treatment, it predicts the new pattern of gene activity. It works like a weather forecast for a cell: it cannot replace the real experiment, but it tells scientists which days are worth planning around. DeepMind used it to run over a million virtual experiments, including a screen of about 15,000 drugs.</p><h4>Why people care</h4><p>CAR-T therapy trains a patient's immune cells to hunt cancer, but it fails when tumour cells hide the marker the immune cells look for. CellGemma suggested drugs that bring that marker back. In lab dishes, treated cancer cells were then cleared by CAR-T cells. This is a promising lead, not a treatment.</p><h4>What happens next</h4><p>The results still need checking by other scientists and testing in animals and, later, people. DeepMind is choosing research partners to extend the work.</p><h4>Words to know</h4><ul><li><b>CAR-T therapy:</b> a cancer treatment that re-engineers a patient's own immune cells to find and kill tumour cells.</li><li><b>Preprint:</b> a scientific paper shared publicly before it has been reviewed by other experts.</li></ul>",
     "src": [
      [
-      "@build (post)",
-      "https://x.com/build/status/2127470300136964424"
+      "@GoogleDeepMind (post)",
+      "https://x.com/GoogleDeepMind/status/2127810443485851867"
      ],
      [
-      "@SpaceXSI (post)",
-      "https://x.com/SpaceXSI/status/2127548009206669335"
+      "@demishassabis (post)",
+      "https://x.com/demishassabis/status/2127850794989109276"
      ],
      [
-      "9to5Mac (article)",
-      "https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/"
+      "@sundarpichai (post)",
+      "https://x.com/sundarpichai/status/2127810568619012413"
      ],
      [
-      "i10x (article)",
-      "https://i10x.ai/news/cursor-is-now-grok-build-what-changes-for-teams-december-7"
+      "Let's Data Science (article)",
+      "https://letsdatascience.com/news/google-deepmind-releases-open-cellgemma-model-to-predict-cel-f0827672"
      ],
      [
-      "@steipete (post)",
-      "https://x.com/steipete/status/2127518604203864384"
+      "Venture Atlas (article)",
+      "https://www.ventureatlas.org/news/2026-12-01-deepmind-cellgemma"
      ]
     ]
    },
@@ -237,187 +136,232 @@
     "launch": true,
     "level": "med",
     "conf": "confirmed",
-    "thread": "mistral-clipstral",
+    "thread": "gpt-6-2-cyber",
     "topics": [
-     "Mistral",
-     "Open-weight models",
-     "Search"
+     "OpenAI",
+     "Amazon",
+     "Cybersecurity"
     ],
-    "t": "Mistral releases Clipstral, an open model for searching images and video",
-    "s": "Mistral's free Multimodal Embed, nicknamed Clipstral, puts images, video and text in many languages into one shared space. A typed phrase can find a matching photo or moment in a video, on a single chip.",
-    "b": "Mistral AI has released Mistral Multimodal Embed, nicknamed Clipstral, a free open-weight model that places images, videos and text in many languages into one shared space. Items with the same meaning sit close together, so a typed phrase can find a matching photo or a two-second moment in a video. Searching, sorting and removing duplicates become simple lookups.\n\nThe model has 1.24 billion parameters and runs on a single Nvidia H100 or H200 chip, on a company's own servers or private cloud. Mistral says it beats every open-weight model of up to 4 billion parameters at image and video search. It scores 80.2% on Mistral's image tests, against 77.5% for a 2-billion-parameter model from Alibaba's Qwen family. The results are Mistral's own and have not been independently tested. The weights are released under the Apache 2.0 licence, which allows commercial use.",
-    "why": "Searching large photo and video archives is a common business need. A small, free model that runs on one chip makes this cheaper to build without sending data to outside services.",
+    "t": "OpenAI launches GPT-6.2 Cyber and expands its AWS partnership",
+    "s": "OpenAI announced GPT-6.2 Cyber, a model for security work, with early access through its API, Codex and Amazon Bedrock. It will also fund up to $25 million in AWS credits for security teams in essential services.",
+    "b": "OpenAI has announced GPT-6.2 Cyber, a new model for cybersecurity work that it says has 'unprecedented' security abilities and uses fewer tokens than before. Eligible customers will get early access through the OpenAI API, Codex and Amazon Bedrock. No test results, prices or start date for early access have been published.\n\nThe launch is part of a wider deal with Amazon Web Services, announced at AWS's re:Invent conference in Las Vegas. OpenAI will fund up to $25 million in AWS credits, at $50,000 per selected customer, for security work in seven essential-services sectors, including healthcare, finance, energy and water. The credits expire on 31 March 2027. Engineers from OpenAI and AWS will also work directly inside customers' AWS accounts. OpenAI President Greg Brockman said OpenAI models have grown faster on Bedrock than those of any other provider in under six months.",
+    "why": "Hospitals, power companies and water utilities are frequent targets for hackers and often lack security staff. Giving them advanced AI security tools, and money to use them, could change how fast they find and fix weak points.",
+    "mk": "The deal deepens OpenAI's ties with Amazon, a major Anthropic backer, and widens OpenAI's reach beyond Microsoft's cloud.",
     "term": [
-     "Embedding model",
-     "An AI model that turns text, images or video into lists of numbers so that similar meanings end up close together and can be searched."
+     "Red teaming",
+     "Testing your own systems by attacking them the way a real hacker would, to find weak points first."
     ],
-    "detail": "<h4>First, the background</h4><p>Most search works on words. Finding a picture or a moment in a video usually depends on someone having typed a description. Embedding models change that by turning any kind of content into numbers that capture its meaning.</p><h4>What actually changed</h4><p>Mistral released a small open model that handles images, video and text in many languages together. The company says it is the best open model of its size at finding images and video from a text description.</p><h4>How it works</h4><p>Imagine a huge map where every photo, video clip and sentence gets a pin. Clipstral places pins so that things with the same meaning land near each other: a photo of a dropped parcel sits next to the words \"a dropped package\". Search then means finding the nearest pins. Mistral's example is a robot that repeats a task 100 times; typing \"a dropped package\" points to the two seconds where one run failed.</p><h4>Why people care</h4><p>Companies hold vast media libraries. A model that runs on one chip, on their own servers, lets them search those libraries without sending data elsewhere.</p><h4>What happens next</h4><p>Developers can download the weights from Hugging Face. Independent tests will show whether the benchmark lead holds on real collections.</p><h4>Words to know</h4><ul><li><b>Open-weight model:</b> an AI model whose trained settings are published so anyone can download and run it.</li><li><b>Parameters:</b> the internal numbers a model learns during training; more usually means a larger, more capable model.</li></ul>",
+    "detail": "<h4>First, the background</h4><p>AI models have become good at finding security flaws in software. OpenAI already offers cyber models to approved organisations through programmes it calls Daybreak Red, for testing attacks, and Daybreak Blue, for defence. Amazon's Bedrock service already carries several OpenAI models.</p><h4>What actually changed</h4><p>OpenAI announced a newer cyber model, GPT-6.2 Cyber, and a funding scheme to help essential services use it on AWS. Selected organisations must first join a workshop with AWS and OpenAI security experts.</p><h4>How it works</h4><p>Security teams point the model at their own systems and code. It looks for weak spots and suggests fixes, much as a hired 'friendly burglar' tries every door and window of a house and then reports which locks to change. Because the same skills could help attackers, access is limited to vetted customers.</p><h4>Why people care</h4><p>A hack on a hospital or water plant can harm the public, not just a company. Many of these organisations cannot afford large security teams, so credits and hands-on help lower the barrier to using AI defences.</p><h4>What happens next</h4><p>OpenAI has not said when early access begins or shared test results for the new model. The credits run until the end of March 2027.</p><h4>Words to know</h4><ul><li><b>Essential services:</b> sectors society depends on daily, such as health, energy, water, food and communications.</li></ul>",
     "src": [
      [
-      "@MistralAI (post)",
-      "https://x.com/MistralAI/status/2127405079850271079"
+      "@OpenAI (post)",
+      "https://x.com/OpenAI/status/2127922309256388620"
      ],
      [
-      "Mistral AI (announcement)",
-      "https://mistral.ai/news/mistral-multimodal-embed/"
-     ]
-    ]
-   },
-   {
-    "tab": "ai",
-    "group": "Research",
-    "level": "low",
-    "conf": "confirmed",
-    "update": true,
-    "thread": "axiom-erh",
-    "new": "Axiom followed its Riemann hypothesis result with a Lean-checked proof of the Ramanujan–Petersson conjecture.",
-    "topics": [
-     "Axiom",
-     "Mathematics",
-     "Lean"
-    ],
-    "t": "Axiom releases a machine-checked proof of the Ramanujan–Petersson conjecture",
-    "s": "A day after its Riemann hypothesis result, Axiom published a Lean-checked proof of the Ramanujan–Petersson conjecture, a 1916 prediction first proved by Pierre Deligne in the 1970s.",
-    "b": "A day after its Riemann hypothesis result, Axiom published a proof of the Ramanujan–Petersson conjecture checked line by line in Lean, covering a broad class of modular forms. Srinivasa Ramanujan predicted the result in 1916, and Pierre Deligne proved it in the 1970s. Axiom calls its proof a new route, while the project's own notes describe it as a formalisation of Deligne's theorem.",
-    "why": "Turning landmark proofs into computer-checked form removes doubt about hidden errors, and AI is making such work far faster.",
-    "term": [
-     "Formalisation",
-     "Rewriting a mathematical proof in a language a computer can check, so every step is verified."
-    ],
-    "src": [
-     [
-      "@axiommathai (post)",
-      "https://x.com/axiommathai/status/2127432477455364502"
+      "@gdb (post)",
+      "https://x.com/gdb/status/2127922680372633952"
      ],
      [
-      "AxiomMath (GitHub repo)",
-      "https://github.com/AxiomMath/RamanujanPetersson"
+      "AlphaSignal (article)",
+      "https://alphasignal.ai/news/openai-brings-gpt-6-2-cyber-to-aws-with-25m-in-security-credits"
+     ],
+     [
+      "Sulat (article)",
+      "https://news.sulat.com/2026/12/02/openai-aws-cyber-partnership/"
      ]
     ]
    },
    {
     "tab": "ai",
     "group": "Industry & policy",
-    "level": "low",
+    "level": "med",
     "conf": "reported",
-    "update": true,
-    "thread": "openai-apple-suit",
-    "new": "Apple's latest court filing raises the number of trade secrets it says were taken to at least 481.",
+    "thread": "claude-on-premises",
     "topics": [
-     "Apple",
-     "OpenAI",
-     "Lawsuits"
+     "Anthropic",
+     "Claude",
+     "Amazon"
     ],
-    "t": "Apple says OpenAI took at least 481 trade secrets in hiring raid",
-    "s": "Apple told a court it has found at least 481 trade secrets it says were taken when OpenAI hired its staff, and called the figure the tip of the iceberg.",
-    "b": "Apple told a court it has identified at least 481 trade secrets it says were taken when OpenAI hired away its staff, a figure it called \"the tip of the iceberg\". OpenAI has countersued, calling Apple's case a trap.",
-    "why": "The fight between two of the biggest names in consumer AI could limit how freely AI companies hire from rivals.",
+    "t": "AWS will run Anthropic's Claude inside customers' own data centers",
+    "s": "Amazon Web Services will install and run Claude on hardware inside companies' own buildings. The offer targets banks, hospitals and government agencies that cannot send sensitive data to the public cloud.",
+    "b": "Amazon Web Services will let large organisations run Anthropic's Claude models inside their own data centers instead of the public cloud. It is the first time Anthropic has allowed its closed models to run on a customer's premises. The service is aimed at banks, hospital networks, government agencies and defence contractors that must keep sensitive data in their own buildings.\n\nAWS will deliver, install and operate the hardware, using its own Trainium chips or Nvidia graphics processors. Customers supply the space and power. AWS says its security system keeps each customer's prompts, answers and files out of reach of both Amazon and Anthropic. No start date, prices or Claude model versions have been announced. Lucas Beyer, an AI researcher, asked how safety monitoring would work if neither company can see how the model is used.",
+    "why": "Many organisations with the most sensitive data have been unable to use leading AI models because of data rules. Running a frontier model on-site opens that market to Anthropic and Amazon.",
+    "term": [
+     "On-premises",
+     "Software or hardware that runs in a customer's own building rather than in a cloud provider's data center."
+    ],
+    "detail": "<h4>First, the background</h4><p>Most people use models like Claude over the internet. Their questions travel to a cloud data center run by Amazon, Google or Microsoft. Many banks, hospitals and government bodies are not allowed to send certain data outside their own walls, so they have been shut out of the best closed models.</p><h4>What actually changed</h4><p>AWS will now place the computers that run Claude inside a customer's own building. It builds on AWS 'AI Factories', a service launched in late 2025 that puts AWS-run AI hardware on customer sites.</p><h4>How it works</h4><p>AWS brings in and manages the servers, chips, networking and storage. The customer provides a room, power and cooling. The model itself stays closed: the customer uses Claude but cannot see or copy its inner workings. It is like a bank letting a trusted company install and service a vault inside the bank's building, while only the bank holds the key to what goes inside.</p><h4>Why people care</h4><p>This could bring advanced AI into some of the largest and most regulated parts of the economy. It also raises a new question: AI companies usually watch for misuse of their models, which is harder when they cannot see the traffic.</p><h4>What happens next</h4><p>AWS has not said when the service starts, what it costs or which Claude models are included.</p><h4>Words to know</h4><ul><li><b>Closed model:</b> an AI model whose inner settings are kept private by its maker, so users can only access it as a service.</li></ul>",
     "src": [
      [
-      "@business (post)",
-      "https://x.com/business/status/2127552035377582284"
+      "@wallstengine (post)",
+      "https://x.com/wallstengine/status/2127773256380039445"
      ],
      [
-      "@FirstSquawk (post)",
-      "https://x.com/FirstSquawk/status/2127553162513174642"
+      "@giffmana (post)",
+      "https://x.com/giffmana/status/2127853844084167014"
      ],
      [
-      "GuruFocus (article)",
-      "https://www.gurufocus.com/news/9231099/apple-aapl-alleges-481-trade-secrets-stolen-in-openai-lawsuit"
+      "N Globe (article)",
+      "https://nglobenews.com/en/article/us-aws-anthropic-claude-on-premises-ai-factories-2026-12-01"
+     ]
+    ]
+   },
+   {
+    "tab": "ai",
+    "group": "Tools & agents",
+    "launch": true,
+    "level": "med",
+    "conf": "confirmed",
+    "thread": "meta-muse-charm",
+    "topics": [
+     "Meta",
+     "AI agents",
+     "Consumer devices"
+    ],
+    "t": "Meta's $299 Muse Charm AI gadget goes on sale in the US",
+    "s": "Meta began selling Muse Charm, a small $299 device for talking to its Muse AI agent without a phone. It can be ordered through the Muse app now and reaches Meta's stores as early as Thursday.",
+    "b": "Meta has started selling Muse Charm, a $299 pocket-sized device for its Muse AI agent. The stopwatch-sized gadget can be carried or worn and lets people use the agent without taking out a phone. Mark Zuckerberg said on Tuesday that it was available to order. People can buy it through the Muse app, including by asking Muse to order one, and it should reach Meta's stores as early as Thursday.\n\nThe Muse agent can run research, track prices, manage schedules and take meeting notes in the background. Meta says the Muse assistant has more than 10 million monthly users. Owners can give the device a cartoon-style persona. Meta first showed the device in September.",
+    "why": "Big technology companies are racing to find a device beyond the phone for AI assistants. Muse Charm is one of the first from a major company to go on sale, so its sales will be watched as a test of demand.",
+    "term": [
+     "AI agent",
+     "An AI system that carries out tasks on its own, such as tracking prices or booking meetings, rather than only answering questions."
+    ],
+    "detail": "<h4>First, the background</h4><p>AI assistants have mostly lived inside phone apps and chat windows. Several companies have tried dedicated AI gadgets, with mixed results. Meta's Muse is its personal AI agent, which already works in the background on tasks for users.</p><h4>What actually changed</h4><p>Meta's own Muse device is now on sale in the US for $299, after being shown in September.</p><h4>How it works</h4><p>The Charm is a small, always-ready gateway to the Muse agent. Instead of unlocking a phone and opening an app, the user speaks to or taps the device, and the agent does the work in the cloud. It is a bit like a car key fob: the engine is elsewhere, but the fob is the quickest way to reach it.</p><h4>Why people care</h4><p>If people want to hand everyday chores to AI agents, a simple device could make that more natural than a phone. Meta, OpenAI and others are betting that AI will need new kinds of hardware. Early sales will show whether shoppers agree at this price.</p><h4>What happens next</h4><p>The device reaches Meta's physical stores as early as Thursday. Reviews and early sales figures will be the first sign of how it is received.</p><h4>Words to know</h4><ul><li><b>Persona:</b> a set personality and look given to an AI assistant.</li></ul>",
+    "src": [
+     [
+      "@wallstengine (post)",
+      "https://x.com/wallstengine/status/2127822833401409890"
+     ],
+     [
+      "TechCrunch (article)",
+      "https://techcrunch.com/2026/12/01/metas-muse-charm-is-officially-on-sale/"
      ]
     ]
    },
    {
     "tab": "tech",
-    "group": "Others",
-    "level": "low",
+    "group": "Chips & Compute",
+    "level": "med",
     "conf": "reported",
-    "thread": "golden-dome",
+    "update": true,
+    "thread": "megaspeed-blackwell",
+    "new": "Jensen Huang gave closed-door testimony to two House committees and denied sharing secrets; Representative Gregory Meeks says Huang admitted chips were diverted to China.",
     "topics": [
-     "SpaceX",
-     "Golden Dome",
-     "Defence"
+     "Nvidia",
+     "Jensen Huang",
+     "China",
+     "Export controls"
     ],
-    "t": "SpaceX dropped from Golden Dome missile-shield software work",
-    "s": "SpaceX and two other firms were reportedly removed from the group writing software for Golden Dome's planned armed satellites, after poor results at the first milestone.",
-    "b": "SpaceX, Turion Space and General Dynamics Mission Systems were removed from the group building software for Golden Dome's planned network of armed satellites, reportedly after poor results at the first milestone. SpaceX remains in the hardware work and other Golden Dome programmes.",
-    "why": "Golden Dome is a US missile-defence plan expected to cost about $185 billion, and SpaceX had been seen as a likely central contractor.",
+    "t": "Jensen Huang denies sharing secrets in long closed-door House hearing",
+    "s": "Nvidia chief executive Jensen Huang told House lawmakers he never gave sensitive information to Megaspeed's former head. A senior Democrat says Huang admitted for the first time that Nvidia chips were diverted to China.",
+    "b": "Nvidia chief executive Jensen Huang has told US lawmakers that he never gave sensitive company information to Alice Huang, the former head of chip buyer Megaspeed. US intelligence officials reportedly suspect her of working for China, which Beijing denies. Jensen Huang said he did not believe she was a spy. The closed-door session with the House Foreign Affairs Committee and the House China committee reportedly lasted more than 11 hours.\n\nRepresentative Gregory Meeks, the top Democrat on the Foreign Affairs Committee, said afterwards that Huang admitted for the first time that Nvidia chips had been diverted to China. It is not clear whether those chips came from Nvidia's own sales. Huang's prepared statement said Nvidia had not sold restricted chips to any customer it believed was diverting them. The Commerce and Justice departments are running criminal investigations into the alleged diversion. Huang testifies in public before the Senate Banking Committee on Thursday.",
+    "why": "Nvidia makes most of the chips used for advanced AI. Evidence that its chips reached China despite US rules could lead to tighter export controls and new limits on its sales abroad.",
+    "term": [
+     "Chip diversion",
+     "When chips sold to an approved buyer are passed on to a banned destination."
+    ],
+    "detail": "<h4>First, the background</h4><p>The US bans sales of Nvidia's most advanced AI chips to China. Last month, a rack of banned Nvidia Blackwell chips was reportedly found at a Shanghai site linked to Megaspeed, a company formerly led by Alice Huang. Nvidia's board briefly removed Jensen Huang as chief executive over personal matters and reinstated him eleven days later.</p><h4>What actually changed</h4><p>Huang answered questions for the first time, in private, from leaders of two House committees. He denied passing on secrets. Afterwards, Representative Meeks said Huang admitted chips had been diverted.</p><h4>How it works</h4><p>Chips usually reach banned countries through middlemen. A company in an allowed country buys them legally, then ships them on. It is like a shop that may not sell to a banned customer, while a friend of that customer buys on their behalf. Nvidia has started asking some overseas cloud customers to track where their chips are.</p><h4>Why people care</h4><p>AI chips are now treated as a national security issue. If controls are seen to fail, lawmakers may tighten rules, which could cut into Nvidia's overseas sales and slow AI work abroad.</p><h4>What happens next</h4><p>Huang testifies in public before the Senate Banking Committee on Thursday. The criminal investigations continue.</p><h4>Words to know</h4><ul><li><b>Export controls:</b> government rules that limit which products, such as advanced chips, can be sold to certain countries.</li></ul>",
     "src": [
      [
-      "@Reuters (post)",
-      "https://x.com/Reuters/status/2127565888823918852"
+      "@KobeissiLetter (post)",
+      "https://x.com/KobeissiLetter/status/2127957401689063734"
      ],
      [
-      "The Star / Reuters (article)",
-      "https://www.thestar.com.my/tech/tech-news/2026/12/01/spacex-others-cut-from-golden-dome-software-contracts-bloomberg-news-reports"
+      "@FirstSquawk (post)",
+      "https://x.com/FirstSquawk/status/2127954411167305813"
+     ],
+     [
+      "@FirstSquawk (post)",
+      "https://x.com/FirstSquawk/status/2127944149295120780"
+     ],
+     [
+      "Free Malaysia Today / AFP (article)",
+      "https://www.freemalaysiatoday.com/category/highlight/2026/12/02/nvidia-ceo-says-he-never-gave-secrets-to-suspected-chinese-spy"
+     ],
+     [
+      "Particle (article)",
+      "https://particle.news/story/nvidia-ceo-testifies-as-us-probes-continue-over-alleged-diversion-of-advanced-chips"
      ]
     ]
    },
    {
-    "tab": "news",
-    "group": "Policy & geopolitics",
-    "level": "med",
-    "conf": "confirmed",
-    "thread": "canada-ai-cyberattack",
+    "tab": "tech",
+    "group": "Robotics",
+    "level": "low",
+    "conf": "reported",
+    "thread": "tesla-cybercab",
     "topics": [
-     "Canada",
-     "Cybersecurity",
-     "AI misuse"
+     "Tesla",
+     "Cybercab",
+     "Self-driving"
     ],
-    "t": "Canada says hackers used AI tools inside federal networks for weeks",
-    "s": "Canada's government says attackers using AI-enabled tools have been inside its networks for several weeks. Some public websites and services may go offline while patches are applied.",
-    "b": "Canada's federal government says hackers using AI-enabled tools have been inside its networks for several weeks. The Office of the Chief Information Officer said on 30 November that it may take some public websites and services offline as a precaution while security patches are applied. It did not name the attackers or the affected departments, or say whether information was stolen.\n\nThe statement said other organisations in Canada and abroad have detected similar activity. On the same day, UK Prime Minister Andy Burnham said an attack on a British government department had been carried out with the help of AI tools. Last week, hackers breached the US Air Force's main cloud platform.",
-    "why": "Governments are now publicly linking intrusions to attackers using AI, the misuse risk that AI labs and security agencies have warned about.",
-    "term": [
-     "Security patch",
-     "A software update that fixes a weakness attackers could use."
-    ],
-    "detail": "<h4>First, the background</h4><p>Government networks hold tax, health and benefits records, which makes them constant targets. Security agencies and AI labs have warned that AI could help attackers find weaknesses and move through networks faster.</p><h4>What actually changed</h4><p>Canada's chief information officer said attackers using AI-enabled tools had been active inside federal networks for weeks. The government may take some public services offline while it fixes the weaknesses.</p><h4>How it works</h4><p>Attackers usually need time and skill to explore a network after breaking in. AI tools can speed up that work, for example by scanning for weak points or writing code to exploit them. It is like a burglar who, once inside, has a helper reading every floor plan at once.</p><h4>Why people care</h4><p>The government has not said what was taken. Taking services offline can disrupt people who rely on them, and other organisations report similar activity, which suggests a wider campaign.</p><h4>What happens next</h4><p>Patches are being applied. More details may follow on which departments were hit, who was behind it and whether data was stolen. The government did not give any of these details in its statement.</p><h4>Words to know</h4><ul><li><b>Intrusion:</b> unauthorised access to a computer network.</li><li><b>Threat actor:</b> a person or group carrying out cyberattacks.</li></ul>",
+    "t": "Tesla to open public Cybercab rides in Miami on 10 December",
+    "s": "Tesla will reportedly start public Cybercab rides in Miami on 10 December, its second state after Texas. Miami-area firefighters trained with the vehicles this week.",
+    "b": "Tesla will reportedly open Cybercab rides to the public in Miami on 10 December, making Florida the second state with Cybercab service after Texas. Miami-area firefighters trained with the vehicles this week, and a training slide reportedly showed plans for up to 250 Cybercabs and 300 Model Y robotaxis.",
+    "why": "A second Cybercab city would show whether Tesla's purpose-built robotaxi, which has no steering wheel, can expand quickly beyond Texas.",
     "src": [
      [
-      "Government of Canada (statement)",
-      "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html"
+      "@SawyerMerritt (post)",
+      "https://x.com/SawyerMerritt/status/2127950410954494118"
      ],
      [
-      "@AndrewCurran_ (post)",
-      "https://x.com/AndrewCurran_/status/2127601023258894463"
+      "@SawyerMerritt (post)",
+      "https://x.com/SawyerMerritt/status/2127936538637988261"
      ],
      [
-      "@wallstengine (post)",
-      "https://x.com/wallstengine/status/2127593441534316760"
+      "TeslaNorth (article)",
+      "https://teslanorth.com/2026/12/01/tesla-robotaxi-miami-firefighter-training/"
      ]
     ]
    },
    {
     "tab": "news",
     "group": "Companies",
-    "level": "med",
-    "conf": "reported",
-    "update": true,
-    "thread": "nvidia-ceo",
-    "new": "After Jensen Huang's return, Nvidia is reportedly weighing adding or replacing board members.",
+    "level": "high",
+    "conf": "confirmed",
+    "thread": "warren-buffett",
     "topics": [
-     "Nvidia",
-     "Jensen Huang",
-     "Corporate governance"
+     "Warren Buffett",
+     "Berkshire Hathaway"
     ],
-    "t": "Nvidia weighs board shake-up after Huang's ouster and return",
-    "s": "Nvidia is reportedly considering adding new directors or replacing current ones, after criticism of how its board handled Jensen Huang's removal and return. No formal process has started.",
-    "b": "Nvidia is reportedly weighing sweeping changes to its board, either adding directors or replacing current ones. The move follows criticism of how the 10-member board handled Jensen Huang's removal as chief executive last month and his return eleven days later. No formal process has started, no candidates have been named and Nvidia has not commented.\n\nThe report comes as Huang faces questions from US lawmakers this week about Nvidia chips found in China.",
-    "why": "Nvidia supplies most of the chips used to train and run AI, so instability at the top draws close attention from investors, customers and Congress.",
+    "t": "Warren Buffett, who built Berkshire Hathaway, dies at 96",
+    "s": "Warren Buffett, the investor who turned Berkshire Hathaway into one of the world's largest companies, died on 1 December at 96, the company said. He had handed over as chief executive at the start of 2026.",
+    "b": "Warren Buffett, the investor who turned a failing textile mill into Berkshire Hathaway, one of the world's most valuable companies, died on Tuesday, 1 December, at the age of 96, Berkshire Hathaway said. He led the company for about 60 years. He handed the chief executive role to Greg Abel at the start of 2026 and gave up the chairman's title in September, becoming chairman emeritus.\n\nBerkshire owns more than 60 businesses, including GEICO, Dairy Queen and Duracell, and holds large stakes in public companies. From 1965 to 2025, its shares gained about 6.1 million percent, against about 46,000 percent for the S&P 500 with dividends. Buffett was the eighth-richest person in the world, with a fortune of about $160 billion. Most of it goes to a charitable trust overseen by his children. He lived in the same Omaha house from 1958 and was known for plain, widely quoted lessons on patient, long-term investing. Tributes came from across business and technology, including from Perplexity chief executive Aravind Srinivas.",
+    "why": "Buffett shaped how millions of people think about investing and how companies are run. His death ends an era for Berkshire, which now runs fully under Greg Abel.",
+    "mk": "Berkshire's large cash reserves and investment decisions now rest fully with Greg Abel's team, and investors will watch for any change in approach.",
     "term": [
-     "Board of directors",
-     "The group elected by shareholders to oversee a company and hire or remove its chief executive."
+     "Chairman emeritus",
+     "An honorary title for a former board chair who no longer holds formal power."
     ],
-    "detail": "<h4>First, the background</h4><p>In November, Nvidia's board removed Jensen Huang as chief executive, then brought him back eleven days later. The episode raised questions about how the board makes decisions.</p><h4>What actually changed</h4><p>Nvidia is reportedly discussing whether to add new directors or replace some of the current ten. Nothing has been decided.</p><h4>How it works</h4><p>A company's board works for shareholders. It hires and fires the chief executive and approves big decisions. When a board makes a move that is quickly reversed, investors may push for new members who they believe will judge better. It is similar to a sports club replacing its owners' committee after a manager is sacked and rehired.</p><h4>Why people care</h4><p>Nvidia's chips power most AI work. Leadership turmoil could affect its relationships with customers and governments, especially while Congress examines how its chips reached China.</p><h4>What happens next</h4><p>Huang is due to answer questions from US lawmakers this week. Any board changes would likely be announced by the company or put to shareholders.</p><h4>Words to know</h4><ul><li><b>Corporate governance:</b> the rules and practices that decide how a company is directed and controlled.</li></ul>",
+    "detail": "<h4>First, the background</h4><p>Warren Buffett took control of Berkshire Hathaway, a struggling textile company, in the 1960s. He turned it into a holding company that buys whole businesses and shares in others, using the cash from insurance firms such as GEICO.</p><h4>What actually changed</h4><p>Buffett died on 1 December at 96. He had already stepped back: Greg Abel became chief executive at the start of 2026, and Buffett gave up the chairman's role in September.</p><h4>How it works</h4><p>Buffett's method was simple to state and hard to follow. He bought good businesses at fair prices and held them for decades. He paid little attention to short-term market swings. It is like planting an orchard rather than trading fruit at the market every day: the gains come from patience and from picking healthy trees.</p><h4>Why people care</h4><p>His yearly letters to shareholders and his annual meetings in Omaha taught several generations of investors. He also pledged almost all of his fortune to charity. His record over six decades is among the strongest in modern business.</p><h4>What happens next</h4><p>Berkshire's day-to-day leadership is unchanged, since Abel already runs the company. Most of Buffett's fortune moves to a charitable trust overseen by his children.</p><h4>Words to know</h4><ul><li><b>Holding company:</b> a company whose main business is owning other companies or shares in them.</li></ul>",
     "src": [
      [
-      "@wallstengine (post)",
-      "https://x.com/wallstengine/status/2127433634378613172"
+      "@KobeissiLetter (post)",
+      "https://x.com/KobeissiLetter/status/2127901740410478810"
      ],
      [
-      "Digital Trends (article)",
-      "https://www.digitaltrends.com/computing/nvidia-board-shake-up-jensen-huang-crisis/"
+      "@Reuters (post)",
+      "https://x.com/Reuters/status/2127902995622822276"
+     ],
+     [
+      "@business (post)",
+      "https://x.com/business/status/2127913583308669378"
+     ],
+     [
+      "@KobeissiLetter (post)",
+      "https://x.com/KobeissiLetter/status/2127906244971417646"
+     ],
+     [
+      "@AravSrinivas (post)",
+      "https://x.com/AravSrinivas/status/2127912859233653081"
+     ],
+     [
+      "Fortune (article)",
+      "https://fortune.com/2026/12/01/warren-buffett-dead-obituary/"
+     ],
+     [
+      "OPB / AP (article)",
+      "https://www.opb.org/article/2026/09/18/warren-buffett-berkshire-hathaway/"
      ]
     ]
    },
@@ -472,6 +416,429 @@
   ]
  },
  "history": [
+  {
+   "edition": "morning",
+   "label": "Morning brief",
+   "date": "2026-12-01",
+   "date_label": "Tuesday, 1 December",
+   "covered_from": "2026-11-30T03:36:00Z",
+   "covered_until": "2026-12-01T03:21:00Z",
+   "covered_label": "9:36 AM (30 Nov) → 9:21 AM (Dhaka)",
+   "source": "lists",
+   "title": "Anthropic's encryption results land, AI leaders call for limits, and Cursor becomes Grok Build",
+   "lead": "Anthropic publishes AI-found lattice encryption results, with no threat to today's systems",
+   "gist": [
+    "Anthropic published its AI-found lattice encryption results, and outside experts say encryption in use today is safe.",
+    "Dario Amodei delayed Anthropic's next model by at least six weeks and proposed five principles for AI laws.",
+    "OpenAI called for limits on how much smarter than people AI may become, raised only as safeguards are proven.",
+    "Cursor is now Grok Build, with a rewritten desktop app SpaceX says is three to ten times faster."
+   ],
+   "coming": [
+    [
+     "This week",
+     "Jensen Huang answers questions from US lawmakers about Nvidia chips found in China."
+    ],
+    [
+     "7 Dec",
+     "@Cursor mentions in Slack, GitHub, Linear and Jira switch to @Build."
+    ]
+   ],
+   "items": [
+    {
+     "tab": "ai",
+     "group": "Research",
+     "level": "high",
+     "conf": "confirmed",
+     "update": true,
+     "thread": "ai-crypto-rumours",
+     "new": "Anthropic released the four papers behind the rumours, and the Cryptography Incident Review Group published its first assessment. Both say encryption in use today is not at risk.",
+     "topics": [
+      "Anthropic",
+      "Cryptography",
+      "Claude"
+     ],
+     "t": "Anthropic publishes AI-found lattice encryption results, with no threat to today's systems",
+     "s": "Anthropic released four papers on lattice-based encryption, found with unreleased Claude models. The main result attacks the maths behind two new US standards only at key sizes far larger than any in use. Outside experts agree there is no practical threat.",
+     "b": "Anthropic has published four theoretical papers on lattice-based encryption, ending more than a week of rumours about an AI advance against the maths meant to protect data from future quantum computers. The results were found with unreleased Claude models. The main paper, 283 pages long, describes a quantum algorithm that in theory solves the problems behind two new US standards, ML-KEM and ML-DSA, faster than known methods once keys become very large.\n\nAnthropic says the work has no practical effect on security today. Keys used in practice are far smaller, and at those sizes the new method is much slower than existing attacks. Efforts to turn it into a practical attack failed. The company still counts ML-KEM and ML-DSA among the strongest public-key methods available, but says the results lower its long-term confidence in \"structured\" lattices. The other three papers raise its confidence in \"unstructured\" lattices.\n\nAnthropic shared drafts with outside cryptographers on 16 November and also with the US government. The Cryptography Incident Review Group said on 30 November that the attack falls far short of threatening the NIST standards. The proofs have been released in Lean, a program that checks maths line by line, so others can test them.",
+     "why": "Governments have chosen lattice-based encryption to protect data against future quantum computers, so even a distant weakness in its maths matters. It is also one of the clearest cases so far of an AI model producing research-level results in a field where mistakes have security consequences.",
+     "term": [
+      "Post-quantum cryptography",
+      "Encryption designed to stay secure even against future quantum computers, often built on hard maths problems involving lattices."
+     ],
+     "detail": "<h4>First, the background</h4><p>Encryption keeps messages, payments and logins private. It relies on maths problems that are believed to be very hard to solve. Quantum computers, if they become large enough, could break most encryption in use today. So the US standards body NIST chose new methods, including ML-KEM and ML-DSA, that are built on lattice problems thought to resist quantum attacks.</p><h4>What actually changed</h4><p>Anthropic published four papers found with help from unreleased Claude models. One describes a quantum method that solves the lattice problems behind ML-KEM and ML-DSA faster than before, but only when keys are far larger than anyone uses. The other three strengthen the case for a related family of lattices.</p><h4>How it works</h4><p>Think of a lattice as a vast grid of points in hundreds of dimensions. The hard problem is finding a point close to a given spot. \"Structured\" lattices add a repeating pattern to make keys smaller and faster. The new method uses that pattern, and its speed-up only shows when the grid becomes enormous. It is like a shortcut through a city that saves time only if the city is the size of a continent.</p><h4>Why people care</h4><p>Rumours had suggested AI had broken the encryption meant for the quantum age. The published work shows a real but distant weakness, not a break.</p><h4>What happens next</h4><p>Cryptographers will check the proofs, which are written in Lean so a computer can verify every step. Standards bodies are likely to watch for follow-up work on structured lattices.</p><h4>Words to know</h4><ul><li><b>ML-KEM:</b> a NIST standard for agreeing on secret keys that is meant to resist quantum computers.</li><li><b>Structured lattice:</b> a lattice with a repeating pattern that makes keys smaller and faster to use.</li><li><b>Lean:</b> a computer program that checks mathematical proofs step by step.</li></ul>",
+     "src": [
+      [
+       "@AnthropicAI (post)",
+       "https://x.com/AnthropicAI/status/2127538548119339339"
+      ],
+      [
+       "CIRG (statement)",
+       "https://cirg.org/statements/1/"
+      ],
+      [
+       "Anthropic (Lean proofs)",
+       "https://github.com/anthropics/formal-math/tree/main/lattices"
+      ],
+      [
+       "@AndrewCurran_ (post)",
+       "https://x.com/AndrewCurran_/status/2127539979958337738"
+      ],
+      [
+       "@business (post)",
+       "https://x.com/business/status/2127557074909360340"
+      ],
+      [
+       "Cyber Kendra (article)",
+       "https://www.cyberkendra.com/2026/12/anthropic-lattice-papers-quantum-attack-ml-kem.html"
+      ]
+     ]
+    },
+    {
+     "tab": "ai",
+     "group": "Industry & policy",
+     "level": "high",
+     "conf": "confirmed",
+     "thread": "amodei-pace-frontier",
+     "topics": [
+      "Anthropic",
+      "AI safety",
+      "AI regulation"
+     ],
+     "t": "Amodei delays Anthropic's next model and proposes five rules for AI laws",
+     "s": "Dario Amodei set out five principles for AI legislation, including a speed limit on AI improving itself. Anthropic has pushed back pretraining of its next model by at least six weeks and moved more staff to safety work.",
+     "b": "Anthropic chief executive Dario Amodei has published the second part of his essay \"We Must Pace the Frontier\", setting out five principles for AI legislation. They are required risk assessments; testing and auditing, with power to block releases and even internal training; independent evaluators placed inside AI companies with employee-level access; a speed limit on recursive self-improvement, with a proposed waiting period of 60 to 90 days; and capability thresholds that set the pace of frontier development.\n\nAmodei also listed steps Anthropic has taken on its own. The company has delayed pretraining of its next model by at least six weeks, from November to January, to improve its security and alignment. It has paused general release of some frontier models until its misuse filters improve. More than 100 additional technical staff are moving to safety work, and a new frontier model must now wait 14 days before it can be used for capabilities research.\n\nSome critics on X said the steps slow public releases rather than progress itself. The essay appeared on the same day as similar calls from OpenAI and UK Prime Minister Andy Burnham.",
+     "why": "The head of a leading AI lab is asking for binding limits on the whole industry, his own company included, and has delayed a model to back the request. If lawmakers adopt the ideas, tests and waiting periods rather than competition could set the pace of frontier AI.",
+     "term": [
+      "Recursive self-improvement",
+      "When AI systems are used to build better AI systems, which then build better ones again, with less and less human input."
+     ],
+     "detail": "<h4>First, the background</h4><p>In an earlier essay, Dario Amodei argued that AI is improving faster than the methods for keeping it safe. This second part turns that argument into concrete proposals for governments and describes what Anthropic is doing in the meantime.</p><h4>What actually changed</h4><p>Amodei proposed five principles for AI laws and said Anthropic delayed training its next large model from November to January. The company also slowed some releases and moved more staff to safety.</p><h4>How it works</h4><p>The proposals work like safety rules for new medicines. Companies would have to assess risks, let outside testers examine their models, and accept that a regulator could stop a release. The most unusual idea is a \"speed limit\": a waiting period of 60 to 90 days between steps when AI is helping to build the next AI, so humans can check each step before the next one starts.</p><h4>Why people care</h4><p>Many researchers worry about a point where AI speeds up AI research so much that people lose track of what is being built. A forced pause between steps is meant to keep humans in the loop.</p><h4>What happens next</h4><p>The ideas need lawmakers to act. Critics say voluntary delays mainly slow what the public sees, so attention will turn to whether other labs or governments adopt similar rules.</p><h4>Words to know</h4><ul><li><b>Pretraining:</b> the first, most expensive stage of building an AI model, when it learns from huge amounts of text and data.</li><li><b>Alignment:</b> work to make AI systems pursue the goals their makers and users intend.</li></ul>",
+     "src": [
+      [
+       "@DarioAmodei (post)",
+       "https://x.com/DarioAmodei/status/2127395811915145423"
+      ],
+      [
+       "Dario Amodei (essay)",
+       "https://darioamodei.com/post/we-must-pace-the-frontier-part-2"
+      ],
+      [
+       "The Decoder (article)",
+       "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/"
+      ]
+     ]
+    },
+    {
+     "tab": "ai",
+     "group": "Industry & policy",
+     "level": "high",
+     "conf": "confirmed",
+     "thread": "openai-superintelligence-limits",
+     "topics": [
+      "OpenAI",
+      "AI safety",
+      "Superintelligence"
+     ],
+     "t": "OpenAI calls for limits on how much smarter than people AI gets",
+     "s": "Sam Altman and Greg Brockman propose limits on how capable AI may become compared with people, raised only as safeguards are proven. OpenAI says it would rather never build superintelligence than lose human control.",
+     "b": "OpenAI has called for limits on how intelligent AI is allowed to become compared with people. In a post signed by Sam Altman, Greg Brockman and the company, OpenAI says the limits can rise over time as confidence in safety, security and alignment methods grows. \"We would rather never build superintelligence than build it in a way that surrenders humanity's control over its own future,\" the post says.\n\nThe proposal has two parts. Society would set limits on how capable AI becomes relative to people, and crossing each capability threshold would require safeguards that have been shown to work. OpenAI suggests the first threshold should depend on whether people can monitor what AI systems are reasoning about. It does not say where that first limit should sit.\n\nAltman wrote that this is \"not a natural position for me to be excited about, but I am\", adding that he loves technology but loves people more. Many replies on X asked whether the limits would bind AI labs and governments as well as the public.",
+     "why": "The two best-known US AI labs called for limits on frontier AI on the same day. The proposal still leaves open who would set the limits and how they would be checked.",
+     "term": [
+      "Monitorability",
+      "How easily people can watch and understand what an AI system is reasoning about and doing."
+     ],
+     "detail": "<h4>First, the background</h4><p>Superintelligence means AI that is far smarter than people at almost everything. OpenAI has said for years that it aims to build it. Until now it has talked mostly about making such systems safe, not about capping how smart they become.</p><h4>What actually changed</h4><p>OpenAI now says there should be a ceiling on how far AI can outpace people. The ceiling would rise step by step, but only after safeguards are shown to work at each level.</p><h4>How it works</h4><p>Think of a learner driver who gets more freedom only after passing each test. AI would be allowed to become more capable only after its makers show they can still watch and control it. The first test, OpenAI suggests, is whether people can follow the AI's reasoning. The post also proposes a common way to measure how capable a model is, so different labs can be compared.</p><h4>Why people care</h4><p>If AI becomes much smarter than the people overseeing it, they may not be able to tell when it goes wrong. OpenAI is arguing that capability should never run far ahead of oversight.</p><h4>What happens next</h4><p>The post is a high-level idea. Altman says the details will matter a lot. Questions remain about who would enforce limits, how they would be measured, and whether rivals and other countries would agree.</p><h4>Words to know</h4><ul><li><b>Superintelligence:</b> AI that is far more capable than people across almost all tasks.</li><li><b>Capability threshold:</b> a set level of AI ability that triggers extra safety checks before going further.</li></ul>",
+     "src": [
+      [
+       "@sama (post)",
+       "https://x.com/sama/status/2127475421830852976"
+      ],
+      [
+       "OpenAI (blog)",
+       "https://openai.com/index/people-must-remain-in-control-of-the-future/"
+      ],
+      [
+       "The Next Web (article)",
+       "https://thenextweb.com/news/openai-superintelligence-limits-human-control-altman-brockman"
+      ]
+     ]
+    },
+    {
+     "tab": "ai",
+     "group": "Industry & policy",
+     "level": "med",
+     "conf": "confirmed",
+     "thread": "uk-ai-control",
+     "topics": [
+      "UK",
+      "AI regulation",
+      "AI safety"
+     ],
+     "t": "UK Prime Minister Burnham says humans must stay in control of AI",
+     "s": "Andy Burnham warned AI may be nearing a point where it improves itself with little human direction. Britain will use its G20 presidency to seek a 'Manchester Compact' on AI safety, and Burnham will chair a new AI Cabinet committee.",
+     "b": "UK Prime Minister Andy Burnham said the world may be nearing a \"tipping point\" where powerful AI systems can improve themselves with little or no human direction. He called that a line technology must not cross unchecked. He set out four guardrails: people able to spot when AI goes wrong and step in, developers open about the risks they see, independent experts able to test the most powerful models, and dangerous capabilities kept away from bad actors.\n\nBritain takes on the G20 presidency next year and will put AI at the top of the agenda, aiming for a \"Manchester Compact\" on AI safety. The UK AI Security Institute will publish proposals for international standards before the G20 meeting in Miami. Burnham will chair a new Cabinet committee on AI.\n\nBurnham said a recent attack on the Department for Work and Pensions was carried out with the help of AI tools. He has spoken with Dario Amodei and Demis Hassabis and plans to speak with Sam Altman.",
+     "why": "The leader of next year's G20 host is pushing for international limits on self-improving AI, on the same day two leading labs asked for similar rules. That makes coordinated rules among the largest economies more likely to be discussed.",
+     "term": [
+      "AI Security Institute",
+      "The UK government body that tests advanced AI models for dangerous capabilities."
+     ],
+     "detail": "<h4>First, the background</h4><p>Governments have discussed AI safety at several international summits, but agreements so far have been mostly voluntary. The UK set up an AI Security Institute to test advanced models before and after release.</p><h4>What actually changed</h4><p>Burnham made human control of AI a stated national priority. He named four guardrails, created a Cabinet committee he will lead, and said the UK will use its G20 year to seek an international agreement.</p><h4>How it works</h4><p>The G20 is a forum of the world's largest economies. The country holding the presidency sets the agenda for the year. The UK plans to bring draft standards from its AI Security Institute to the G20 meeting in Miami and to build towards a signed \"Manchester Compact\". It works like a building code agreed between countries, so that the most powerful AI systems face similar checks wherever they are made.</p><h4>Why people care</h4><p>AI companies operate across borders. Rules in one country can be avoided by working elsewhere, so many experts argue only shared rules can work.</p><h4>What happens next</h4><p>The AI Security Institute will publish its proposals for discussion. Burnham plans to speak with OpenAI's Sam Altman, and other G20 governments will have to decide whether to back the compact.</p><h4>Words to know</h4><ul><li><b>G20:</b> a group of 19 countries plus the EU and African Union that together make up most of the world economy.</li><li><b>Guardrails:</b> rules or limits meant to keep a technology from causing harm.</li></ul>",
+     "src": [
+      [
+       "@andyburnham (post)",
+       "https://x.com/andyburnham/status/2127495269231247585"
+      ],
+      [
+       "GOV.UK (announcement)",
+       "https://www.gov.uk/government/news/prime-minister-andy-burnham-we-need-to-draw-a-line-in-the-sand-humans-must-remain-in-control-of-ai"
+      ],
+      [
+       "OPB / AP (article)",
+       "https://www.opb.org/article/2026/11/30/uk-s-burnham-warns-the-world-is-at-an-ai-tipping-point-and-the-technology-needs-guardrails/"
+      ],
+      [
+       "@kimmonismus (post)",
+       "https://x.com/kimmonismus/status/2127513786957648349"
+      ]
+     ]
+    },
+    {
+     "tab": "ai",
+     "group": "Tools & agents",
+     "launch": true,
+     "level": "med",
+     "conf": "confirmed",
+     "thread": "grok-build",
+     "topics": [
+      "SpaceX",
+      "Grok",
+      "Cursor",
+      "AI coding"
+     ],
+     "t": "SpaceX renames Cursor as Grok Build and releases a rewritten app",
+     "s": "Cursor, the AI coding app SpaceX bought for an implied $60 billion, is now Grok Build. The company says the rebuilt desktop app is three to ten times faster, and a new terminal app runs Cursor's agent system.",
+     "b": "Cursor, the AI coding app SpaceX bought in August at an implied value of $60 billion, is now called Grok Build. The company says the desktop app was rewritten from scratch and is three to ten times faster while using less memory. The Cursor logo stays.\n\nThe desktop app is now Grok Build Desktop. A new terminal app, the Grok Build TUI, runs Cursor's agent system and works with AI models from other companies. The code editor, cloud agents and third-party models work as before, though use of other companies' models is billed separately. From 7 December, @Cursor mentions in Slack, GitHub, Linear and Jira become @Build.\n\nSome developers questioned the change. Peter Steinberger, who leads the OpenClaw agent project, said the Grok brand suggests a low-guardrail consumer product rather than a serious business tool.",
+     "why": "Cursor is one of the most widely used AI coding tools, and the rename ties it fully to Elon Musk's Grok brand. Business customers' reaction will show whether SpaceX can compete with OpenAI and Anthropic for developers.",
+     "term": [
+      "TUI",
+      "A text user interface: an app that runs inside a terminal window using text instead of buttons and windows."
+     ],
+     "detail": "<h4>First, the background</h4><p>Cursor became popular as a code editor with AI built in, able to write and change code across a whole project. SpaceX, which now also runs Elon Musk's AI business, bought it in August. Grok is the name of Musk's AI models and chatbot.</p><h4>What actually changed</h4><p>Cursor now carries the Grok Build name. The desktop app was rebuilt, and the company says it is three to ten times faster. A new terminal version was added for developers who work from the command line.</p><h4>How it works</h4><p>An AI coding tool has two parts: the AI model that writes code and the \"harness\" that lets the model read files, run commands and check its work. Grok Build keeps Cursor's harness and lets users pick Grok or models from other companies, much as a music app can play songs from many labels.</p><h4>Why people care</h4><p>Developers choose tools by speed, reliability and trust. A faster app is welcome, but some worry the Grok brand, known for loose content rules, will put off companies.</p><h4>What happens next</h4><p>On 7 December, @Cursor mentions in work apps switch to @Build. The company says updates will continue at the same pace. It has not said whether the old handle will keep working.</p><h4>Words to know</h4><ul><li><b>Agent harness:</b> the software that lets an AI model use tools, such as reading files and running code, to finish a task.</li><li><b>Third-party model:</b> an AI model made by a different company from the one running the app.</li></ul>",
+     "src": [
+      [
+       "@build (post)",
+       "https://x.com/build/status/2127470300136964424"
+      ],
+      [
+       "@SpaceXSI (post)",
+       "https://x.com/SpaceXSI/status/2127548009206669335"
+      ],
+      [
+       "9to5Mac (article)",
+       "https://9to5mac.com/2026/11/30/spacex-gives-cursor-a-new-name-and-faster-interface/"
+      ],
+      [
+       "i10x (article)",
+       "https://i10x.ai/news/cursor-is-now-grok-build-what-changes-for-teams-december-7"
+      ],
+      [
+       "@steipete (post)",
+       "https://x.com/steipete/status/2127518604203864384"
+      ]
+     ]
+    },
+    {
+     "tab": "ai",
+     "group": "Models",
+     "launch": true,
+     "level": "med",
+     "conf": "confirmed",
+     "thread": "mistral-clipstral",
+     "topics": [
+      "Mistral",
+      "Open-weight models",
+      "Search"
+     ],
+     "t": "Mistral releases Clipstral, an open model for searching images and video",
+     "s": "Mistral's free Multimodal Embed, nicknamed Clipstral, puts images, video and text in many languages into one shared space. A typed phrase can find a matching photo or moment in a video, on a single chip.",
+     "b": "Mistral AI has released Mistral Multimodal Embed, nicknamed Clipstral, a free open-weight model that places images, videos and text in many languages into one shared space. Items with the same meaning sit close together, so a typed phrase can find a matching photo or a two-second moment in a video. Searching, sorting and removing duplicates become simple lookups.\n\nThe model has 1.24 billion parameters and runs on a single Nvidia H100 or H200 chip, on a company's own servers or private cloud. Mistral says it beats every open-weight model of up to 4 billion parameters at image and video search. It scores 80.2% on Mistral's image tests, against 77.5% for a 2-billion-parameter model from Alibaba's Qwen family. The results are Mistral's own and have not been independently tested. The weights are released under the Apache 2.0 licence, which allows commercial use.",
+     "why": "Searching large photo and video archives is a common business need. A small, free model that runs on one chip makes this cheaper to build without sending data to outside services.",
+     "term": [
+      "Embedding model",
+      "An AI model that turns text, images or video into lists of numbers so that similar meanings end up close together and can be searched."
+     ],
+     "detail": "<h4>First, the background</h4><p>Most search works on words. Finding a picture or a moment in a video usually depends on someone having typed a description. Embedding models change that by turning any kind of content into numbers that capture its meaning.</p><h4>What actually changed</h4><p>Mistral released a small open model that handles images, video and text in many languages together. The company says it is the best open model of its size at finding images and video from a text description.</p><h4>How it works</h4><p>Imagine a huge map where every photo, video clip and sentence gets a pin. Clipstral places pins so that things with the same meaning land near each other: a photo of a dropped parcel sits next to the words \"a dropped package\". Search then means finding the nearest pins. Mistral's example is a robot that repeats a task 100 times; typing \"a dropped package\" points to the two seconds where one run failed.</p><h4>Why people care</h4><p>Companies hold vast media libraries. A model that runs on one chip, on their own servers, lets them search those libraries without sending data elsewhere.</p><h4>What happens next</h4><p>Developers can download the weights from Hugging Face. Independent tests will show whether the benchmark lead holds on real collections.</p><h4>Words to know</h4><ul><li><b>Open-weight model:</b> an AI model whose trained settings are published so anyone can download and run it.</li><li><b>Parameters:</b> the internal numbers a model learns during training; more usually means a larger, more capable model.</li></ul>",
+     "src": [
+      [
+       "@MistralAI (post)",
+       "https://x.com/MistralAI/status/2127405079850271079"
+      ],
+      [
+       "Mistral AI (announcement)",
+       "https://mistral.ai/news/mistral-multimodal-embed/"
+      ]
+     ]
+    },
+    {
+     "tab": "ai",
+     "group": "Research",
+     "level": "low",
+     "conf": "confirmed",
+     "update": true,
+     "thread": "axiom-erh",
+     "new": "Axiom followed its Riemann hypothesis result with a Lean-checked proof of the Ramanujan–Petersson conjecture.",
+     "topics": [
+      "Axiom",
+      "Mathematics",
+      "Lean"
+     ],
+     "t": "Axiom releases a machine-checked proof of the Ramanujan–Petersson conjecture",
+     "s": "A day after its Riemann hypothesis result, Axiom published a Lean-checked proof of the Ramanujan–Petersson conjecture, a 1916 prediction first proved by Pierre Deligne in the 1970s.",
+     "b": "A day after its Riemann hypothesis result, Axiom published a proof of the Ramanujan–Petersson conjecture checked line by line in Lean, covering a broad class of modular forms. Srinivasa Ramanujan predicted the result in 1916, and Pierre Deligne proved it in the 1970s. Axiom calls its proof a new route, while the project's own notes describe it as a formalisation of Deligne's theorem.",
+     "why": "Turning landmark proofs into computer-checked form removes doubt about hidden errors, and AI is making such work far faster.",
+     "term": [
+      "Formalisation",
+      "Rewriting a mathematical proof in a language a computer can check, so every step is verified."
+     ],
+     "src": [
+      [
+       "@axiommathai (post)",
+       "https://x.com/axiommathai/status/2127432477455364502"
+      ],
+      [
+       "AxiomMath (GitHub repo)",
+       "https://github.com/AxiomMath/RamanujanPetersson"
+      ]
+     ]
+    },
+    {
+     "tab": "ai",
+     "group": "Industry & policy",
+     "level": "low",
+     "conf": "reported",
+     "update": true,
+     "thread": "openai-apple-suit",
+     "new": "Apple's latest court filing raises the number of trade secrets it says were taken to at least 481.",
+     "topics": [
+      "Apple",
+      "OpenAI",
+      "Lawsuits"
+     ],
+     "t": "Apple says OpenAI took at least 481 trade secrets in hiring raid",
+     "s": "Apple told a court it has found at least 481 trade secrets it says were taken when OpenAI hired its staff, and called the figure the tip of the iceberg.",
+     "b": "Apple told a court it has identified at least 481 trade secrets it says were taken when OpenAI hired away its staff, a figure it called \"the tip of the iceberg\". OpenAI has countersued, calling Apple's case a trap.",
+     "why": "The fight between two of the biggest names in consumer AI could limit how freely AI companies hire from rivals.",
+     "src": [
+      [
+       "@business (post)",
+       "https://x.com/business/status/2127552035377582284"
+      ],
+      [
+       "@FirstSquawk (post)",
+       "https://x.com/FirstSquawk/status/2127553162513174642"
+      ],
+      [
+       "GuruFocus (article)",
+       "https://www.gurufocus.com/news/9231099/apple-aapl-alleges-481-trade-secrets-stolen-in-openai-lawsuit"
+      ]
+     ]
+    },
+    {
+     "tab": "tech",
+     "group": "Others",
+     "level": "low",
+     "conf": "reported",
+     "thread": "golden-dome",
+     "topics": [
+      "SpaceX",
+      "Golden Dome",
+      "Defence"
+     ],
+     "t": "SpaceX dropped from Golden Dome missile-shield software work",
+     "s": "SpaceX and two other firms were reportedly removed from the group writing software for Golden Dome's planned armed satellites, after poor results at the first milestone.",
+     "b": "SpaceX, Turion Space and General Dynamics Mission Systems were removed from the group building software for Golden Dome's planned network of armed satellites, reportedly after poor results at the first milestone. SpaceX remains in the hardware work and other Golden Dome programmes.",
+     "why": "Golden Dome is a US missile-defence plan expected to cost about $185 billion, and SpaceX had been seen as a likely central contractor.",
+     "src": [
+      [
+       "@Reuters (post)",
+       "https://x.com/Reuters/status/2127565888823918852"
+      ],
+      [
+       "The Star / Reuters (article)",
+       "https://www.thestar.com.my/tech/tech-news/2026/12/01/spacex-others-cut-from-golden-dome-software-contracts-bloomberg-news-reports"
+      ]
+     ]
+    },
+    {
+     "tab": "news",
+     "group": "Policy & geopolitics",
+     "level": "med",
+     "conf": "confirmed",
+     "thread": "canada-ai-cyberattack",
+     "topics": [
+      "Canada",
+      "Cybersecurity",
+      "AI misuse"
+     ],
+     "t": "Canada says hackers used AI tools inside federal networks for weeks",
+     "s": "Canada's government says attackers using AI-enabled tools have been inside its networks for several weeks. Some public websites and services may go offline while patches are applied.",
+     "b": "Canada's federal government says hackers using AI-enabled tools have been inside its networks for several weeks. The Office of the Chief Information Officer said on 30 November that it may take some public websites and services offline as a precaution while security patches are applied. It did not name the attackers or the affected departments, or say whether information was stolen.\n\nThe statement said other organisations in Canada and abroad have detected similar activity. On the same day, UK Prime Minister Andy Burnham said an attack on a British government department had been carried out with the help of AI tools. Last week, hackers breached the US Air Force's main cloud platform.",
+     "why": "Governments are now publicly linking intrusions to attackers using AI, the misuse risk that AI labs and security agencies have warned about.",
+     "term": [
+      "Security patch",
+      "A software update that fixes a weakness attackers could use."
+     ],
+     "detail": "<h4>First, the background</h4><p>Government networks hold tax, health and benefits records, which makes them constant targets. Security agencies and AI labs have warned that AI could help attackers find weaknesses and move through networks faster.</p><h4>What actually changed</h4><p>Canada's chief information officer said attackers using AI-enabled tools had been active inside federal networks for weeks. The government may take some public services offline while it fixes the weaknesses.</p><h4>How it works</h4><p>Attackers usually need time and skill to explore a network after breaking in. AI tools can speed up that work, for example by scanning for weak points or writing code to exploit them. It is like a burglar who, once inside, has a helper reading every floor plan at once.</p><h4>Why people care</h4><p>The government has not said what was taken. Taking services offline can disrupt people who rely on them, and other organisations report similar activity, which suggests a wider campaign.</p><h4>What happens next</h4><p>Patches are being applied. More details may follow on which departments were hit, who was behind it and whether data was stolen. The government did not give any of these details in its statement.</p><h4>Words to know</h4><ul><li><b>Intrusion:</b> unauthorised access to a computer network.</li><li><b>Threat actor:</b> a person or group carrying out cyberattacks.</li></ul>",
+     "src": [
+      [
+       "Government of Canada (statement)",
+       "https://www.canada.ca/en/treasury-board-secretariat/news/2026/11/statement-from-the-office-of-the-chief-information-officer-of-the-government-of-canada-on-cyber-threat-activity.html"
+      ],
+      [
+       "@AndrewCurran_ (post)",
+       "https://x.com/AndrewCurran_/status/2127601023258894463"
+      ],
+      [
+       "@wallstengine (post)",
+       "https://x.com/wallstengine/status/2127593441534316760"
+      ]
+     ]
+    },
+    {
+     "tab": "news",
+     "group": "Companies",
+     "level": "med",
+     "conf": "reported",
+     "update": true,
+     "thread": "nvidia-ceo",
+     "new": "After Jensen Huang's return, Nvidia is reportedly weighing adding or replacing board members.",
+     "topics": [
+      "Nvidia",
+      "Jensen Huang",
+      "Corporate governance"
+     ],
+     "t": "Nvidia weighs board shake-up after Huang's ouster and return",
+     "s": "Nvidia is reportedly considering adding new directors or replacing current ones, after criticism of how its board handled Jensen Huang's removal and return. No formal process has started.",
+     "b": "Nvidia is reportedly weighing sweeping changes to its board, either adding directors or replacing current ones. The move follows criticism of how the 10-member board handled Jensen Huang's removal as chief executive last month and his return eleven days later. No formal process has started, no candidates have been named and Nvidia has not commented.\n\nThe report comes as Huang faces questions from US lawmakers this week about Nvidia chips found in China.",
+     "why": "Nvidia supplies most of the chips used to train and run AI, so instability at the top draws close attention from investors, customers and Congress.",
+     "term": [
+      "Board of directors",
+      "The group elected by shareholders to oversee a company and hire or remove its chief executive."
+     ],
+     "detail": "<h4>First, the background</h4><p>In November, Nvidia's board removed Jensen Huang as chief executive, then brought him back eleven days later. The episode raised questions about how the board makes decisions.</p><h4>What actually changed</h4><p>Nvidia is reportedly discussing whether to add new directors or replace some of the current ten. Nothing has been decided.</p><h4>How it works</h4><p>A company's board works for shareholders. It hires and fires the chief executive and approves big decisions. When a board makes a move that is quickly reversed, investors may push for new members who they believe will judge better. It is similar to a sports club replacing its owners' committee after a manager is sacked and rehired.</p><h4>Why people care</h4><p>Nvidia's chips power most AI work. Leadership turmoil could affect its relationships with customers and governments, especially while Congress examines how its chips reached China.</p><h4>What happens next</h4><p>Huang is due to answer questions from US lawmakers this week. Any board changes would likely be announced by the company or put to shareholders.</p><h4>Words to know</h4><ul><li><b>Corporate governance:</b> the rules and practices that decide how a company is directed and controlled.</li></ul>",
+     "src": [
+      [
+       "@wallstengine (post)",
+       "https://x.com/wallstengine/status/2127433634378613172"
+      ],
+      [
+       "Digital Trends (article)",
+       "https://www.digitaltrends.com/computing/nvidia-board-shake-up-jensen-huang-crisis/"
+      ]
+     ]
+    }
+   ]
+  },
   {
    "edition": "morning",
    "label": "Morning brief",
@@ -2762,238 +3129,6 @@
       [
        "@unusual_whales (Report URI)",
        "https://x.com/unusual_whales/status/2122652720788349419"
-      ]
-     ]
-    }
-   ]
-  },
-  {
-   "edition": "morning",
-   "label": "Morning brief",
-   "date": "2026-11-17",
-   "date_label": "Tuesday, 17 November",
-   "covered_from": "2026-11-16T02:21:00Z",
-   "covered_until": "2026-11-17T03:06:00Z",
-   "covered_label": "8:21 AM Mon → 9:06 AM Tue (Dhaka)",
-   "source": "lists",
-   "title": "Anthropic IPO pricing this week, Nvidia staff rally for Huang, and a US banking outage",
-   "lead": "Anthropic IPO prices Wednesday; order book reported heavily oversubscribed",
-   "gist": [
-    "Anthropic is due to price its IPO on 18 November, with trading on 19 November; one investor says the book is 10–20 times oversubscribed.",
-    "Nvidia employees are reportedly organising to bring back Jensen Huang as the board faces pressure.",
-    "Customers of several big US banks reported an online banking outage on 16 November; no cause has been given.",
-    "Google is reported to warn that hackers use AI to turn patches into attacks before companies install them."
-   ],
-   "coming": [
-    [
-     "Tomorrow",
-     "Anthropic is due to price its IPO (18 November)."
-    ],
-    [
-     "Wednesday",
-     "Anthropic shares due to start trading on Nasdaq as ANT (19 November)."
-    ]
-   ],
-   "items": [
-    {
-     "tab": "news",
-     "group": "Deals & funding",
-     "level": "high",
-     "conf": "reported",
-     "update": true,
-     "new": "Pricing is now due tomorrow (18 Nov) with trading on 19 Nov, and the book is reported to be 10–20 times oversubscribed.",
-     "topics": [
-      "Anthropic",
-      "IPO",
-      "Dario Amodei"
-     ],
-     "thread": "anthropic-ipo",
-     "t": "Anthropic IPO prices Wednesday; order book reported heavily oversubscribed",
-     "s": "Anthropic is due to price its IPO on 18 November and start trading on Nasdaq on 19 November. An investor says demand is 10 to 20 times the shares offered, and Amodei calls compute the company's hardest business problem.",
-     "b": "Anthropic plans to sell 825 million shares at $70–78 each, raising up to about $64B at the top of the range, according to a Bloomberg report relayed by StockAnalysis on 11 November. A $26B private placement at the IPO price goes to seven companies including Alphabet, Nvidia, Microsoft and TSMC. Pricing is set for 18 November, with trading on 19 November under the ticker ANT. Altimeter's Brad Gerstner said the offering is 10 to 20 times oversubscribed (relayed by Wall Street Engine). Dario Amodei said compute is 'the deepest business dilemma' because capacity must be bought one to two years before revenue is known. A SaaStr analysis of the filing, relayed on X, estimates about $216B would go to employees at the top of the range. The oversubscription figure comes from an investor on social media, not from Anthropic.",
-     "why": "It is one of the largest listings ever for an AI lab and will set a public price on what frontier AI is worth.",
-     "mk": "A hot book can lift sentiment for AI infrastructure suppliers, but the first-day price is not set yet.",
-     "term": [
-      "Oversubscribed",
-      "More investors ask to buy shares than are available in the offering."
-     ],
-     "simple": "<p>Anthropic, the company that makes Claude, is about to sell its shares to the public for the first time. The price is due to be set on 18 November and trading should begin on 19 November. One well-known investor says buyers want 10 to 20 times more shares than are on offer, which usually signals strong demand. Anthropic's boss also says buying computer power is its hardest business problem. This matters because the listing will show how much investors think leading AI companies are worth.</p>",
-     "detail": "<h4>First, the background</h4><p>Anthropic builds the Claude AI models. Until now it was privately owned. An IPO (initial public offering) is when a company sells shares to the public on a stock exchange for the first time.</p><h4>What actually changed</h4><ul><li>Planned price range: $70–78 per share, about 825 million shares (Bloomberg, via StockAnalysis).</li><li>Pricing is set for 18 November and trading for 19 November under ANT.</li><li>An investor, Brad Gerstner, says demand is 10–20 times the supply.</li></ul><h4>Why people care</h4><p>A strong debut shows that investors still trust the AI boom, and gives Anthropic a lot of cash to buy chips and data centers. Amodei said it must order computing capacity one to two years before it knows if revenue will cover it.</p><h4>Words to know</h4><ul><li><b>Oversubscribed:</b> more buyers than shares.</li><li><b>Private placement:</b> shares sold directly to a few big investors, not on the open market.</li></ul><h4>The bigger picture</h4><p>The biggest AI labs are moving from startup funding to public markets, which brings more disclosure and more scrutiny.</p>",
-     "analogy": "<h4>Think of it like</h4><p>A very popular concert where far more people queue for tickets than seats exist. The venue sets the ticket price just before the doors open.</p><h4>A real example</h4><p>A pension fund asks for 1 million shares and may receive only a fraction, because the shares are rationed. Ordinary buyers then try to buy on day one at whatever the market price is.</p>",
-     "src": [
-      [
-       "@wallstengine (Gerstner, 10–20x)",
-       "https://x.com/wallstengine/status/2122450740740501894"
-      ],
-      [
-       "StockAnalysis / Bloomberg (terms)",
-       "https://stockanalysis.com/news/anthropic-ipo-multiple-times-oversubscribed/"
-      ],
-      [
-       "@unusual_whales (Amodei on compute)",
-       "https://x.com/unusual_whales/status/2122338148143202549"
-      ],
-      [
-       "@unusual_whales (SaaStr analysis)",
-       "https://x.com/unusual_whales/status/2122413645241983422"
-      ]
-     ]
-    },
-    {
-     "tab": "news",
-     "group": "Companies",
-     "level": "high",
-     "conf": "reported",
-     "update": true,
-     "new": "WSJ now reports Nvidia employees are weighing a campus demonstration for Huang, with the board warned of 'irreplaceable' talent loss if he is not reinstated.",
-     "topics": [
-      "Nvidia",
-      "Jensen Huang"
-     ],
-     "thread": "nvidia-ceo",
-     "t": "Nvidia staff push to bring back Huang as board faces pressure",
-     "s": "WSJ reports employees are weighing a campus demonstration in support of Huang, and a senior director is leading an internal push for his return. The FT says Huang is also assembling a war room of supporters.",
-     "b": "Per a WSJ report relayed on X, Nvidia employees are weighing a demonstration on the Nvidia campus in support of Jensen Huang, and a senior director is leading an internal push to bring him back. The board was warned of 'irreplaceable' talent loss if he is not reinstated. On 15 November the FT reported that Huang is assembling a war room of tech executives who support his reinstatement. Background: on 8 November the board opened an independent investigation tied to allegations about a relationship and possible Chinese intelligence links; those allegations are not independently established. Bethany McLean wrote in the FT that the scandal could grow worse than past corporate scandals. I could not open the WSJ and FT articles; this rests on posts that cite them.",
-     "why": "Nvidia supplies most AI training chips, so who runs it affects the whole AI industry.",
-     "simple": "<p>Nvidia's board removed or sidelined its famous boss, Jensen Huang, after an investigation began. Now workers are organising to bring him back. The Wall Street Journal reports staff may hold a demonstration, and the board was warned that losing him would mean losing talent that cannot be replaced. This matters because Nvidia makes the chips almost every AI company depends on.</p>",
-     "detail": "<h4>First, the background</h4><p>Jensen Huang co-founded Nvidia and has led it for over 30 years. Nvidia makes the GPUs (graphics chips) that train and run AI models.</p><h4>What actually changed</h4><ul><li>WSJ: staff weigh a campus demonstration; a senior director leads an internal push.</li><li>The board was warned about 'irreplaceable' talent loss.</li><li>FT (15 Nov): Huang is organising supporters among tech executives.</li></ul><h4>Why people care</h4><p>A leadership fight at the key chip supplier could change plans for chips, customers and export rules.</p><h4>Words to know</h4><ul><li><b>Reinstatement:</b> giving someone their old job back.</li><li><b>Board:</b> the group that oversees a company's top leadership.</li></ul><h4>The bigger picture</h4><p>AI has made a few companies and a few people unusually central to the whole economy.</p>",
-     "analogy": "<h4>Think of it like</h4><p>The head coach of a champion team is suspended, and the players start organising to get him back.</p><h4>A real example</h4><p>A cloud company waiting for its next chip delivery has to ask whether a new chief would keep the same schedule and priorities.</p>",
-     "src": [
-      [
-       "@tradfi (WSJ report)",
-       "https://x.com/tradfi/status/2122519896806543684"
-      ],
-      [
-       "@AndrewCurran_ (FT war room)",
-       "https://x.com/AndrewCurran_/status/2122045860343361659"
-      ],
-      [
-       "@unusual_whales (FT, McLean)",
-       "https://x.com/unusual_whales/status/2122398545768571127"
-      ],
-      [
-       "Outlook India (background)",
-       "https://www.outlookindia.com/international/jensen-huang-nvidia-china-intelligence-operation-board-investigation-240000-chip-shipments-alice-huang"
-      ]
-     ]
-    },
-    {
-     "tab": "news",
-     "group": "Policy & geopolitics",
-     "level": "high",
-     "conf": "unconfirmed",
-     "update": true,
-     "new": "Another outage: customers of several large US banks reported online and mobile banking problems on 16 November, after the FAA and Outlook outages.",
-     "topics": [
-      "US banks",
-      "Outages"
-     ],
-     "thread": "microsoft-outage",
-     "t": "Major US banks report nationwide online and mobile banking outage",
-     "s": "Chase, Bank of America, Wells Fargo and U.S. Bank customers reported login and account access problems on 16 November, based on outage-tracker spikes. No official cause was found.",
-     "b": "Accounts on X reported a spike in Downdetector complaints for JPMorgan Chase, Bank of America, Wells Fargo and U.S. Bank on 16 November, with thousands of customers unable to log in or see accounts. Wall Street Engine noted it follows an Outlook outage and the airport disruption. The post that reported it drew more than 14,000 likes. I found no bank statement or news article with a cause or end time, so the scale and cause are unconfirmed. Ethan Mollick commented that much computer infrastructure is improvised and prone to cascading failures.",
-     "why": "Repeated outages across big institutions in one week raise questions about shared technology and its resilience.",
-     "simple": "<p>On Monday, thousands of customers of several of America's biggest banks said they could not log in to online or mobile banking. This is based on outage-tracker reports, and no bank has given a cause yet. It follows an Outlook outage and flight disruptions the same week, so people are asking if they are linked. Nobody has shown that they are.</p>",
-     "detail": "<h4>First, the background</h4><p>Most banking happens through apps and websites that depend on shared computer systems and cloud providers.</p><h4>What actually changed</h4><ul><li>Outage reports spiked for four large US banks on 16 November.</li><li>No official explanation found.</li></ul><h4>Why people care</h4><p>People could not check balances or pay bills, and it adds to a week of tech disruption.</p><h4>Words to know</h4><ul><li><b>Downdetector:</b> a site that counts user-reported problems.</li><li><b>Cascading failure:</b> one fault triggers others.</li></ul><h4>The bigger picture</h4><p>Systems depend on each other in ways that are hard to see until something breaks.</p>",
-     "analogy": "<h4>Think of it like</h4><p>A city where several shops lose power at once: it could be one shared cable, or just bad luck.</p><h4>A real example</h4><p>A person trying to pay rent online at night finds the app will not load and has to wait or use another route.</p>",
-     "src": [
-      [
-       "@unusual_whales (banks outage)",
-       "https://x.com/unusual_whales/status/2122399803997143458"
-      ],
-      [
-       "@wallstengine (outage trend)",
-       "https://x.com/wallstengine/status/2122398039545704952"
-      ],
-      [
-       "@emollick (reaction)",
-       "https://x.com/emollick/status/2122494694953492810"
-      ]
-     ]
-    },
-    {
-     "tab": "news",
-     "group": "Policy & geopolitics",
-     "level": "med",
-     "conf": "unconfirmed",
-     "topics": [
-      "Iran",
-      "United States"
-     ],
-     "thread": "iran-dc-plot",
-     "t": "CNN reportedly says Iran has explored dirty-bomb plot targeting US officials",
-     "s": "An account relaying a CNN report says Iran is developing plans to target senior US officials in Washington with a dirty bomb or chemical weapon. I could not verify the CNN story.",
-     "b": "Unusual Whales posted on 17 November that, per CNN, Iran is developing plans to target senior Trump administration officials by detonating a so-called dirty bomb or a chemical weapon in Washington. I did not open the CNN article or find an official statement, so treat this as an unconfirmed claim relayed by one account. It is included because it is a serious security claim; details such as sources and timing were not available.",
-     "why": "If confirmed, it would be a major escalation in US–Iran tensions.",
-     "simple": "<p>A social media account says CNN reported that Iran is planning an attack on senior US officials in Washington using a dirty bomb or chemical weapon. This has not been confirmed, and I could not read the CNN report itself. Only the headline claim was available, so treat it carefully until officials respond.</p>",
-     "detail": "<h4>First, the background</h4><p>The US and Iran have had tense relations for years.</p><h4>What actually changed</h4><ul><li>A post cites CNN saying Iran has plans to target senior officials.</li><li>No official confirmation was found; only the headline was available.</li></ul><h4>Why people care</h4><p>A plot like this would be a serious security matter.</p><h4>Words to know</h4><ul><li><b>Dirty bomb:</b> a conventional explosive that spreads radioactive material.</li></ul><h4>The bigger picture</h4><p>Unverified security claims often change when more details emerge.</p>",
-     "src": [
-      [
-       "@unusual_whales (citing CNN)",
-       "https://x.com/unusual_whales/status/2122488739557724414"
-      ]
-     ]
-    },
-    {
-     "tab": "ai",
-     "group": "Tools & agents",
-     "launch": true,
-     "level": "med",
-     "conf": "confirmed",
-     "topics": [
-      "Meta",
-      "Muse",
-      "Alexandr Wang"
-     ],
-     "thread": "muse-features",
-     "update": true,
-     "new": "Meta is now promoting Muse's phone-calling feature, 'for paid subscribers in the US', in posts from its chief AI officer.",
-     "t": "Meta's Muse agent now makes phone calls for paid US subscribers",
-     "s": "Alexandr Wang announced that Muse, Meta's personal AI agent, can make calls for paid subscribers in the US. Muse launched in September; earlier reporting raised concerns about humans taking over some calls.",
-     "b": "Meta chief AI officer Alexandr Wang posted that Muse makes phone calls for paid subscribers in the US, with the footnote that it is for paid US subscribers only. Muse is Meta's personal agent that can read email, book travel, fill in forms and pay with the user's card. It launched in September with a free tier and $20 and $100 monthly tiers. In September, 404 Media reported that Meta had a human layer in which contractors could take over some calls, and Meta said the feature would ship only with proper disclosures. I did not find a Meta page describing today's rollout, so the details of any disclosure are not known.",
-     "why": "Agents that act in the real world, by phone, are a step beyond chat assistants.",
-     "simple": "<p>Meta's AI helper, Muse, can now phone businesses for you, such as to book a table, but only if you pay for a subscription and live in the US. Meta's AI chief announced it. Earlier reports said some calls might be taken over by human contractors, so the question of clear disclosure matters.</p>",
-     "detail": "<h4>First, the background</h4><p>Muse is an AI agent from Meta: software that does tasks for you, not only answers.</p><h4>What actually changed</h4><ul><li>Phone calls are available to paid US subscribers.</li><li>Muse launched in September with free and paid tiers.</li></ul><h4>Why people care</h4><p>It can finish chores like booking without you speaking to anyone.</p><h4>Words to know</h4><ul><li><b>Agent:</b> AI that takes actions for you.</li></ul><h4>The bigger picture</h4><p>Companies are racing to make assistants that act, not just chat.</p>",
-     "src": [
-      [
-       "@alexandr_wang (post)",
-       "https://x.com/alexandr_wang/status/2122104505538121821"
-      ],
-      [
-       "The Next Web (Muse launch)",
-       "https://thenextweb.com/news/meta-muse-personal-ai-agent-launch"
-      ],
-      [
-       "Digital Trends (404 Media)",
-       "https://www.digitaltrends.com/computing/metas-muse-says-its-ai-but-a-human-might-be-making-your-call/"
-      ]
-     ]
-    },
-    {
-     "tab": "ai",
-     "group": "Industry & policy",
-     "level": "high",
-     "conf": "reported",
-     "topics": [
-      "Google",
-      "Cybersecurity"
-     ],
-     "thread": "ai-cyberattacks",
-     "t": "Google warns hackers now use AI to turn security patches into attacks",
-     "s": "A post relaying Google says attackers use AI to work out which flaw a patch fixes and build an exploit before companies install it. An earlier Google report in May described the first AI-built zero-day exploit.",
-     "b": "Unusual Whales relayed Google as saying that 'the era of autonomous attacks has arrived': hackers use AI to scan software updates, work out which flaw each patch fixes and build an attack before it is installed. I could not find the new Google document itself. In May 2026 Google's threat intelligence group reported, for the first time, a threat actor using a zero-day exploit it believes was developed with AI, and said attackers scan for new flaws within hours or days. Google also noted that most breaches still come from misconfiguration and poor patching.",
-     "why": "It shrinks the time defenders have to apply patches.",
-     "simple": "<p>Google says hackers are now using AI to study a security update, work out what hole it closes, and build an attack for it, all before most companies have installed the update. That makes fast patching more important. I could only confirm the claim through a social media post and an earlier Google report from May.</p>",
-     "detail": "<h4>First, the background</h4><p>Software companies release patches to fix security flaws. Attackers can compare a patch with the old code to find the flaw.</p><h4>What actually changed</h4><ul><li>AI now automates the comparison and exploit-building.</li><li>In May Google saw the first AI-built zero-day.</li></ul><h4>Why people care</h4><p>The gap between a patch and an attack gets shorter.</p><h4>Words to know</h4><ul><li><b>Zero-day:</b> a flaw nobody has patched yet.</li><li><b>Patch:</b> a software fix.</li></ul><h4>The bigger picture</h4><p>AI helps both attackers and defenders.</p>",
-     "analogy": "<h4>Think of it like</h4><p>A burglar who reads the lock-maker's recall notice to learn how to open old locks.</p><h4>A real example</h4><p>A company that installs updates monthly may now be exposed for weeks after a fix is released.</p>",
-     "src": [
-      [
-       "@unusual_whales (relaying Google)",
-       "https://x.com/unusual_whales/status/2122506553047814275"
-      ],
-      [
-       "Security Affairs (Google report, May)",
-       "https://securityaffairs.com/191984/ai/google-warns-artificial-intelligence-is-accelerating-cyberattacks-and-zero-day-exploits.html"
       ]
      ]
     }
