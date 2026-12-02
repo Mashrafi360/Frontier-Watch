@@ -1,0 +1,16 @@
+{
+  "name": "Frontier Watch",
+  "short_name": "Frontier Watch",
+  "description": "A daily morning brief on AI, technology and world news.",
+  "id": "/",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#070c0a",
+  "theme_color": "#070c0a",
+  "icons": [
+    { "src": "icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
